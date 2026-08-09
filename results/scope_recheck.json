@@ -1,0 +1,391 @@
+{
+  "question": "Is the 6/8 scope of D-043 supported once map quality is measured under every rule rather than under B0 alone?",
+  "statistic": "max over rules, because the scope question is whether ANY rule yields a thresholdable map",
+  "board_snapshot": "leaderboard_snapshot_2026-07-25.json",
+  "objects": [
+    {
+      "object": "vial",
+      "eval_mp": 2.66,
+      "B0_AucPro": 0.7938039132235234,
+      "B0_proxy": 0.33806018967002727,
+      "best_AucPro": 0.7938039132235234,
+      "best_AucPro_rule": "B0_raw",
+      "best_proxy": 0.33806018967002727,
+      "best_proxy_rule": "B0_raw",
+      "rule_headroom_proxy": 0.0,
+      "rule_headroom_ratio": 1.0,
+      "board_AucPro_ceiling": 0.8105,
+      "board_SegF1_ceiling": 0.769,
+      "frac_of_board_AucPro_B0": 0.9794002630765248,
+      "frac_of_board_AucPro_best": 0.9794002630765248,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.7938039132235234,
+          "SegF1_regular": 0.394664148536485,
+          "SegF1_shifted": 0.28145623080356946,
+          "proxy": 0.33806018967002727
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.7880041054472264,
+          "SegF1_regular": 0.329269547036503,
+          "SegF1_shifted": 0.26963217163272485,
+          "proxy": 0.2994508593346139
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.7573724949750357,
+          "SegF1_regular": 0.3056574546218631,
+          "SegF1_shifted": 0.24229064125772606,
+          "proxy": 0.2739740479397946
+        },
+        "B3_global_affine": {
+          "AucPro": 0.7938039108621983,
+          "SegF1_regular": 0.39466403156197827,
+          "SegF1_shifted": 0.28145625062680263,
+          "proxy": 0.3380601410943904
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.7689909498598193,
+          "SegF1_regular": 0.2995825239095459,
+          "SegF1_shifted": 0.2522980265424796,
+          "proxy": 0.2759402752260127
+        }
+      }
+    },
+    {
+      "object": "fabric",
+      "eval_mp": 5.013504,
+      "B0_AucPro": 0.6864178989391906,
+      "B0_proxy": 0.08854298524418505,
+      "best_AucPro": 0.7528468672043812,
+      "best_AucPro_rule": "C2_robust_conformal",
+      "best_proxy": 0.08854302865841726,
+      "best_proxy_rule": "B3_global_affine",
+      "rule_headroom_proxy": 4.34142322092157e-08,
+      "rule_headroom_ratio": 1.0000004903181443,
+      "board_AucPro_ceiling": 0.9803000000000001,
+      "board_SegF1_ceiling": 0.9473999999999999,
+      "frac_of_board_AucPro_B0": 0.7002120768531985,
+      "frac_of_board_AucPro_best": 0.7679759942919322,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.6864178989391906,
+          "SegF1_regular": 0.08477903162028023,
+          "SegF1_shifted": 0.09230693886808987,
+          "proxy": 0.08854298524418505
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.7307902519377992,
+          "SegF1_regular": 0.035158942574560745,
+          "SegF1_shifted": 0.041826968482416856,
+          "proxy": 0.038492955528488804
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.7498738794798537,
+          "SegF1_regular": 0.025349346228205772,
+          "SegF1_shifted": 0.02718375340024457,
+          "proxy": 0.026266549814225174
+        },
+        "B3_global_affine": {
+          "AucPro": 0.6864178539455925,
+          "SegF1_regular": 0.08477903162028023,
+          "SegF1_shifted": 0.09230702569655427,
+          "proxy": 0.08854302865841726
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.7528468672043812,
+          "SegF1_regular": 0.0536512979141412,
+          "SegF1_shifted": 0.05677345321472681,
+          "proxy": 0.05521237556443401
+        }
+      }
+    },
+    {
+      "object": "sheet_metal",
+      "eval_mp": 4.460544,
+      "B0_AucPro": 0.5385371729418442,
+      "B0_proxy": 0.22637125989509638,
+      "best_AucPro": 0.5903040388687472,
+      "best_AucPro_rule": "B2_quantile_map",
+      "best_proxy": 0.31989123812003095,
+      "best_proxy_rule": "C2_robust_conformal",
+      "rule_headroom_proxy": 0.09351997822493457,
+      "rule_headroom_ratio": 1.4131265526740147,
+      "board_AucPro_ceiling": 0.9123,
+      "board_SegF1_ceiling": 0.7781999999999999,
+      "frac_of_board_AucPro_B0": 0.5903071061513145,
+      "frac_of_board_AucPro_best": 0.6470503550024632,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.5385371729418442,
+          "SegF1_regular": 0.3216328910021013,
+          "SegF1_shifted": 0.13110962878809146,
+          "proxy": 0.22637125989509638
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.5837273571026198,
+          "SegF1_regular": 0.2511049001847037,
+          "SegF1_shifted": 0.24201748502128795,
+          "proxy": 0.24656119260299583
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.5903040388687472,
+          "SegF1_regular": 0.22892799868415642,
+          "SegF1_shifted": 0.21391947615957352,
+          "proxy": 0.22142373742186497
+        },
+        "B3_global_affine": {
+          "AucPro": 0.5385372162850481,
+          "SegF1_regular": 0.3216328910021013,
+          "SegF1_shifted": 0.13110964627467164,
+          "proxy": 0.22637126863838647
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.5886843074356487,
+          "SegF1_regular": 0.3452491186761292,
+          "SegF1_shifted": 0.2945333575639328,
+          "proxy": 0.31989123812003095
+        }
+      }
+    },
+    {
+      "object": "walnuts",
+      "eval_mp": 5.013504,
+      "B0_AucPro": 0.5592825229195598,
+      "B0_proxy": 0.5655727280208951,
+      "best_AucPro": 0.5592825302254756,
+      "best_AucPro_rule": "B3_global_affine",
+      "best_proxy": 0.5655727280208951,
+      "best_proxy_rule": "B0_raw",
+      "rule_headroom_proxy": 0.0,
+      "rule_headroom_ratio": 1.0,
+      "board_AucPro_ceiling": 0.9154000000000001,
+      "board_SegF1_ceiling": 0.7976000000000001,
+      "frac_of_board_AucPro_B0": 0.6109706389770152,
+      "frac_of_board_AucPro_best": 0.6109706469581336,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.5592825229195598,
+          "SegF1_regular": 0.5976598694511569,
+          "SegF1_shifted": 0.5334855865906334,
+          "proxy": 0.5655727280208951
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.4737438001694465,
+          "SegF1_regular": 0.5009413546001011,
+          "SegF1_shifted": 0.48856321797390645,
+          "proxy": 0.4947522862870038
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.478191105463545,
+          "SegF1_regular": 0.24860293934833574,
+          "SegF1_shifted": 0.24438389661824306,
+          "proxy": 0.2464934179832894
+        },
+        "B3_global_affine": {
+          "AucPro": 0.5592825302254756,
+          "SegF1_regular": 0.5976588388461461,
+          "SegF1_shifted": 0.5334848818059892,
+          "proxy": 0.5655718603260677
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.5021071986214981,
+          "SegF1_regular": 0.571039866476859,
+          "SegF1_shifted": 0.5555764769358303,
+          "proxy": 0.5633081717063446
+        }
+      }
+    },
+    {
+      "object": "rice",
+      "eval_mp": 5.013504,
+      "B0_AucPro": 0.5195722821891615,
+      "B0_proxy": 0.12094554092510124,
+      "best_AucPro": 0.5259005870625262,
+      "best_AucPro_rule": "C2_robust_conformal",
+      "best_proxy": 0.17908824753627378,
+      "best_proxy_rule": "C2_robust_conformal",
+      "rule_headroom_proxy": 0.058142706611172545,
+      "rule_headroom_ratio": 1.4807346030820514,
+      "board_AucPro_ceiling": 0.9036,
+      "board_SegF1_ceiling": 0.7805,
+      "frac_of_board_AucPro_B0": 0.5750025256630827,
+      "frac_of_board_AucPro_best": 0.5820059617779174,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.5195722821891615,
+          "SegF1_regular": 0.16071972821660405,
+          "SegF1_shifted": 0.08117135363359844,
+          "proxy": 0.12094554092510124
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.519062921194112,
+          "SegF1_regular": 0.18764249245392076,
+          "SegF1_shifted": 0.15837777569303374,
+          "proxy": 0.17301013407347726
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.5075321955775692,
+          "SegF1_regular": 0.1682753264495483,
+          "SegF1_shifted": 0.15201639985175364,
+          "proxy": 0.16014586315065096
+        },
+        "B3_global_affine": {
+          "AucPro": 0.519572274392092,
+          "SegF1_regular": 0.16072272241539398,
+          "SegF1_shifted": 0.08117252175405787,
+          "proxy": 0.12094762208472593
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.5259005870625262,
+          "SegF1_regular": 0.19029861402191586,
+          "SegF1_shifted": 0.16787788105063167,
+          "proxy": 0.17908824753627378
+        }
+      }
+    },
+    {
+      "object": "fruit_jelly",
+      "eval_mp": 3.192,
+      "B0_AucPro": 0.40438314479454207,
+      "B0_proxy": 0.2896403523981661,
+      "best_AucPro": 0.5175460550316482,
+      "best_AucPro_rule": "B2_quantile_map",
+      "best_proxy": 0.3414056869180177,
+      "best_proxy_rule": "C2_robust_conformal",
+      "rule_headroom_proxy": 0.0517653345198516,
+      "rule_headroom_ratio": 1.1787227991239642,
+      "board_AucPro_ceiling": 0.856,
+      "board_SegF1_ceiling": 0.7883,
+      "frac_of_board_AucPro_B0": 0.4724102158814744,
+      "frac_of_board_AucPro_best": 0.6046098773734208,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.40438314479454207,
+          "SegF1_regular": 0.28729511795032336,
+          "SegF1_shifted": 0.2919855868460088,
+          "proxy": 0.2896403523981661
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.4726496073957885,
+          "SegF1_regular": 0.32658531232337673,
+          "SegF1_shifted": 0.33004468797366876,
+          "proxy": 0.3283150001485228
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.5175460550316482,
+          "SegF1_regular": 0.27982628198688947,
+          "SegF1_shifted": 0.2770890160404906,
+          "proxy": 0.27845764901369
+        },
+        "B3_global_affine": {
+          "AucPro": 0.4043831485741081,
+          "SegF1_regular": 0.2872944331330387,
+          "SegF1_shifted": 0.2919844376864038,
+          "proxy": 0.28963943540972126
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.4441933835202602,
+          "SegF1_regular": 0.3419468295491526,
+          "SegF1_shifted": 0.3408645442868828,
+          "proxy": 0.3414056869180177
+        }
+      }
+    },
+    {
+      "object": "wallplugs",
+      "eval_mp": 5.013504,
+      "B0_AucPro": 0.26076407186837597,
+      "B0_proxy": 0.025317049172825817,
+      "best_AucPro": 0.4178240811970902,
+      "best_AucPro_rule": "B2_quantile_map",
+      "best_proxy": 0.12720583950967962,
+      "best_proxy_rule": "C2_robust_conformal",
+      "rule_headroom_proxy": 0.1018887903368538,
+      "rule_headroom_ratio": 5.024512874360439,
+      "board_AucPro_ceiling": 0.7836,
+      "board_SegF1_ceiling": 0.519,
+      "frac_of_board_AucPro_B0": 0.33277701871921384,
+      "frac_of_board_AucPro_best": 0.5332109254684663,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.26076407186837597,
+          "SegF1_regular": 0.03165390799751642,
+          "SegF1_shifted": 0.018980190348135216,
+          "proxy": 0.025317049172825817
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.412967987755338,
+          "SegF1_regular": 0.1512458336591727,
+          "SegF1_shifted": 0.07075363143837601,
+          "proxy": 0.11099973254877436
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.4178240811970902,
+          "SegF1_regular": 0.11306064816637883,
+          "SegF1_shifted": 0.06550464605081364,
+          "proxy": 0.08928264710859624
+        },
+        "B3_global_affine": {
+          "AucPro": 0.26076409032558356,
+          "SegF1_regular": 0.031653937753428674,
+          "SegF1_shifted": 0.018980205100625418,
+          "proxy": 0.025317071427027046
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.41732736161503386,
+          "SegF1_regular": 0.17277044440665104,
+          "SegF1_shifted": 0.08164123461270818,
+          "proxy": 0.12720583950967962
+        }
+      }
+    },
+    {
+      "object": "can",
+      "eval_mp": 2.285568,
+      "B0_AucPro": 0.19990042222161805,
+      "B0_proxy": 0.0008305243685756661,
+      "best_AucPro": 0.19990042222161805,
+      "best_AucPro_rule": "B0_raw",
+      "best_proxy": 0.0013755203946303894,
+      "best_proxy_rule": "B2_quantile_map",
+      "rule_headroom_proxy": 0.0005449960260547233,
+      "rule_headroom_ratio": 1.6562071465637804,
+      "board_AucPro_ceiling": 0.8789,
+      "board_SegF1_ceiling": 0.2522,
+      "frac_of_board_AucPro_B0": 0.22744387555082268,
+      "frac_of_board_AucPro_best": 0.22744387555082268,
+      "per_rule": {
+        "B0_raw": {
+          "AucPro": 0.19990042222161805,
+          "SegF1_regular": 0.0011915273710371914,
+          "SegF1_shifted": 0.00046952136611414094,
+          "proxy": 0.0008305243685756661
+        },
+        "B1_per_image_z": {
+          "AucPro": 0.1835957773204832,
+          "SegF1_regular": 0.0017928989906119857,
+          "SegF1_shifted": 0.0007614088045690391,
+          "proxy": 0.0012771538975905124
+        },
+        "B2_quantile_map": {
+          "AucPro": 0.19147459318056248,
+          "SegF1_regular": 0.001736034974753394,
+          "SegF1_shifted": 0.001015005814507385,
+          "proxy": 0.0013755203946303894
+        },
+        "B3_global_affine": {
+          "AucPro": 0.19990041544258674,
+          "SegF1_regular": 0.001191514169046712,
+          "SegF1_shifted": 0.00046951863175077044,
+          "proxy": 0.0008305164003987412
+        },
+        "C2_robust_conformal": {
+          "AucPro": 0.17221162195352224,
+          "SegF1_regular": 0.0016123028878015123,
+          "SegF1_shifted": 0.0007662983900792495,
+          "proxy": 0.001189300638940381
+        }
+      }
+    }
+  ]
+}

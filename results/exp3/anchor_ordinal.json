@@ -1,0 +1,26 @@
+{
+  "carrier": "efficientad_s_exp3",
+  "comparison": "ours: test_public regular, native eval, B0 map (x100) vs published: TEST_priv, 256x256 (Table 7). Ordinal only, gate-free by construction (added post-audit; descriptive).",
+  "n_objects": 7,
+  "ours": {
+    "vial": 25.31,
+    "fabric": 0.0,
+    "sheet_metal": 0.0,
+    "walnuts": 36.86,
+    "rice": 31.88,
+    "fruit_jelly": 2.2,
+    "wallplugs": 6.61
+  },
+  "published": {
+    "vial": 55.6,
+    "fabric": 22.2,
+    "sheet_metal": 11.8,
+    "walnuts": 48.8,
+    "rice": 27.6,
+    "fruit_jelly": 50.5,
+    "wallplugs": 20.3
+  },
+  "spearman": 0.5045,
+  "p": 0.2482,
+  "level_mean_abs_diff": 20.36
+}

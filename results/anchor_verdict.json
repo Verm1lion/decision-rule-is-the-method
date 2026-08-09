@@ -1,0 +1,58 @@
+{
+  "carrier": "patchcore_wrn50",
+  "resolution": "256x256",
+  "n_objects": 8,
+  "ordinal": {
+    "spearman": 0.9048,
+    "p": 0.002,
+    "gate": 0.6,
+    "pass": true,
+    "ours": {
+      "can": 0.0,
+      "fabric": 4.29,
+      "fruit_jelly": 34.98,
+      "rice": 29.57,
+      "sheet_metal": 10.26,
+      "vial": 69.73,
+      "wallplugs": 11.93,
+      "walnuts": 23.31
+    },
+    "published": {
+      "can": 4.7,
+      "fabric": 11.0,
+      "fruit_jelly": 46.7,
+      "rice": 25.6,
+      "sheet_metal": 15.2,
+      "vial": 62.2,
+      "wallplugs": 12.8,
+      "walnuts": 51.8
+    }
+  },
+  "signature": {
+    "ratios": {
+      "PatchCore B0": 0.654,
+      "PatchCore B1": 0.4016,
+      "PatchCore B2": 0.2801,
+      "PatchCore C2": 0.3817,
+      "PaDiM B0": 0.664,
+      "PaDiM B1": 0.3101,
+      "PaDiM B2": 0.2976,
+      "PaDiM C2": 0.2882,
+      "PatchCore(WS-1) B0": 0.3892,
+      "PatchCore(WS-1) B1": 0.3812,
+      "PatchCore(WS-1) B2": 0.358,
+      "PatchCore(WS-1) C2": 0.3679
+    },
+    "our_rank": 11,
+    "n_combos": 12,
+    "pass": false,
+    "sensitivity_b0_only": {
+      "rank": 2,
+      "n": 3,
+      "pass": true
+    }
+  },
+  "level_mean_abs_diff": 8.62,
+  "verdict": "FAIL",
+  "note": "weak evidence by construction (D-053); reported whatever it shows"
+}

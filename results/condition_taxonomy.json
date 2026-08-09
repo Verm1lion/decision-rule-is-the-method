@@ -1,0 +1,740 @@
+{
+  "threshold_grey_levels": 5.0,
+  "objects": {
+    "vial": {
+      "measurement": {
+        "train_mean_intensity": 210.36,
+        "n_train": 291,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 291,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 217.0,
+            "delta_vs_train": 6.64,
+            "n_images": 20
+          },
+          "regular": {
+            "mean_intensity": 209.49,
+            "delta_vs_train": -0.87,
+            "n_images": 20
+          },
+          "shift_1": {
+            "mean_intensity": 210.7,
+            "delta_vs_train": 0.34,
+            "n_images": 20
+          },
+          "shift_2": {
+            "mean_intensity": 211.85,
+            "delta_vs_train": 1.5,
+            "n_images": 20
+          },
+          "shift_3": {
+            "mean_intensity": 209.68,
+            "delta_vs_train": -0.67,
+            "n_images": 20
+          },
+          "shift_4": {
+            "mean_intensity": 210.9,
+            "delta_vs_train": 0.55,
+            "n_images": 20
+          },
+          "underexposed": {
+            "mean_intensity": 187.06,
+            "delta_vs_train": -23.3,
+            "n_images": 20
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "geometric",
+        "shift_2": "geometric",
+        "shift_3": "geometric",
+        "shift_4": "geometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3",
+            "shift_4"
+          ],
+          "pct_change": -8.4
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -69.2
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3",
+            "shift_4"
+          ],
+          "pct_change": -8.4
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -69.2
+        }
+      }
+    },
+    "fabric": {
+      "measurement": {
+        "train_mean_intensity": 121.32,
+        "n_train": 387,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 387,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 133.27,
+            "delta_vs_train": 11.96,
+            "n_images": 26
+          },
+          "regular": {
+            "mean_intensity": 122.07,
+            "delta_vs_train": 0.75,
+            "n_images": 26
+          },
+          "shift_1": {
+            "mean_intensity": 127.41,
+            "delta_vs_train": 6.09,
+            "n_images": 26
+          },
+          "shift_2": {
+            "mean_intensity": 119.69,
+            "delta_vs_train": -1.63,
+            "n_images": 26
+          },
+          "shift_3": {
+            "mean_intensity": 122.61,
+            "delta_vs_train": 1.29,
+            "n_images": 26
+          },
+          "underexposed": {
+            "mean_intensity": 110.84,
+            "delta_vs_train": -10.47,
+            "n_images": 26
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "photometric",
+        "shift_2": "geometric",
+        "shift_3": "geometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "shift_1"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": 15.3
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -0.8
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": 38.5
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "shift_1",
+            "underexposed"
+          ],
+          "pct_change": -10.9
+        }
+      }
+    },
+    "sheet_metal": {
+      "measurement": {
+        "train_mean_intensity": 52.65,
+        "n_train": 137,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 137,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 60.65,
+            "delta_vs_train": 8.01,
+            "n_images": 19
+          },
+          "regular": {
+            "mean_intensity": 52.17,
+            "delta_vs_train": -0.47,
+            "n_images": 19
+          },
+          "shift_1": {
+            "mean_intensity": 53.72,
+            "delta_vs_train": 1.07,
+            "n_images": 19
+          },
+          "shift_2": {
+            "mean_intensity": 60.88,
+            "delta_vs_train": 8.24,
+            "n_images": 19
+          },
+          "shift_3": {
+            "mean_intensity": 46.38,
+            "delta_vs_train": -6.27,
+            "n_images": 19
+          },
+          "underexposed": {
+            "mean_intensity": 43.38,
+            "delta_vs_train": -9.26,
+            "n_images": 19
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "geometric",
+        "shift_2": "photometric",
+        "shift_3": "photometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "shift_2",
+        "shift_3"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -96.1
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -4.0
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "shift_1"
+          ],
+          "pct_change": -96.1
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "shift_2",
+            "shift_3",
+            "underexposed"
+          ],
+          "pct_change": -50.0
+        }
+      }
+    },
+    "walnuts": {
+      "measurement": {
+        "train_mean_intensity": 46.73,
+        "n_train": 432,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 432,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 56.75,
+            "delta_vs_train": 10.02,
+            "n_images": 25
+          },
+          "regular": {
+            "mean_intensity": 48.13,
+            "delta_vs_train": 1.4,
+            "n_images": 25
+          },
+          "shift_1": {
+            "mean_intensity": 44.85,
+            "delta_vs_train": -1.88,
+            "n_images": 25
+          },
+          "shift_2": {
+            "mean_intensity": 49.19,
+            "delta_vs_train": 2.46,
+            "n_images": 25
+          },
+          "shift_3": {
+            "mean_intensity": 43.04,
+            "delta_vs_train": -3.69,
+            "n_images": 25
+          },
+          "underexposed": {
+            "mean_intensity": 36.62,
+            "delta_vs_train": -10.11,
+            "n_images": 25
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "geometric",
+        "shift_2": "geometric",
+        "shift_3": "geometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -17.3
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -0.9
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -17.3
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -0.9
+        }
+      }
+    },
+    "rice": {
+      "measurement": {
+        "train_mean_intensity": 154.13,
+        "n_train": 313,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 313,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 171.16,
+            "delta_vs_train": 17.03,
+            "n_images": 22
+          },
+          "regular": {
+            "mean_intensity": 152.37,
+            "delta_vs_train": -1.76,
+            "n_images": 22
+          },
+          "shift_1": {
+            "mean_intensity": 137.06,
+            "delta_vs_train": -17.07,
+            "n_images": 22
+          },
+          "shift_2": {
+            "mean_intensity": 144.39,
+            "delta_vs_train": -9.74,
+            "n_images": 22
+          },
+          "shift_3": {
+            "mean_intensity": 145.56,
+            "delta_vs_train": -8.57,
+            "n_images": 22
+          },
+          "underexposed": {
+            "mean_intensity": 133.58,
+            "delta_vs_train": -20.55,
+            "n_images": 22
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "photometric",
+        "shift_2": "photometric",
+        "shift_3": "photometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "shift_1",
+        "shift_2",
+        "shift_3"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -79.3
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -4.7
+        }
+      },
+      "damage_by_measurement": {
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "shift_1",
+            "shift_2",
+            "shift_3",
+            "underexposed"
+          ],
+          "pct_change": -49.5
+        }
+      }
+    },
+    "fruit_jelly": {
+      "measurement": {
+        "train_mean_intensity": 225.82,
+        "n_train": 263,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 263,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 227.41,
+            "delta_vs_train": 1.59,
+            "n_images": 20
+          },
+          "regular": {
+            "mean_intensity": 223.28,
+            "delta_vs_train": -2.54,
+            "n_images": 20
+          },
+          "shift_1": {
+            "mean_intensity": 225.29,
+            "delta_vs_train": -0.52,
+            "n_images": 20
+          },
+          "underexposed": {
+            "mean_intensity": 218.94,
+            "delta_vs_train": -6.88,
+            "n_images": 20
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "geometric",
+        "shift_1": "geometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "overexposed"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1"
+          ],
+          "pct_change": 7.7
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -1.4
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "overexposed",
+            "shift_1"
+          ],
+          "pct_change": 3.0
+        },
+        "photometric": {
+          "conditions": [
+            "underexposed"
+          ],
+          "pct_change": -1.0
+        }
+      }
+    },
+    "wallplugs": {
+      "measurement": {
+        "train_mean_intensity": 52.45,
+        "n_train": 293,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 293,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 53.32,
+            "delta_vs_train": 0.86,
+            "n_images": 25
+          },
+          "regular": {
+            "mean_intensity": 48.48,
+            "delta_vs_train": -3.97,
+            "n_images": 25
+          },
+          "shift_1": {
+            "mean_intensity": 40.38,
+            "delta_vs_train": -12.08,
+            "n_images": 25
+          },
+          "shift_2": {
+            "mean_intensity": 28.87,
+            "delta_vs_train": -23.59,
+            "n_images": 25
+          },
+          "shift_3": {
+            "mean_intensity": 33.93,
+            "delta_vs_train": -18.52,
+            "n_images": 25
+          },
+          "underexposed": {
+            "mean_intensity": 43.67,
+            "delta_vs_train": -8.78,
+            "n_images": 25
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "geometric",
+        "shift_1": "photometric",
+        "shift_2": "photometric",
+        "shift_3": "photometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "overexposed",
+        "shift_1",
+        "shift_2",
+        "shift_3"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -64.4
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -3.5
+        }
+      },
+      "damage_by_measurement": {
+        "geometric": {
+          "conditions": [
+            "overexposed"
+          ],
+          "pct_change": -5.8
+        },
+        "photometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3",
+            "underexposed"
+          ],
+          "pct_change": -48.6
+        }
+      }
+    },
+    "can": {
+      "measurement": {
+        "train_mean_intensity": 146.5,
+        "n_train": 412,
+        "intensity_basis": {
+          "test_subset": "good+bad",
+          "train_subset": "all",
+          "n_train_used": 412,
+          "greyscale": "PIL convert('L'), ITU-R 601-2",
+          "note": "canonical per D-057(c); see measure() docstring for the alternatives and what each yields on wallplugs"
+        },
+        "conditions": {
+          "overexposed": {
+            "mean_intensity": 156.14,
+            "delta_vs_train": 9.65,
+            "n_images": 27
+          },
+          "regular": {
+            "mean_intensity": 148.0,
+            "delta_vs_train": 1.51,
+            "n_images": 27
+          },
+          "shift_1": {
+            "mean_intensity": 153.13,
+            "delta_vs_train": 6.64,
+            "n_images": 27
+          },
+          "shift_2": {
+            "mean_intensity": 151.88,
+            "delta_vs_train": 5.38,
+            "n_images": 27
+          },
+          "shift_3": {
+            "mean_intensity": 162.95,
+            "delta_vs_train": 16.45,
+            "n_images": 27
+          },
+          "underexposed": {
+            "mean_intensity": 139.5,
+            "delta_vs_train": -7.0,
+            "n_images": 27
+          }
+        }
+      },
+      "regime_measured": {
+        "overexposed": "photometric",
+        "shift_1": "photometric",
+        "shift_2": "photometric",
+        "shift_3": "photometric",
+        "underexposed": "photometric"
+      },
+      "label_mismatch": [
+        "shift_1",
+        "shift_2",
+        "shift_3"
+      ],
+      "damage_by_label": {
+        "geometric": {
+          "conditions": [
+            "shift_1",
+            "shift_2",
+            "shift_3"
+          ],
+          "pct_change": -77.3
+        },
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "underexposed"
+          ],
+          "pct_change": -35.5
+        }
+      },
+      "damage_by_measurement": {
+        "photometric": {
+          "conditions": [
+            "overexposed",
+            "shift_1",
+            "shift_2",
+            "shift_3",
+            "underexposed"
+          ],
+          "pct_change": -60.6
+        }
+      }
+    }
+  },
+  "counts": {
+    "label": {
+      "geometric": 5,
+      "photometric": 3
+    },
+    "measured": {
+      "geometric": 2,
+      "photometric": 4
+    }
+  },
+  "threshold_sweep": {
+    "3.0": 15,
+    "4.0": 14,
+    "5.0": 14,
+    "6.0": 13,
+    "7.0": 12,
+    "10.0": 14
+  },
+  "taxonomy_free": {
+    "per_object_spearman": {
+      "vial": -0.429,
+      "fabric": -0.7,
+      "sheet_metal": 0.6,
+      "walnuts": 0.8,
+      "rice": 0.9,
+      "fruit_jelly": -0.5,
+      "wallplugs": -0.9,
+      "can": 0.0
+    },
+    "pooled_spearman": -0.216,
+    "pooled_p_two_tailed": 0.1866,
+    "n_conditions_pooled": 39,
+    "n_objects_negative": 4,
+    "n_objects": 8,
+    "sign_test_p_one_tailed": 0.6367,
+    "significant_on_both": false
+  }
+}

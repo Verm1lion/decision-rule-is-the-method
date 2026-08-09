@@ -1,0 +1,490 @@
+{
+  "object": "visa_pcb1",
+  "seed": 42,
+  "k": 3.0,
+  "carrier_name": "dinov2_memorybank",
+  "cross_rule_regular": {
+    "B1_per_image_z": {
+      "SegF1_micro": {
+        "point": -0.09569170673425956,
+        "lo": -0.1296032572848273,
+        "hi": -0.06097948836821145,
+        "excludes_zero": true
+      },
+      "SegF1_per_image": {
+        "point": -0.026809578718837407,
+        "lo": -0.04780674514578258,
+        "hi": -0.0023351428413284836,
+        "excludes_zero": true
+      },
+      "AucPro_0.05": {
+        "point": 0.008504447746946142,
+        "lo": -0.0281840819436845,
+        "hi": 0.04767565171893341,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 0.05122197335069775,
+        "lo": 0.04411533593374744,
+        "hi": 0.05906157615315083,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.009009009009009028,
+        "lo": 0.002147487206512061,
+        "hi": 0.018960339437224995,
+        "excludes_zero": true
+      }
+    },
+    "B2_quantile_map": {
+      "SegF1_micro": {
+        "point": 0.0015181978054562562,
+        "lo": -0.03800665676358638,
+        "hi": 0.04327447405095729,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": -0.016934066144635523,
+        "lo": -0.03976836238632394,
+        "hi": 0.010643670431553228,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": 0.022447305544047225,
+        "lo": -0.018318853074105117,
+        "hi": 0.06842957488854488,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 0.032771001050879434,
+        "lo": 0.025664534331367832,
+        "hi": 0.040610426209117666,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.009009009009009028,
+        "lo": 0.002147487206512061,
+        "hi": 0.018960339437224995,
+        "excludes_zero": true
+      }
+    },
+    "B3_global_affine": {
+      "SegF1_micro": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": 2.39950897484853e-08,
+        "lo": 0.0,
+        "hi": 8.295603592944899e-08,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 8.905905068967712e-09,
+        "lo": 8.8268336972952e-09,
+        "hi": 8.982471320223562e-09,
+        "excludes_zero": false
+      },
+      "ClassF1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      }
+    },
+    "C2_robust_conformal": {
+      "SegF1_micro": {
+        "point": -0.08723270852755469,
+        "lo": -0.13942257214718556,
+        "hi": -0.026148087212425203,
+        "excludes_zero": true
+      },
+      "SegF1_per_image": {
+        "point": -0.01621205619286767,
+        "lo": -0.03794986368001918,
+        "hi": 0.009936630211044005,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": 0.0121235722294612,
+        "lo": -0.015968806699982806,
+        "hi": 0.04250651997944116,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 0.08196491996377696,
+        "lo": 0.07517175300946058,
+        "hi": 0.0894092491664164,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.013468317816143882,
+        "lo": 0.0022648835202760953,
+        "hi": 0.027396253810865807,
+        "excludes_zero": true
+      }
+    }
+  },
+  "cross_rule_mixture": null,
+  "cross_rule_mixture_definition": "0.5*SegF1_micro(regular) + 0.5*mean over shifted conditions; paired scene bootstrap, same resampled scene set for both rules and every condition",
+  "eval_size": [
+    256,
+    256
+  ],
+  "eval_mp": 0.065536,
+  "native_size": [
+    1070,
+    1404
+  ],
+  "native_mp": 1.50228,
+  "downscale_area": 22.9229736328125,
+  "carrier": {
+    "train_images": 864,
+    "patches_per_image": 336,
+    "dim": 384,
+    "bank_size": 72576,
+    "bank_mb": 55.7,
+    "fit_seconds": 60.0,
+    "carrier_name": "dinov2_memorybank",
+    "batch": 8,
+    "peak_gpu_gb": 0.15,
+    "total_gpu_gb": 8.59,
+    "input": [
+      224,
+      294
+    ]
+  },
+  "conditions": [
+    "regular"
+  ],
+  "n_scenes": 200,
+  "n_boot": 1000,
+  "rules": {
+    "B0_raw": {
+      "threshold": 0.055074083618819714,
+      "val_range": [
+        0.0028852506075054407,
+        0.13994000852108002
+      ],
+      "rows": {
+        "regular": {
+          "SegF1_micro": 0.16016914261488938,
+          "SegF1_per_image": 0.08986561571287446,
+          "AucPro_0.05": 0.453040997571885,
+          "ECE": 0.20230907951671664,
+          "ClassF1": 0.6756756756756757,
+          "ClassF1_always_reject": 0.6666666666666666,
+          "class_tp": 100,
+          "class_fp": 96,
+          "class_fn": 0,
+          "class_tn": 4,
+          "n_good_accepted": 4,
+          "n_anomalous_missed": 0,
+          "flagged_pct": 5.1490936279296875
+        }
+      },
+      "paired_deltas": {},
+      "coverage": {
+        "0.001": {
+          "regular": {
+            "threshold": 0.08762270957231522,
+            "achieved_mean": 0.009004550146200605,
+            "achieved_median": 0.002809892350914175,
+            "achieved_p90": 0.024837483834938726,
+            "ratio_to_nominal": 9.004550146200605
+          }
+        },
+        "0.005": {
+          "regular": {
+            "threshold": 0.06817664206027985,
+            "achieved_mean": 0.021061801820206352,
+            "achieved_median": 0.009725740121288792,
+            "achieved_p90": 0.05323769956036041,
+            "ratio_to_nominal": 4.21236036404127
+          }
+        },
+        "0.01": {
+          "regular": {
+            "threshold": 0.05869925767183304,
+            "achieved_mean": 0.03714308832532449,
+            "achieved_median": 0.019885675426714086,
+            "achieved_p90": 0.09038001210741327,
+            "ratio_to_nominal": 3.7143088325324487
+          }
+        },
+        "0.05": {
+          "regular": {
+            "threshold": 0.042889393866062164,
+            "achieved_mean": 0.12790104212104356,
+            "achieved_median": 0.07711029052734375,
+            "achieved_p90": 0.29902246046653486,
+            "ratio_to_nominal": 2.558020842420871
+          }
+        }
+      }
+    },
+    "B1_per_image_z": {
+      "threshold": 3.000000028731302,
+      "val_range": [
+        -2.3852999210357666,
+        12.930140495300293
+      ],
+      "rows": {
+        "regular": {
+          "SegF1_micro": 0.25586084934914893,
+          "SegF1_per_image": 0.11667519443171187,
+          "AucPro_0.05": 0.44453654982493884,
+          "ECE": 0.1510871061660189,
+          "ClassF1": 0.6666666666666666,
+          "ClassF1_always_reject": 0.6666666666666666,
+          "class_tp": 100,
+          "class_fp": 100,
+          "class_fn": 0,
+          "class_tn": 0,
+          "n_good_accepted": 0,
+          "n_anomalous_missed": 0,
+          "flagged_pct": 1.6870422363281248
+        }
+      },
+      "paired_deltas": {},
+      "coverage": {
+        "0.001": {
+          "regular": {
+            "threshold": 5.669205665588379,
+            "achieved_mean": 0.0018427209082905469,
+            "achieved_median": 0.0010310771093702212,
+            "achieved_p90": 0.005353407675296719,
+            "ratio_to_nominal": 1.842720908290547
+          }
+        },
+        "0.005": {
+          "regular": {
+            "threshold": 3.852149248123169,
+            "achieved_mean": 0.007244041908051344,
+            "achieved_median": 0.0070283178855187565,
+            "achieved_p90": 0.013485058676056368,
+            "ratio_to_nominal": 1.4488083816102688
+          }
+        },
+        "0.01": {
+          "regular": {
+            "threshold": 3.166187047958374,
+            "achieved_mean": 0.012314220080264638,
+            "achieved_median": 0.01233557906851058,
+            "achieved_p90": 0.019837033979157,
+            "ratio_to_nominal": 1.2314220080264637
+          }
+        },
+        "0.05": {
+          "regular": {
+            "threshold": 1.7543741464614868,
+            "achieved_mean": 0.04482814157522396,
+            "achieved_median": 0.04705810546875,
+            "achieved_p90": 0.05842544281432685,
+            "ratio_to_nominal": 0.8965628315044791
+          }
+        }
+      }
+    },
+    "B2_quantile_map": {
+      "threshold": 0.055248456075787544,
+      "val_range": [
+        0.0029546190053224564,
+        0.13928325474262238
+      ],
+      "rows": {
+        "regular": {
+          "SegF1_micro": 0.15865094480943312,
+          "SegF1_per_image": 0.10679968185750999,
+          "AucPro_0.05": 0.43059369202783776,
+          "ECE": 0.1695380784658372,
+          "ClassF1": 0.6666666666666666,
+          "ClassF1_always_reject": 0.6666666666666666,
+          "class_tp": 100,
+          "class_fp": 100,
+          "class_fn": 0,
+          "class_tn": 0,
+          "n_good_accepted": 0,
+          "n_anomalous_missed": 0,
+          "flagged_pct": 1.31683349609375
+        }
+      },
+      "paired_deltas": {},
+      "coverage": {
+        "0.001": {
+          "regular": {
+            "threshold": 0.08763063699007034,
+            "achieved_mean": 0.000786181205084141,
+            "achieved_median": 0.0009918212890625,
+            "achieved_p90": 0.0009929273024456564,
+            "ratio_to_nominal": 0.786181205084141
+          }
+        },
+        "0.005": {
+          "regular": {
+            "threshold": 0.06818436086177826,
+            "achieved_mean": 0.004233529342808805,
+            "achieved_median": 0.0049896240234375,
+            "achieved_p90": 0.0049896240234375,
+            "ratio_to_nominal": 0.8467058685617611
+          }
+        },
+        "0.01": {
+          "regular": {
+            "threshold": 0.058696199208498,
+            "achieved_mean": 0.00881709897622544,
+            "achieved_median": 0.0099945068359375,
+            "achieved_p90": 0.0099945068359375,
+            "ratio_to_nominal": 0.8817098976225439
+          }
+        },
+        "0.05": {
+          "regular": {
+            "threshold": 0.04289010912179947,
+            "achieved_mean": 0.04671224611594104,
+            "achieved_median": 0.04998779296875,
+            "achieved_p90": 0.04998779296875,
+            "ratio_to_nominal": 0.9342449223188207
+          }
+        }
+      }
+    },
+    "_selfcheck": {
+      "b3_vs_b0_pixel_disagreement": 0.0
+    },
+    "B3_global_affine": {
+      "threshold": 0.5694054067134857,
+      "val_range": [
+        -1.1457427740097046,
+        3.358461856842041
+      ],
+      "rows": {
+        "regular": {
+          "SegF1_micro": 0.16016914261488938,
+          "SegF1_per_image": 0.08986561571287446,
+          "AucPro_0.05": 0.45304097357679524,
+          "ECE": 0.20230907061081158,
+          "ClassF1": 0.6756756756756757,
+          "ClassF1_always_reject": 0.6666666666666666,
+          "class_tp": 100,
+          "class_fp": 96,
+          "class_fn": 0,
+          "class_tn": 4,
+          "n_good_accepted": 4,
+          "n_anomalous_missed": 0,
+          "flagged_pct": 5.1490936279296875
+        }
+      },
+      "paired_deltas": {},
+      "coverage": {
+        "0.001": {
+          "regular": {
+            "threshold": 1.639091968536377,
+            "achieved_mean": 0.009004550146200605,
+            "achieved_median": 0.002809892350914175,
+            "achieved_p90": 0.024837483834938726,
+            "ratio_to_nominal": 9.004550146200605
+          }
+        },
+        "0.005": {
+          "regular": {
+            "threshold": 1.0000110864639282,
+            "achieved_mean": 0.021061801820206352,
+            "achieved_median": 0.009725740121288792,
+            "achieved_p90": 0.05323769956036041,
+            "ratio_to_nominal": 4.21236036404127
+          }
+        },
+        "0.01": {
+          "regular": {
+            "threshold": 0.6885437965393066,
+            "achieved_mean": 0.03714308832532449,
+            "achieved_median": 0.019885675426714086,
+            "achieved_p90": 0.09038001210741327,
+            "ratio_to_nominal": 3.7143088325324487
+          }
+        },
+        "0.05": {
+          "regular": {
+            "threshold": 0.1689641922712326,
+            "achieved_mean": 0.12790104212104356,
+            "achieved_median": 0.07711029052734375,
+            "achieved_p90": 0.29902246046653486,
+            "ratio_to_nominal": 2.558020842420871
+          }
+        }
+      }
+    },
+    "C2_robust_conformal": {
+      "threshold": 2.3631682321429253,
+      "val_range": [
+        -1.6358675956726074,
+        12.592530250549316
+      ],
+      "rows": {
+        "regular": {
+          "SegF1_micro": 0.24740185114244406,
+          "SegF1_per_image": 0.10607767190574213,
+          "AucPro_0.05": 0.4409174253424238,
+          "ECE": 0.12034415955293969,
+          "ClassF1": 0.6622073578595318,
+          "ClassF1_always_reject": 0.6666666666666666,
+          "class_tp": 99,
+          "class_fp": 100,
+          "class_fn": 1,
+          "class_tn": 0,
+          "n_good_accepted": 0,
+          "n_anomalous_missed": 1,
+          "flagged_pct": 2.0038375854492188
+        }
+      },
+      "paired_deltas": {},
+      "coverage": {
+        "0.001": {
+          "regular": {
+            "threshold": 6.11492190599441,
+            "achieved_mean": 0.0014657173110204536,
+            "achieved_median": 0.0,
+            "achieved_p90": 0.004980219141583734,
+            "ratio_to_nominal": 1.4657173110204536
+          }
+        },
+        "0.005": {
+          "regular": {
+            "threshold": 4.002672839164733,
+            "achieved_mean": 0.004753954237947285,
+            "achieved_median": 0.0024900004968242675,
+            "achieved_p90": 0.012163791011316354,
+            "ratio_to_nominal": 0.9507908475894569
+          }
+        },
+        "0.01": {
+          "regular": {
+            "threshold": 3.284645962715157,
+            "achieved_mean": 0.00786631115409755,
+            "achieved_median": 0.005900763442648423,
+            "achieved_p90": 0.018437206349010995,
+            "ratio_to_nominal": 0.7866311154097549
+          }
+        },
+        "0.05": {
+          "regular": {
+            "threshold": 1.5344854295253754,
+            "achieved_mean": 0.04297522944974355,
+            "achieved_median": 0.043471992429468725,
+            "achieved_p90": 0.05730124457971234,
+            "ratio_to_nominal": 0.859504588994871
+          }
+        }
+      }
+    }
+  }
+}

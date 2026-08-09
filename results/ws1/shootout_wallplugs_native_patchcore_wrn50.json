@@ -1,0 +1,2223 @@
+{
+  "object": "wallplugs",
+  "seed": 42,
+  "k": 3.0,
+  "carrier_name": "patchcore_wrn50",
+  "cross_rule_regular": {
+    "B1_per_image_z": {
+      "SegF1_micro": {
+        "point": -0.0016434468598384017,
+        "lo": -0.04490981371907174,
+        "hi": 0.023733573539616852,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": -0.009919469276245249,
+        "lo": -0.022280714603690743,
+        "hi": 0.0014533129704803088,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": 0.0043306699578936625,
+        "lo": -0.0053804147877625245,
+        "hi": 0.014269196255471423,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": -0.062491793210096014,
+        "lo": -0.06502567131390681,
+        "hi": -0.05984515744168071,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      }
+    },
+    "B2_quantile_map": {
+      "SegF1_micro": {
+        "point": -0.009181940640678218,
+        "lo": -0.029726640526762986,
+        "hi": 0.012967090501061814,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": -0.000941517440695594,
+        "lo": -0.01957885605261314,
+        "hi": 0.01819857266385637,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": 0.004673427757475146,
+        "lo": -0.009130735506306673,
+        "hi": 0.018141298744241176,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 0.020676643692548458,
+        "lo": 0.01814266224764378,
+        "hi": 0.023323441981244895,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      }
+    },
+    "B3_global_affine": {
+      "SegF1_micro": {
+        "point": -3.809906008844788e-06,
+        "lo": -1.6123644646602597e-05,
+        "hi": 9.467745354797828e-07,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": -1.105210320474781e-05,
+        "lo": -3.329428036852322e-05,
+        "hi": 1.3797075428673145e-07,
+        "excludes_zero": false
+      },
+      "AucPro_0.05": {
+        "point": -7.901493570550144e-09,
+        "lo": -2.1686278697807813e-08,
+        "hi": 3.9508002702692835e-09,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": 3.0017513197311274e-08,
+        "lo": 2.9703711335038462e-08,
+        "hi": 3.027686758250159e-08,
+        "excludes_zero": false
+      },
+      "ClassF1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      }
+    },
+    "C2_robust_conformal": {
+      "SegF1_micro": {
+        "point": 0.0035246010723730126,
+        "lo": -0.013818197712465048,
+        "hi": 0.033124785749444774,
+        "excludes_zero": false
+      },
+      "SegF1_per_image": {
+        "point": 0.024674227056293074,
+        "lo": 0.005968469127206425,
+        "hi": 0.04668926568863165,
+        "excludes_zero": true
+      },
+      "AucPro_0.05": {
+        "point": 0.0025459966378693633,
+        "lo": -0.011281725417228218,
+        "hi": 0.01620156787842394,
+        "excludes_zero": false
+      },
+      "ECE": {
+        "point": -0.049471720170482514,
+        "lo": -0.05152438066872714,
+        "hi": -0.04733454721395956,
+        "excludes_zero": true
+      },
+      "ClassF1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "excludes_zero": false
+      }
+    }
+  },
+  "cross_rule_mixture": {
+    "B1_per_image_z": {
+      "point": -0.012964696431730163,
+      "lo": -0.058517181045446,
+      "hi": 0.014620215131686298,
+      "excludes_zero": false
+    },
+    "B2_quantile_map": {
+      "point": -0.01905798340517098,
+      "lo": -0.045078059552970215,
+      "hi": 0.0002964575286192682,
+      "excludes_zero": false
+    },
+    "B3_global_affine": {
+      "point": -1.7452444574933557e-06,
+      "lo": -7.967842627897882e-06,
+      "hi": 8.089336317337879e-07,
+      "excludes_zero": false
+    },
+    "C2_robust_conformal": {
+      "point": -0.008547485282142872,
+      "lo": -0.025368229782125284,
+      "hi": 0.008960922237916042,
+      "excludes_zero": false
+    }
+  },
+  "cross_rule_mixture_definition": "0.5*SegF1_micro(regular) + 0.5*mean over shifted conditions; paired scene bootstrap, same resampled scene set for both rules and every condition",
+  "eval_size": [
+    2048,
+    2448
+  ],
+  "eval_mp": 5.013504,
+  "native_size": [
+    2048,
+    2448
+  ],
+  "native_mp": 5.013504,
+  "downscale_area": 1.0,
+  "carrier": {
+    "carrier": "patchcore_wrn50",
+    "train_images": 293,
+    "patches_per_image": 78336,
+    "dim": 1536,
+    "bank_size": 150000,
+    "bank_mb": 921.6,
+    "bank_fraction": 0.1,
+    "bank_cap": 150000,
+    "batch": 1,
+    "fit_seconds": 435.9,
+    "carrier_name": "patchcore_wrn50",
+    "peak_gpu_gb": 1.2,
+    "total_gpu_gb": 15.64,
+    "input": [
+      2044,
+      2450
+    ]
+  },
+  "conditions": [
+    "overexposed",
+    "regular",
+    "shift_1",
+    "shift_2",
+    "shift_3",
+    "underexposed"
+  ],
+  "n_scenes": 25,
+  "n_boot": 1000,
+  "rules": {
+    "B0_raw": {
+      "threshold": 0.27850866317749023,
+      "val_range": [
+        0.030218208208680153,
+        0.377756804227829
+      ],
+      "rows": {
+        "overexposed": {
+          "SegF1_micro": 0.0982739064712784,
+          "SegF1_per_image": 0.10174901513755387,
+          "AucPro_0.05": 0.6392010155087282,
+          "ECE": 0.386281953371246,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.20646956699346403
+        },
+        "regular": {
+          "SegF1_micro": 0.10040795638298111,
+          "SegF1_per_image": 0.10333420286575117,
+          "AucPro_0.05": 0.6413168735570047,
+          "ECE": 0.3839503497066844,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.19432795904820263
+        },
+        "shift_1": {
+          "SegF1_micro": 0.04393478746865295,
+          "SegF1_per_image": 0.038525873154400946,
+          "AucPro_0.05": 0.6158912163232263,
+          "ECE": 0.4703918462139831,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.1840213950163399
+        },
+        "shift_2": {
+          "SegF1_micro": 0.04302154632026456,
+          "SegF1_per_image": 0.035600806870912986,
+          "AucPro_0.05": 0.6101880451218281,
+          "ECE": 0.48089015983297156,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.342214945874183
+        },
+        "shift_3": {
+          "SegF1_micro": 0.03976800344025317,
+          "SegF1_per_image": 0.03559739363782108,
+          "AucPro_0.05": 0.5970340348163383,
+          "ECE": 0.48341858241164637,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.2857291028390523
+        },
+        "underexposed": {
+          "SegF1_micro": 0.09642618318920756,
+          "SegF1_per_image": 0.10311389609566605,
+          "AucPro_0.05": 0.6378298321962508,
+          "ECE": 0.3831085267207912,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.18816699857026142
+        }
+      },
+      "paired_deltas": {
+        "overexposed": {
+          "SegF1_micro": {
+            "point": 0.0021340499117027123,
+            "lo": -0.0007473407019436728,
+            "hi": 0.006142720080687055,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.001585187728197296,
+            "lo": -0.0009160448531399124,
+            "hi": 0.004042193826774535,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.00211585804827652,
+            "lo": -0.002723566030762764,
+            "hi": 0.00691127949534092,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.002331603664561588,
+            "lo": -0.0024398137652106534,
+            "hi": -0.002233073281719328,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_1": {
+          "SegF1_micro": {
+            "point": 0.05647316891432816,
+            "lo": 0.026353481076311178,
+            "hi": 0.10657096267968702,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06480832971135023,
+            "lo": 0.024637254087072933,
+            "hi": 0.11270217207566355,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.02542565723377843,
+            "lo": -0.014704432758409844,
+            "hi": 0.0635266657318132,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.08644149650729871,
+            "lo": -0.08821571108242621,
+            "hi": -0.08413943576404351,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_2": {
+          "SegF1_micro": {
+            "point": 0.05738641006271655,
+            "lo": 0.027151827005418336,
+            "hi": 0.11042188590118172,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06773339599483819,
+            "lo": 0.024754671309021353,
+            "hi": 0.11969471852991527,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.031128828435176614,
+            "lo": -0.020247429472124722,
+            "hi": 0.07989557266729223,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.09693981012628716,
+            "lo": -0.09867205533985281,
+            "hi": -0.09507641182188428,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_3": {
+          "SegF1_micro": {
+            "point": 0.06063995294272794,
+            "lo": 0.031101416134750315,
+            "hi": 0.11045559776091199,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06773680922793009,
+            "lo": 0.027600570331172084,
+            "hi": 0.11603245358202822,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.04428283874066641,
+            "lo": -0.001877558901028886,
+            "hi": 0.08525165280076592,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.09946823270496197,
+            "lo": -0.10183534034051663,
+            "hi": -0.09693526497925901,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "underexposed": {
+          "SegF1_micro": {
+            "point": 0.003981773193773547,
+            "lo": -0.0015177422279248562,
+            "hi": 0.008859406193250386,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.00022030677008511024,
+            "lo": -0.004225970419052828,
+            "hi": 0.00412261167702961,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0034870413607539508,
+            "lo": -0.00041815918493841585,
+            "hi": 0.007652073382779638,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 0.0008418229858931925,
+            "lo": 0.0007174938318111751,
+            "hi": 0.0009765212750399404,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        }
+      },
+      "coverage": {
+        "0.001": {
+          "overexposed": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.0011466601818199032,
+            "achieved_median": 0.0008658487453877632,
+            "achieved_p90": 0.002137467128778595,
+            "ratio_to_nominal": 1.1466601818199031
+          },
+          "regular": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.0010657687204211714,
+            "achieved_median": 0.0008152440057025191,
+            "achieved_p90": 0.0020433612898284317,
+            "ratio_to_nominal": 1.0657687204211714
+          },
+          "shift_1": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.006836564377446185,
+            "achieved_median": 0.006028856087191813,
+            "achieved_p90": 0.010552797575301781,
+            "ratio_to_nominal": 6.8365643774461855
+          },
+          "shift_2": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.008519551346006092,
+            "achieved_median": 0.0077620962640027776,
+            "achieved_p90": 0.012486920958241743,
+            "ratio_to_nominal": 8.519551346006091
+          },
+          "shift_3": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.007507812271912413,
+            "achieved_median": 0.006942199287600627,
+            "achieved_p90": 0.011532302997626328,
+            "ratio_to_nominal": 7.507812271912413
+          },
+          "underexposed": {
+            "threshold": 0.2872849404811859,
+            "achieved_mean": 0.0010362487112934625,
+            "achieved_median": 0.0008258160468824148,
+            "achieved_p90": 0.002019305919323207,
+            "ratio_to_nominal": 1.0362487112934624
+          }
+        },
+        "0.005": {
+          "overexposed": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.005169832099630667,
+            "achieved_median": 0.003985260008169364,
+            "achieved_p90": 0.00904098211550245,
+            "ratio_to_nominal": 1.0339664199261334
+          },
+          "regular": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.004890501301997347,
+            "achieved_median": 0.003919035718139808,
+            "achieved_p90": 0.008642258986928105,
+            "ratio_to_nominal": 0.9781002603994693
+          },
+          "shift_1": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.03486038354400809,
+            "achieved_median": 0.03392867223341152,
+            "achieved_p90": 0.044577445235906864,
+            "ratio_to_nominal": 6.972076708801618
+          },
+          "shift_2": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.030991167773287937,
+            "achieved_median": 0.030968527452056697,
+            "achieved_p90": 0.04512331555978615,
+            "ratio_to_nominal": 6.1982335546575875
+          },
+          "shift_3": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.03760260101493352,
+            "achieved_median": 0.036307601199412266,
+            "achieved_p90": 0.05177423650120831,
+            "ratio_to_nominal": 7.520520202986703
+          },
+          "underexposed": {
+            "threshold": 0.25944405794143677,
+            "achieved_mean": 0.004735864820112654,
+            "achieved_median": 0.0038127026526756534,
+            "achieved_p90": 0.008188564325469772,
+            "ratio_to_nominal": 0.9471729640225308
+          }
+        },
+        "0.01": {
+          "overexposed": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.010221699851443243,
+            "achieved_median": 0.008214882217019987,
+            "achieved_p90": 0.01666557608036087,
+            "ratio_to_nominal": 1.0221699851443242
+          },
+          "regular": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.009704577940286443,
+            "achieved_median": 0.007901304210883897,
+            "achieved_p90": 0.01597418243276994,
+            "ratio_to_nominal": 0.9704577940286443
+          },
+          "shift_1": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.07248349599051722,
+            "achieved_median": 0.0718646908309184,
+            "achieved_p90": 0.08628958907781863,
+            "ratio_to_nominal": 7.248349599051722
+          },
+          "shift_2": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.05753235816243811,
+            "achieved_median": 0.05651794964298656,
+            "achieved_p90": 0.07675718289301486,
+            "ratio_to_nominal": 5.753235816243811
+          },
+          "shift_3": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.07737683358354114,
+            "achieved_median": 0.07746704795318826,
+            "achieved_p90": 0.09724835236481495,
+            "ratio_to_nominal": 7.737683358354114
+          },
+          "underexposed": {
+            "threshold": 0.24609258770942688,
+            "achieved_mean": 0.009410995062270873,
+            "achieved_median": 0.007648941738153595,
+            "achieved_p90": 0.01543547693491367,
+            "ratio_to_nominal": 0.9410995062270873
+          }
+        },
+        "0.05": {
+          "overexposed": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.057584410106961054,
+            "achieved_median": 0.055202614840749675,
+            "achieved_p90": 0.07657141501464367,
+            "ratio_to_nominal": 1.151688202139221
+          },
+          "regular": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.05456108962649687,
+            "achieved_median": 0.05169636456118006,
+            "achieved_p90": 0.07283482161858314,
+            "ratio_to_nominal": 1.0912217925299372
+          },
+          "shift_1": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.2823898931042183,
+            "achieved_median": 0.28668751436121326,
+            "achieved_p90": 0.30735460958606703,
+            "ratio_to_nominal": 5.647797862084365
+          },
+          "shift_2": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.27914970033357006,
+            "achieved_median": 0.28380194044350143,
+            "achieved_p90": 0.30054927820846,
+            "ratio_to_nominal": 5.5829940066714006
+          },
+          "shift_3": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.3057039962989265,
+            "achieved_median": 0.31380942018022945,
+            "achieved_p90": 0.33154883125960405,
+            "ratio_to_nominal": 6.114079925978529
+          },
+          "underexposed": {
+            "threshold": 0.21602961421012878,
+            "achieved_mean": 0.0529885857071663,
+            "achieved_median": 0.049784342447916664,
+            "achieved_p90": 0.070573739557887,
+            "ratio_to_nominal": 1.059771714143326
+          }
+        }
+      }
+    },
+    "B1_per_image_z": {
+      "threshold": 3.0000011920928955,
+      "val_range": [
+        -5.148144721984863,
+        6.3418097496032715
+      ],
+      "rows": {
+        "overexposed": {
+          "SegF1_micro": 0.10026626441313266,
+          "SegF1_per_image": 0.11398749595414882,
+          "AucPro_0.05": 0.6348122521130897,
+          "ECE": 0.44644200306153714,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.11785210503472221
+        },
+        "regular": {
+          "SegF1_micro": 0.10205140324281951,
+          "SegF1_per_image": 0.11325367214199641,
+          "AucPro_0.05": 0.6369862035991111,
+          "ECE": 0.4464421429167804,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.11542186861723856
+        },
+        "shift_1": {
+          "SegF1_micro": 0.09010217603189032,
+          "SegF1_per_image": 0.10809206304951119,
+          "AucPro_0.05": 0.6126832062556686,
+          "ECE": 0.4464418249839667,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.12997935176674835
+        },
+        "shift_2": {
+          "SegF1_micro": 0.07183791801510248,
+          "SegF1_per_image": 0.07015413008617082,
+          "AucPro_0.05": 0.607293757331823,
+          "ECE": 0.4464445009298203,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.31176358889910133
+        },
+        "shift_3": {
+          "SegF1_micro": 0.08069751074486331,
+          "SegF1_per_image": 0.08970728966790413,
+          "AucPro_0.05": 0.594102917534742,
+          "ECE": 0.44644338497291586,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.18887309155433007
+        },
+        "underexposed": {
+          "SegF1_micro": 0.0999502877027776,
+          "SegF1_per_image": 0.11154368091404322,
+          "AucPro_0.05": 0.6339344882008372,
+          "ECE": 0.4464420005060347,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.11784093520220588
+        }
+      },
+      "paired_deltas": {
+        "overexposed": {
+          "SegF1_micro": {
+            "point": 0.0017851388296868526,
+            "lo": -0.00042527673239355627,
+            "hi": 0.004703592707437173,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": -0.0007338238121524093,
+            "lo": -0.0035894494347332453,
+            "hi": 0.001624499836678775,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.002173951486021397,
+            "lo": -0.002685277213790066,
+            "hi": 0.007382159379855241,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 1.3985524327519983e-07,
+            "lo": 1.3381500948983494e-08,
+            "hi": 5.642404090580588e-07,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_1": {
+          "SegF1_micro": {
+            "point": 0.011949227210929197,
+            "lo": -0.008690789081455161,
+            "hi": 0.029381245027514397,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.005161609092485225,
+            "lo": -0.0065927538723079444,
+            "hi": 0.016459652595041674,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.024302997343442434,
+            "lo": -0.016513062220873953,
+            "hi": 0.06481284340673449,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 3.179328137425941e-07,
+            "lo": -8.672821369737349e-07,
+            "hi": 1.96601942287905e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_2": {
+          "SegF1_micro": {
+            "point": 0.030213485227717038,
+            "lo": 0.002837073796620736,
+            "hi": 0.08026721598208159,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.0430995420558256,
+            "lo": 0.01137818001051465,
+            "hi": 0.07996861743979924,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.029692446267288064,
+            "lo": -0.0192906481736619,
+            "hi": 0.076440558055476,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -2.3580130398825894e-06,
+            "lo": -1.1698918123102808e-05,
+            "hi": 3.829361736674971e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_3": {
+          "SegF1_micro": {
+            "point": 0.021353892497956203,
+            "lo": 0.0024287318595229888,
+            "hi": 0.058017261688921726,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.023546382474092284,
+            "lo": 0.004924640373294867,
+            "hi": 0.044390015711345696,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.042883286064369086,
+            "lo": -0.0019987854473408548,
+            "hi": 0.08576795629474554,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -1.2420561354420379e-06,
+            "lo": -3.9371911624244695e-06,
+            "hi": 1.1983466115125793e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "underexposed": {
+          "SegF1_micro": {
+            "point": 0.0021011155400419146,
+            "lo": 0.000269411422464576,
+            "hi": 0.005386929635008052,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.001709991227953192,
+            "lo": -0.002029128703870494,
+            "hi": 0.0056251200834674395,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0030517153982738687,
+            "lo": -0.0008589535432654283,
+            "hi": 0.007395692494360034,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 1.4241074569598666e-07,
+            "lo": -1.0436062339996832e-07,
+            "hi": 3.839645756717469e-07,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        }
+      },
+      "coverage": {
+        "0.001": {
+          "overexposed": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0006171130166171474,
+            "achieved_median": 0.000409494038500817,
+            "achieved_p90": 0.0012617178321540463,
+            "ratio_to_nominal": 0.6171130166171473
+          },
+          "regular": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0006018992123083564,
+            "achieved_median": 0.0003801908214834543,
+            "achieved_p90": 0.0012540568131800395,
+            "ratio_to_nominal": 0.6018992123083563
+          },
+          "shift_1": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0006797466857643434,
+            "achieved_median": 0.000577639910130719,
+            "achieved_p90": 0.0013444914632397649,
+            "ratio_to_nominal": 0.6797466857643434
+          },
+          "shift_2": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0018683991823208903,
+            "achieved_median": 0.0015338178218186286,
+            "achieved_p90": 0.0029913147231934124,
+            "ratio_to_nominal": 1.8683991823208903
+          },
+          "shift_3": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0010557968551039867,
+            "achieved_median": 0.0008526970358455882,
+            "achieved_p90": 0.0014966465963185554,
+            "ratio_to_nominal": 1.0557968551039867
+          },
+          "underexposed": {
+            "threshold": 3.206096887588501,
+            "achieved_mean": 0.0006233406466333955,
+            "achieved_median": 0.0004312353196486928,
+            "achieved_p90": 0.0012843109799426419,
+            "ratio_to_nominal": 0.6233406466333955
+          }
+        },
+        "0.005": {
+          "overexposed": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.0032588526031610944,
+            "achieved_median": 0.0027365361384740347,
+            "achieved_p90": 0.006372269773794934,
+            "ratio_to_nominal": 0.6517705206322189
+          },
+          "regular": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.0032246922071686836,
+            "achieved_median": 0.0027580789552212608,
+            "achieved_p90": 0.0063501276330068974,
+            "ratio_to_nominal": 0.6449384414337367
+          },
+          "shift_1": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.004259447947618518,
+            "achieved_median": 0.004410274000862396,
+            "achieved_p90": 0.006435909114852256,
+            "ratio_to_nominal": 0.8518895895237035
+          },
+          "shift_2": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.007989244169910705,
+            "achieved_median": 0.007739057445915562,
+            "achieved_p90": 0.01111183086925418,
+            "ratio_to_nominal": 1.5978488339821408
+          },
+          "shift_3": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.005513676750303813,
+            "achieved_median": 0.005453684235222164,
+            "achieved_p90": 0.007925474169366835,
+            "ratio_to_nominal": 1.1027353500607626
+          },
+          "underexposed": {
+            "threshold": 2.500462770462036,
+            "achieved_mean": 0.003253733049012487,
+            "achieved_median": 0.0026885387944240195,
+            "achieved_p90": 0.006441324299247936,
+            "ratio_to_nominal": 0.6507466098024974
+          }
+        },
+        "0.01": {
+          "overexposed": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.006470322915434484,
+            "achieved_median": 0.0052449258245853055,
+            "achieved_p90": 0.011451312295751635,
+            "ratio_to_nominal": 0.6470322915434484
+          },
+          "regular": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.0064056198373147275,
+            "achieved_median": 0.00531316612862579,
+            "achieved_p90": 0.011219378702001634,
+            "ratio_to_nominal": 0.6405619837314728
+          },
+          "shift_1": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.009283120329728091,
+            "achieved_median": 0.00898283696362394,
+            "achieved_p90": 0.013415441786390217,
+            "ratio_to_nominal": 0.9283120329728091
+          },
+          "shift_2": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.014085251414098363,
+            "achieved_median": 0.014420394712162776,
+            "achieved_p90": 0.01931168300653595,
+            "ratio_to_nominal": 1.4085251414098363
+          },
+          "shift_3": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.011034657154021701,
+            "achieved_median": 0.011241239659926471,
+            "achieved_p90": 0.014852554370239846,
+            "ratio_to_nominal": 1.10346571540217
+          },
+          "underexposed": {
+            "threshold": 2.1843528747558594,
+            "achieved_mean": 0.006445672963848078,
+            "achieved_median": 0.0053858538858251636,
+            "achieved_p90": 0.011186866510927288,
+            "ratio_to_nominal": 0.6445672963848078
+          }
+        },
+        "0.05": {
+          "overexposed": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.03385296867716296,
+            "achieved_median": 0.03187351600796569,
+            "achieved_p90": 0.04300078191523179,
+            "ratio_to_nominal": 0.6770593735432592
+          },
+          "regular": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.0337489663079562,
+            "achieved_median": 0.03180649701286765,
+            "achieved_p90": 0.04297644139526379,
+            "ratio_to_nominal": 0.6749793261591239
+          },
+          "shift_1": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.049012125224398934,
+            "achieved_median": 0.047599651485097955,
+            "achieved_p90": 0.055222614762050655,
+            "ratio_to_nominal": 0.9802425044879787
+          },
+          "shift_2": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.046997311015758284,
+            "achieved_median": 0.04616667796977313,
+            "achieved_p90": 0.05809161197267046,
+            "ratio_to_nominal": 0.9399462203151656
+          },
+          "shift_3": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.051565188489955505,
+            "achieved_median": 0.050879584418402776,
+            "achieved_p90": 0.05915830524918301,
+            "ratio_to_nominal": 1.03130376979911
+          },
+          "underexposed": {
+            "threshold": 1.4675532579421997,
+            "achieved_mean": 0.03400723112466043,
+            "achieved_median": 0.03161980124080882,
+            "achieved_p90": 0.04338814899479951,
+            "ratio_to_nominal": 0.6801446224932085
+          }
+        }
+      }
+    },
+    "B2_quantile_map": {
+      "threshold": 0.2787162661552429,
+      "val_range": [
+        0.030220961198210716,
+        0.37774085998535156
+      ],
+      "rows": {
+        "overexposed": {
+          "SegF1_micro": 0.1090227461158574,
+          "SegF1_per_image": 0.10381964327903312,
+          "AucPro_0.05": 0.6348778626237231,
+          "ECE": 0.36327370601413594,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        },
+        "regular": {
+          "SegF1_micro": 0.10958989702365933,
+          "SegF1_per_image": 0.10427572030644676,
+          "AucPro_0.05": 0.6366434457995296,
+          "ECE": 0.36327370601413594,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        },
+        "shift_1": {
+          "SegF1_micro": 0.08756689471546766,
+          "SegF1_per_image": 0.09520915482016744,
+          "AucPro_0.05": 0.6153430049482614,
+          "ECE": 0.3632735145312928,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        },
+        "shift_2": {
+          "SegF1_micro": 0.0803462696031687,
+          "SegF1_per_image": 0.08281420650502856,
+          "AucPro_0.05": 0.6130681921215075,
+          "ECE": 0.363272046496162,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        },
+        "shift_3": {
+          "SegF1_micro": 0.08315910390802608,
+          "SegF1_per_image": 0.08915458471895998,
+          "AucPro_0.05": 0.5978219950953757,
+          "ECE": 0.3632736820787806,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        },
+        "underexposed": {
+          "SegF1_micro": 0.10599954339545559,
+          "SegF1_per_image": 0.1022464780597896,
+          "AucPro_0.05": 0.6325985006391025,
+          "ECE": 0.3632737060141359,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17057929942810457
+        }
+      },
+      "paired_deltas": {
+        "overexposed": {
+          "SegF1_micro": {
+            "point": 0.0005671509078019332,
+            "lo": -0.0008021510206971744,
+            "hi": 0.0021960215864748308,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.00045607702741364,
+            "lo": -0.0012843369218160968,
+            "hi": 0.0020526762811352056,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.00176558317580644,
+            "lo": -0.003568919742657907,
+            "hi": 0.007581505205321089,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 0.0,
+            "lo": -1.6653345369377348e-16,
+            "hi": 1.6653345369377348e-16,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_1": {
+          "SegF1_micro": {
+            "point": 0.022023002308191666,
+            "lo": 0.0024319900334991177,
+            "hi": 0.03304531542839263,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.009066565486279321,
+            "lo": 0.0003253143213262122,
+            "hi": 0.018610060583053905,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.021300440851268143,
+            "lo": -0.018498877388955275,
+            "hi": 0.0595918745791404,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 1.9148284313708075e-07,
+            "lo": -1.125759548578631e-06,
+            "hi": 1.6515395221405882e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_2": {
+          "SegF1_micro": {
+            "point": 0.029243627420490637,
+            "lo": 0.007653057737955093,
+            "hi": 0.04695765917370042,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.021461513801418197,
+            "lo": 0.0013096690352207012,
+            "hi": 0.04553638732703529,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.023575253678022046,
+            "lo": -0.02333808556146781,
+            "hi": 0.06971633162853626,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 1.6595179739287147e-06,
+            "lo": -5.551115123125783e-17,
+            "hi": 4.428040747572748e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_3": {
+          "SegF1_micro": {
+            "point": 0.026430793115633247,
+            "lo": 0.0031652161056077745,
+            "hi": 0.04246864821087115,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.015121135587486775,
+            "lo": 0.0007885346459631368,
+            "hi": 0.031850763703083616,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.03882145070415388,
+            "lo": -0.006799920342407805,
+            "hi": 0.080503750686044,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 2.3935355364379518e-08,
+            "lo": -1.6042671952348762e-06,
+            "hi": 1.651539522086465e-06,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "underexposed": {
+          "SegF1_micro": {
+            "point": 0.0035903536282037435,
+            "lo": 0.000815021940393849,
+            "hi": 0.0057015360995284195,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.0020292422466571536,
+            "lo": -0.0003046971118952031,
+            "hi": 0.005129858472955306,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0040449451604270825,
+            "lo": -0.00011908968785936666,
+            "hi": 0.008966273031468002,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 5.551115123125783e-17,
+            "lo": -1.6653345369377348e-16,
+            "hi": 1.1102230246251565e-16,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        }
+      },
+      "coverage": {
+        "0.001": {
+          "overexposed": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.000858065107346026,
+            "achieved_median": 0.000977469916867181,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.858065107346026
+          },
+          "regular": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.0008581303146248731,
+            "achieved_median": 0.0009780683678366916,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.858130314624873
+          },
+          "shift_1": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.0008879221360613728,
+            "achieved_median": 0.0009952746197488696,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.8879221360613727
+          },
+          "shift_2": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.0008969331835122231,
+            "achieved_median": 0.0009684388665734599,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.8969331835122232
+          },
+          "shift_3": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.0008927488466076944,
+            "achieved_median": 0.0009726277885503996,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.8927488466076944
+          },
+          "underexposed": {
+            "threshold": 0.28728485107421875,
+            "achieved_mean": 0.0008626496111420794,
+            "achieved_median": 0.0009810606226842442,
+            "achieved_p90": 0.000999899471507353,
+            "ratio_to_nominal": 0.8626496111420794
+          }
+        },
+        "0.005": {
+          "overexposed": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.004740919238165657,
+            "achieved_median": 0.004958964217020663,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.9481838476331313
+          },
+          "regular": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.004741926254939005,
+            "achieved_median": 0.004952979707325559,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.948385250987801
+          },
+          "shift_1": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.004781636673081341,
+            "achieved_median": 0.004949709996942087,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.9563273346162682
+          },
+          "shift_2": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.0047991296144383406,
+            "achieved_median": 0.004949311051991903,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.9598259228876681
+          },
+          "shift_3": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.0047977205577948885,
+            "achieved_median": 0.004954696808819397,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.9595441115589777
+          },
+          "underexposed": {
+            "threshold": 0.25944408774375916,
+            "achieved_mean": 0.004746590322342499,
+            "achieved_median": 0.004961358020898705,
+            "achieved_p90": 0.004999896280126634,
+            "ratio_to_nominal": 0.9493180644684999
+          }
+        },
+        "0.01": {
+          "overexposed": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.009683906569027744,
+            "achieved_median": 0.00994709391543125,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.9683906569027744
+          },
+          "regular": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.009686935678265136,
+            "achieved_median": 0.009945897080580697,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.9686935678265135
+          },
+          "shift_1": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.009729949903053179,
+            "achieved_median": 0.009947692332856528,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.9729949903053179
+          },
+          "shift_2": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.00973499229896645,
+            "achieved_median": 0.009946894442956157,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.973499229896645
+          },
+          "shift_3": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.00974994573602557,
+            "achieved_median": 0.009950883892458006,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.9749945736025569
+          },
+          "underexposed": {
+            "threshold": 0.24609240889549255,
+            "achieved_mean": 0.0096945469534135,
+            "achieved_median": 0.009945697608105604,
+            "achieved_p90": 0.009999992021548203,
+            "ratio_to_nominal": 0.9694546953413499
+          }
+        },
+        "0.05": {
+          "overexposed": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.04951163747341451,
+            "achieved_median": 0.04994671092827907,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.9902327494682902
+          },
+          "regular": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.04952214701495799,
+            "achieved_median": 0.04994671092827907,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.9904429402991597
+          },
+          "shift_1": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.04958444566289748,
+            "achieved_median": 0.04994671092827907,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.9916889132579495
+          },
+          "shift_2": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.04955977959219186,
+            "achieved_median": 0.04994671092827907,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.9911955918438372
+          },
+          "shift_3": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.0496231651839462,
+            "achieved_median": 0.04994790776312963,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.992463303678924
+          },
+          "underexposed": {
+            "threshold": 0.2160295844078064,
+            "achieved_mean": 0.04953166651459675,
+            "achieved_median": 0.04994671092827907,
+            "achieved_p90": 0.049999960107741014,
+            "ratio_to_nominal": 0.9906333302919349
+          }
+        }
+      }
+    },
+    "_selfcheck": {
+      "b3_vs_b0_pixel_disagreement": 1.0903884123093682e-07
+    },
+    "B3_global_affine": {
+      "threshold": 1.3419082164764404,
+      "val_range": [
+        -3.1110196113586426,
+        3.1218655109405518
+      ],
+      "rows": {
+        "overexposed": {
+          "SegF1_micro": 0.09827241458580023,
+          "SegF1_per_image": 0.10174840493966751,
+          "AucPro_0.05": 0.6392010250652789,
+          "ECE": 0.386281923358948,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.20647515190972218
+        },
+        "regular": {
+          "SegF1_micro": 0.10041176628898996,
+          "SegF1_per_image": 0.10334525496895591,
+          "AucPro_0.05": 0.6413168814584983,
+          "ECE": 0.3839503196891712,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.19433035258374184
+        },
+        "shift_1": {
+          "SegF1_micro": 0.043934318519954864,
+          "SegF1_per_image": 0.038525622984007524,
+          "AucPro_0.05": 0.6158911797160043,
+          "ECE": 0.4703918158030652,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.1840357562295751
+        },
+        "shift_2": {
+          "SegF1_micro": 0.043022059615448895,
+          "SegF1_per_image": 0.03560076772326824,
+          "AucPro_0.05": 0.6101880522239308,
+          "ECE": 0.48089012980975954,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.3422340941584967
+        },
+        "shift_3": {
+          "SegF1_micro": 0.039768514102898424,
+          "SegF1_per_image": 0.03559802700260113,
+          "AucPro_0.05": 0.5970340329552044,
+          "ECE": 0.4834185521951723,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 1.2857506446589053
+        },
+        "underexposed": {
+          "SegF1_micro": 0.09642552298008499,
+          "SegF1_per_image": 0.10311259586706747,
+          "AucPro_0.05": 0.6378298406720203,
+          "ECE": 0.38310849668543384,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.18816939210580064
+        }
+      },
+      "paired_deltas": {
+        "overexposed": {
+          "SegF1_micro": {
+            "point": 0.0021393517031897263,
+            "lo": -0.0007442532142348551,
+            "hi": 0.00614678226529578,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.001596850029288402,
+            "lo": -0.0009043492614888733,
+            "hi": 0.00407529942496352,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0021158563932194285,
+            "lo": -0.002723568399580997,
+            "hi": 0.006911271546477009,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.002331603669776805,
+            "lo": -0.0024398137665692945,
+            "hi": -0.002233073292464083,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_1": {
+          "SegF1_micro": {
+            "point": 0.05647744776903509,
+            "lo": 0.026356718873452308,
+            "hi": 0.10658108806512308,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06481963198494839,
+            "lo": 0.024637343622050983,
+            "hi": 0.1127026902538079,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.025425701742494033,
+            "lo": -0.014704419230016185,
+            "hi": 0.06352672544070273,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.08644149611389401,
+            "lo": -0.08821571070371602,
+            "hi": -0.08413943543329584,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_2": {
+          "SegF1_micro": {
+            "point": 0.05738970667354106,
+            "lo": 0.02715075499489957,
+            "hi": 0.11042864795691426,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06774448724568767,
+            "lo": 0.024753771566138692,
+            "hi": 0.11971702933014017,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.0311288292345675,
+            "lo": -0.02024742734007554,
+            "hi": 0.079895567023192,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.09693981012058833,
+            "lo": -0.09867205541926048,
+            "hi": -0.09507641187910007,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_3": {
+          "SegF1_micro": {
+            "point": 0.06064325218609153,
+            "lo": 0.031105598408131707,
+            "hi": 0.11046565669351442,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.06774722796635478,
+            "lo": 0.02760094873919313,
+            "hi": 0.11605453082053713,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.04428284850329389,
+            "lo": -0.001877556847730069,
+            "hi": 0.08525167756415324,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.09946823250600112,
+            "lo": -0.1018353401750442,
+            "hi": -0.09693526470913216,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "underexposed": {
+          "SegF1_micro": {
+            "point": 0.0039862433089049715,
+            "lo": -0.0015053414009412898,
+            "hi": 0.008859787141255585,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.0002326591018884383,
+            "lo": -0.0041924906668507535,
+            "hi": 0.004126356520648868,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0034870407864779907,
+            "lo": -0.0004181609450855592,
+            "hi": 0.007652071220049094,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": 0.0008418230037373631,
+            "lo": 0.0007174938513881526,
+            "hi": 0.0009765212943403267,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        }
+      },
+      "coverage": {
+        "0.001": {
+          "overexposed": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.0011466601818199032,
+            "achieved_median": 0.0008658487453877632,
+            "achieved_p90": 0.002137467128778595,
+            "ratio_to_nominal": 1.1466601818199031
+          },
+          "regular": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.0010657687204211714,
+            "achieved_median": 0.0008152440057025191,
+            "achieved_p90": 0.0020433612898284317,
+            "ratio_to_nominal": 1.0657687204211714
+          },
+          "shift_1": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.006836564377446185,
+            "achieved_median": 0.006028856087191813,
+            "achieved_p90": 0.010552797575301781,
+            "ratio_to_nominal": 6.8365643774461855
+          },
+          "shift_2": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.008519551346006092,
+            "achieved_median": 0.0077620962640027776,
+            "achieved_p90": 0.012486920958241743,
+            "ratio_to_nominal": 8.519551346006091
+          },
+          "shift_3": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.007507812271912413,
+            "achieved_median": 0.006942199287600627,
+            "achieved_p90": 0.011532302997626328,
+            "ratio_to_nominal": 7.507812271912413
+          },
+          "underexposed": {
+            "threshold": 1.4993096590042114,
+            "achieved_mean": 0.0010362487112934625,
+            "achieved_median": 0.0008258160468824148,
+            "achieved_p90": 0.002019305919323207,
+            "ratio_to_nominal": 1.0362487112934624
+          }
+        },
+        "0.005": {
+          "overexposed": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.005169832099630667,
+            "achieved_median": 0.003985260008169364,
+            "achieved_p90": 0.00904098211550245,
+            "ratio_to_nominal": 1.0339664199261334
+          },
+          "regular": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.004890501301997347,
+            "achieved_median": 0.003919035718139808,
+            "achieved_p90": 0.008642258986928105,
+            "ratio_to_nominal": 0.9781002603994693
+          },
+          "shift_1": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.03486038354400809,
+            "achieved_median": 0.03392867223341152,
+            "achieved_p90": 0.044577445235906864,
+            "ratio_to_nominal": 6.972076708801618
+          },
+          "shift_2": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.030991167773287937,
+            "achieved_median": 0.030968527452056697,
+            "achieved_p90": 0.04512331555978615,
+            "ratio_to_nominal": 6.1982335546575875
+          },
+          "shift_3": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.03760260101493352,
+            "achieved_median": 0.036307601199412266,
+            "achieved_p90": 0.05177423650120831,
+            "ratio_to_nominal": 7.520520202986703
+          },
+          "underexposed": {
+            "threshold": 1.000001072883606,
+            "achieved_mean": 0.004735864820112654,
+            "achieved_median": 0.0038127026526756534,
+            "achieved_p90": 0.008188564325469772,
+            "ratio_to_nominal": 0.9471729640225308
+          }
+        },
+        "0.01": {
+          "overexposed": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.010221699851443243,
+            "achieved_median": 0.008214882217019987,
+            "achieved_p90": 0.01666557608036087,
+            "ratio_to_nominal": 1.0221699851443242
+          },
+          "regular": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.009704577940286443,
+            "achieved_median": 0.007901304210883897,
+            "achieved_p90": 0.01597418243276994,
+            "ratio_to_nominal": 0.9704577940286443
+          },
+          "shift_1": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.07248349599051722,
+            "achieved_median": 0.0718646908309184,
+            "achieved_p90": 0.08628958907781863,
+            "ratio_to_nominal": 7.248349599051722
+          },
+          "shift_2": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.05753235816243811,
+            "achieved_median": 0.05651794964298656,
+            "achieved_p90": 0.07675718289301486,
+            "ratio_to_nominal": 5.753235816243811
+          },
+          "shift_3": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.07737683358354114,
+            "achieved_median": 0.07746704795318826,
+            "achieved_p90": 0.09724835236481495,
+            "ratio_to_nominal": 7.737683358354114
+          },
+          "underexposed": {
+            "threshold": 0.760550856590271,
+            "achieved_mean": 0.009410995062270873,
+            "achieved_median": 0.007648941738153595,
+            "achieved_p90": 0.01543547693491367,
+            "ratio_to_nominal": 0.9410995062270873
+          }
+        },
+        "0.05": {
+          "overexposed": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.057584410106961054,
+            "achieved_median": 0.055202614840749675,
+            "achieved_p90": 0.07657141501464367,
+            "ratio_to_nominal": 1.151688202139221
+          },
+          "regular": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.05456108962649687,
+            "achieved_median": 0.05169636456118006,
+            "achieved_p90": 0.07283482161858314,
+            "ratio_to_nominal": 1.0912217925299372
+          },
+          "shift_1": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.2823898931042183,
+            "achieved_median": 0.28668751436121326,
+            "achieved_p90": 0.30735460958606703,
+            "ratio_to_nominal": 5.647797862084365
+          },
+          "shift_2": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.27914970033357006,
+            "achieved_median": 0.28380194044350143,
+            "achieved_p90": 0.30054927820846,
+            "ratio_to_nominal": 5.5829940066714006
+          },
+          "shift_3": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.3057039962989265,
+            "achieved_median": 0.31380942018022945,
+            "achieved_p90": 0.33154883125960405,
+            "ratio_to_nominal": 6.114079925978529
+          },
+          "underexposed": {
+            "threshold": 0.22139044106006622,
+            "achieved_mean": 0.0529885857071663,
+            "achieved_median": 0.049784342447916664,
+            "achieved_p90": 0.070573739557887,
+            "ratio_to_nominal": 1.059771714143326
+          }
+        }
+      }
+    },
+    "C2_robust_conformal": {
+      "threshold": 2.8090274333953857,
+      "val_range": [
+        -5.599940776824951,
+        6.681898593902588
+      ],
+      "rows": {
+        "overexposed": {
+          "SegF1_micro": 0.09588417921917394,
+          "SegF1_per_image": 0.07789885566196159,
+          "AucPro_0.05": 0.637403140068091,
+          "ECE": 0.43346574095304746,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.2787942325367647
+        },
+        "regular": {
+          "SegF1_micro": 0.0968833553106081,
+          "SegF1_per_image": 0.07865997580945809,
+          "AucPro_0.05": 0.6387708769191354,
+          "ECE": 0.4334220698771669,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.27664244408700983
+        },
+        "shift_1": {
+          "SegF1_micro": 0.08933894370441235,
+          "SegF1_per_image": 0.1105387075966073,
+          "AucPro_0.05": 0.6100486641289505,
+          "ECE": 0.44520499197489644,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.13379065819035948
+        },
+        "shift_2": {
+          "SegF1_micro": 0.06262687471595213,
+          "SegF1_per_image": 0.05326020546842983,
+          "AucPro_0.05": 0.6116318892110129,
+          "ECE": 0.44452503724788894,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.47040712443831695
+        },
+        "shift_3": {
+          "SegF1_micro": 0.08343075153536575,
+          "SegF1_per_image": 0.09039009945854043,
+          "AucPro_0.05": 0.5951168947226998,
+          "ECE": 0.4469654187293878,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.17777985217524508
+        },
+        "underexposed": {
+          "SegF1_micro": 0.09324153589804625,
+          "SegF1_per_image": 0.0777841853614265,
+          "AucPro_0.05": 0.6349559342581309,
+          "ECE": 0.4337053769606259,
+          "ClassF1": 0.75,
+          "ClassF1_always_reject": 0.7499999999999999,
+          "flagged_pct": 0.2743111404718137
+        }
+      },
+      "paired_deltas": {
+        "overexposed": {
+          "SegF1_micro": {
+            "point": 0.0009991760914341563,
+            "lo": -0.0004015673018731916,
+            "hi": 0.0028042487551313074,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.0007611201474965051,
+            "lo": -0.0003990490468698078,
+            "hi": 0.001973706072408835,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.00136773685104441,
+            "lo": -0.004116053965945074,
+            "hi": 0.007079144855034208,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -4.367107588054697e-05,
+            "lo": -0.00017671252067085475,
+            "hi": 9.544560974886485e-05,
+            "excludes_zero": false
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_1": {
+          "SegF1_micro": {
+            "point": 0.007544411606195747,
+            "lo": -0.059462653028927656,
+            "hi": 0.04016762342416221,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": -0.031878731787149214,
+            "lo": -0.06392578525707845,
+            "hi": -0.0025263477308707714,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.02872221279018483,
+            "lo": -0.007925862226692424,
+            "hi": 0.06659357796720589,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.01178292209772952,
+            "lo": -0.013164149733610245,
+            "hi": -0.010270427713055811,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_2": {
+          "SegF1_micro": {
+            "point": 0.03425648059465597,
+            "lo": 0.015198956711189955,
+            "hi": 0.054267240884072615,
+            "excludes_zero": true
+          },
+          "SegF1_per_image": {
+            "point": 0.025399770341028263,
+            "lo": 0.007580042477307485,
+            "hi": 0.048825157930037215,
+            "excludes_zero": true
+          },
+          "AucPro_0.05": {
+            "point": 0.02713898770812251,
+            "lo": -0.020791669471803102,
+            "hi": 0.07175424957817703,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.011102967370722028,
+            "lo": -0.012439879233081682,
+            "hi": -0.009679415669613082,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "shift_3": {
+          "SegF1_micro": {
+            "point": 0.01345260377524235,
+            "lo": -0.03743422332177608,
+            "hi": 0.043988590597367545,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": -0.011730123649082339,
+            "lo": -0.03196576392333006,
+            "hi": 0.008808985734737684,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.04365398219643557,
+            "lo": 9.843483371926622e-05,
+            "hi": 0.08487798085637374,
+            "excludes_zero": true
+          },
+          "ECE": {
+            "point": -0.01354334885222086,
+            "lo": -0.014654759633599395,
+            "hi": -0.012340622742787848,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        },
+        "underexposed": {
+          "SegF1_micro": {
+            "point": 0.0036418194125618503,
+            "lo": -0.00030081841446336197,
+            "hi": 0.007999073109122633,
+            "excludes_zero": false
+          },
+          "SegF1_per_image": {
+            "point": 0.0008757904480315853,
+            "lo": -0.0008004272144607087,
+            "hi": 0.002820805225308543,
+            "excludes_zero": false
+          },
+          "AucPro_0.05": {
+            "point": 0.0038149426610044612,
+            "lo": -0.00032650502989936824,
+            "hi": 0.008466930001779342,
+            "excludes_zero": false
+          },
+          "ECE": {
+            "point": -0.0002833070834589724,
+            "lo": -0.0004216289917254243,
+            "hi": -0.00016399216950222368,
+            "excludes_zero": true
+          },
+          "ClassF1": {
+            "point": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "excludes_zero": false
+          }
+        }
+      },
+      "coverage": {
+        "0.001": {
+          "overexposed": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.000614212243163702,
+            "achieved_median": 0.0005098230698529412,
+            "achieved_p90": 0.0010954955745571778,
+            "ratio_to_nominal": 0.614212243163702
+          },
+          "regular": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.0006032554538739894,
+            "achieved_median": 0.000475515727124183,
+            "achieved_p90": 0.0011103371586010386,
+            "ratio_to_nominal": 0.6032554538739894
+          },
+          "shift_1": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.0002046378692607927,
+            "achieved_median": 7.361048245187939e-05,
+            "achieved_p90": 0.0005224689159517978,
+            "ratio_to_nominal": 0.20463786926079272
+          },
+          "shift_2": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.0009807494176903937,
+            "achieved_median": 0.0009089451210171569,
+            "achieved_p90": 0.0018188514692444161,
+            "ratio_to_nominal": 0.9807494176903937
+          },
+          "shift_3": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.0002667822801817791,
+            "achieved_median": 0.0001073101766748366,
+            "achieved_p90": 0.0005441004073128029,
+            "ratio_to_nominal": 0.26678228018177913
+          },
+          "underexposed": {
+            "threshold": 3.530576229095459,
+            "achieved_mean": 0.0006099156689599781,
+            "achieved_median": 0.0004789065691380719,
+            "achieved_p90": 0.0011041519501017673,
+            "ratio_to_nominal": 0.6099156689599781
+          }
+        },
+        "0.005": {
+          "overexposed": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.004075362741505702,
+            "achieved_median": 0.003494159346193058,
+            "achieved_p90": 0.0066969705394352,
+            "ratio_to_nominal": 0.8150725483011404
+          },
+          "regular": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.004038079083375499,
+            "achieved_median": 0.0033632134881322762,
+            "achieved_p90": 0.0068587438062517716,
+            "ratio_to_nominal": 0.8076158166750999
+          },
+          "shift_1": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.002263109954468884,
+            "achieved_median": 0.0018229048715416734,
+            "achieved_p90": 0.004009134649387038,
+            "ratio_to_nominal": 0.45262199089377675
+          },
+          "shift_2": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.007037346746824883,
+            "achieved_median": 0.006647446576286764,
+            "achieved_p90": 0.009974300917326881,
+            "ratio_to_nominal": 1.4074693493649766
+          },
+          "shift_3": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.002955228244461667,
+            "achieved_median": 0.0027116922696462137,
+            "achieved_p90": 0.005177725763866696,
+            "ratio_to_nominal": 0.5910456488923334
+          },
+          "underexposed": {
+            "threshold": 2.568502902984619,
+            "achieved_mean": 0.004009491617030045,
+            "achieved_median": 0.0035176970982539577,
+            "achieved_p90": 0.006622967943714187,
+            "ratio_to_nominal": 0.801898323406009
+          }
+        },
+        "0.01": {
+          "overexposed": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.008730169390555723,
+            "achieved_median": 0.007501539841196896,
+            "achieved_p90": 0.013182299087595056,
+            "ratio_to_nominal": 0.8730169390555722
+          },
+          "regular": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.008687017024830445,
+            "achieved_median": 0.007575660830046277,
+            "achieved_p90": 0.013183659843046619,
+            "ratio_to_nominal": 0.8687017024830445
+          },
+          "shift_1": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.0064775076208941525,
+            "achieved_median": 0.005934372446895425,
+            "achieved_p90": 0.009044862644644503,
+            "ratio_to_nominal": 0.6477507620894153
+          },
+          "shift_2": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.014087533217128545,
+            "achieved_median": 0.013243631599775327,
+            "achieved_p90": 0.018665080407078552,
+            "ratio_to_nominal": 1.4087533217128545
+          },
+          "shift_3": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.007635499989038972,
+            "achieved_median": 0.007219302108864379,
+            "achieved_p90": 0.01121639578655116,
+            "ratio_to_nominal": 0.7635499989038972
+          },
+          "underexposed": {
+            "threshold": 2.1637043952941895,
+            "achieved_mean": 0.008680959189087867,
+            "achieved_median": 0.007887738308268697,
+            "achieved_p90": 0.012870656493801832,
+            "ratio_to_nominal": 0.8680959189087867
+          }
+        },
+        "0.05": {
+          "overexposed": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.04759028499350476,
+            "achieved_median": 0.04688126050567726,
+            "achieved_p90": 0.05281895272739048,
+            "ratio_to_nominal": 0.9518056998700952
+          },
+          "regular": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.047537822311762803,
+            "achieved_median": 0.0468208004827224,
+            "achieved_p90": 0.0530356656715799,
+            "ratio_to_nominal": 0.950756446235256
+          },
+          "shift_1": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.04754508447252138,
+            "achieved_median": 0.04658467696476478,
+            "achieved_p90": 0.05104852813521242,
+            "ratio_to_nominal": 0.9509016894504275
+          },
+          "shift_2": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.054547491123958874,
+            "achieved_median": 0.05373965992647059,
+            "achieved_p90": 0.05931472279667075,
+            "ratio_to_nominal": 1.0909498224791774
+          },
+          "shift_3": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.04966640023299273,
+            "achieved_median": 0.04945320911419238,
+            "achieved_p90": 0.05296193038442422,
+            "ratio_to_nominal": 0.9933280046598545
+          },
+          "underexposed": {
+            "threshold": 1.3351701498031616,
+            "achieved_mean": 0.047535128099053914,
+            "achieved_median": 0.047494127859477125,
+            "achieved_p90": 0.05291222563216691,
+            "ratio_to_nominal": 0.9507025619810783
+          }
+        }
+      }
+    }
+  }
+}

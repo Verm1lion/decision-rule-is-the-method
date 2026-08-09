@@ -1,0 +1,39 @@
+{
+  "question": "finest miscoverage level expressible distribution-free from the validation split alone",
+  "rule": "a one-sided conformal/tolerance bound needs the ceil((n+1)(1-alpha))-th order statistic; alpha < 1/(n+1) is unreachable at any confidence",
+  "unit": "one calibration score per validation IMAGE (per-image guarantee)",
+  "objects": {
+    "vial": {
+      "n_validation": 41,
+      "finest_distribution_free_alpha": 0.023809523809523808
+    },
+    "fabric": {
+      "n_validation": 43,
+      "finest_distribution_free_alpha": 0.022727272727272728
+    },
+    "sheet_metal": {
+      "n_validation": 19,
+      "finest_distribution_free_alpha": 0.05
+    },
+    "walnuts": {
+      "n_validation": 48,
+      "finest_distribution_free_alpha": 0.02040816326530612
+    },
+    "rice": {
+      "n_validation": 35,
+      "finest_distribution_free_alpha": 0.027777777777777776
+    },
+    "fruit_jelly": {
+      "n_validation": 37,
+      "finest_distribution_free_alpha": 0.02631578947368421
+    },
+    "wallplugs": {
+      "n_validation": 33,
+      "finest_distribution_free_alpha": 0.029411764705882353
+    },
+    "can": {
+      "n_validation": 46,
+      "finest_distribution_free_alpha": 0.02127659574468085
+    }
+  }
+}

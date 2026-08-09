@@ -1,0 +1,210 @@
+{
+  "verdict": {
+    "frozen_source": "experiments/EXP-02.md (2026-07-28)",
+    "q_primary": "0.05",
+    "bars": {
+      "regular_in_band": {
+        "objects": [
+          "fabric",
+          "sheet_metal",
+          "rice",
+          "wallplugs"
+        ],
+        "count": 4,
+        "bar": 4
+      },
+      "photometric_in_band": {
+        "objects": [
+          "fabric",
+          "sheet_metal",
+          "rice",
+          "wallplugs"
+        ],
+        "count": 4,
+        "bar": 3
+      },
+      "visa_supporting": {
+        "objects": [
+          "visa_pcb1",
+          "visa_candle",
+          "visa_cashew",
+          "visa_macaroni1"
+        ],
+        "count": 4,
+        "bar": 2
+      },
+      "segf1_guard_violations": [
+        "walnuts",
+        "fruit_jelly"
+      ]
+    },
+    "verdict_by_frozen_bars": "PARTIAL",
+    "verdict": "DEGENERATE -- no method",
+    "structural_identity_note": "C4's conformal layer is inert on transported validation images (all per-image thresholds identical), so C4 == B2 in coverage; see the degeneracy block. A SUCCESS here certifies B2's own q=0.05 behaviour, not a new method. The count bars pass for exactly that reason, while the pre-registered SegF1 protection against C2 fails -- which is the substantive half of the result."
+  },
+  "degeneracy": {
+    "max_abs_c_o_minus_1": 1.6018966456310402e-05,
+    "max_threshold_gap_b2c_vs_b2": 0.0,
+    "max_threshold_gap_c4_vs_b2": 1.0252743959313082e-06,
+    "max_coverage_ratio_gap_c4_vs_b2": 6.635592137615998e-05,
+    "b2c_is_b2": true,
+    "c4_is_b2": true,
+    "reading": "Quantile transport maps every defect-free validation image onto the reference distribution BY CONSTRUCTION, so the leave-one-out achieved rate is exactly q and c_o is the identity: the estimator cannot see the offset, which lives in the interaction with DEFECTIVE images. Both new rules therefore reduce to B2 and no method exists, whatever the count bars say."
+  },
+  "identity": {
+    "vial": {
+      "0.05": {
+        "c_o": 0.9999999999999999,
+        "thr_gap_c4_vs_b2": 1.1678785087620991e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.499024644002205e-06
+      },
+      "0.01": {
+        "c_o": 1.0,
+        "thr_gap_c4_vs_b2": 5.310773850686346e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 2.6474709383550454e-05
+      }
+    },
+    "fabric": {
+      "0.05": {
+        "c_o": 0.9999992021548202,
+        "thr_gap_c4_vs_b2": 4.470348369256527e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 4.024374360533933e-06
+      },
+      "0.01": {
+        "c_o": 0.9999992021548205,
+        "thr_gap_c4_vs_b2": 4.693865816862708e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.9182072542145434e-05
+      }
+    },
+    "sheet_metal": {
+      "0.05": {
+        "c_o": 0.9999991032483929,
+        "thr_gap_c4_vs_b2": 3.0733645038638624e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 4.504749775424699e-06
+      },
+      "0.01": {
+        "c_o": 0.9999901357323232,
+        "thr_gap_c4_vs_b2": 3.84449958534816e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 2.009308000072707e-05
+      }
+    },
+    "walnuts": {
+      "0.05": {
+        "c_o": 0.9999992021548202,
+        "thr_gap_c4_vs_b2": 6.705522553884791e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 3.6962930531903027e-06
+      },
+      "0.01": {
+        "c_o": 0.9999992021548205,
+        "thr_gap_c4_vs_b2": 7.823109687832286e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.4417701884483769e-05
+      }
+    },
+    "rice": {
+      "0.05": {
+        "c_o": 0.9999992021548202,
+        "thr_gap_c4_vs_b2": 1.9557774115497306e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 3.99641175330423e-06
+      },
+      "0.01": {
+        "c_o": 0.9999992021548205,
+        "thr_gap_c4_vs_b2": 1.788139358804841e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.9063045082590158e-05
+      }
+    },
+    "fruit_jelly": {
+      "0.05": {
+        "c_o": 1.0000000000000002,
+        "thr_gap_c4_vs_b2": 1.6987323764316997e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.3307190889538845e-06
+      },
+      "0.01": {
+        "c_o": 1.0000000000000002,
+        "thr_gap_c4_vs_b2": 5.753338338243541e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 2.522148771821886e-05
+      }
+    },
+    "wallplugs": {
+      "0.05": {
+        "c_o": 0.9999992021548202,
+        "thr_gap_c4_vs_b2": 6.705522553884791e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 3.9957357182984765e-06
+      },
+      "0.01": {
+        "c_o": 0.9999992021548203,
+        "thr_gap_c4_vs_b2": 7.823109687832286e-09,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.9168903800492743e-05
+      }
+    },
+    "visa_pcb1": {
+      "0.05": {
+        "c_o": 1.0,
+        "thr_gap_c4_vs_b2": 6.193295120845987e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.2874217036329405e-05
+      },
+      "0.01": {
+        "c_o": 1.0000133130974251,
+        "thr_gap_c4_vs_b2": 3.222562372853788e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.331562409644942e-05
+      }
+    },
+    "visa_candle": {
+      "0.05": {
+        "c_o": 1.00000533435753,
+        "thr_gap_c4_vs_b2": 3.4831464292700565e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.3354042471380723e-05
+      },
+      "0.01": {
+        "c_o": 0.999991998463705,
+        "thr_gap_c4_vs_b2": 4.999339585365359e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.441580547844605e-05
+      }
+    },
+    "visa_cashew": {
+      "0.05": {
+        "c_o": 0.9999973301722572,
+        "thr_gap_c4_vs_b2": 1.2852251540795834e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.28305699090836e-05
+      },
+      "0.01": {
+        "c_o": 0.9999839810335437,
+        "thr_gap_c4_vs_b2": 1.0710209607384114e-07,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.415284954619516e-05
+      }
+    },
+    "visa_macaroni1": {
+      "0.05": {
+        "c_o": 1.0,
+        "thr_gap_c4_vs_b2": 7.431954145153963e-08,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 1.3338171767518503e-05
+      },
+      "0.01": {
+        "c_o": 1.0,
+        "thr_gap_c4_vs_b2": 1.0252743959313082e-06,
+        "ratio_gap_b2c_vs_b2": 0.0,
+        "ratio_gap_c4_vs_b2": 6.635592137615998e-05
+      }
+    }
+  }
+}

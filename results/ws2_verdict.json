@@ -1,0 +1,112 @@
+{
+  "objects": {
+    "visa_pcb1": {
+      "k1": {
+        "class_f1": 0.6666666666666666,
+        "trivial": 0.6666666666666666,
+        "exact": true,
+        "n_good_accepted": 0,
+        "n_anomalous_missed": 0
+      },
+      "k3_ratio_q001_native": 7.4852734182086875,
+      "k2_order_256sq": [
+        "B1",
+        "C2",
+        "B0",
+        "B2"
+      ],
+      "k2_order_native": [
+        "B1",
+        "C2",
+        "B2",
+        "B0"
+      ],
+      "k2_winner_flip": false,
+      "k5_ece_b0": 0.11248350821778236,
+      "k5_ece_b1": 0.10284252475057867
+    },
+    "visa_candle": {
+      "k1": {
+        "class_f1": 0.6666666666666666,
+        "trivial": 0.6666666666666666,
+        "exact": true,
+        "n_good_accepted": 0,
+        "n_anomalous_missed": 0
+      },
+      "k3_ratio_q001_native": 5.480564884914599,
+      "k2_order_256sq": [
+        "B2",
+        "B1",
+        "C2",
+        "B0"
+      ],
+      "k2_order_native": [
+        "B2",
+        "C2",
+        "B1",
+        "B0"
+      ],
+      "k2_winner_flip": false,
+      "k5_ece_b0": 0.03871262478747686,
+      "k5_ece_b1": 0.08987725802316532
+    },
+    "visa_cashew": {
+      "k1": {
+        "class_f1": 0.8,
+        "trivial": 0.8,
+        "exact": true,
+        "n_good_accepted": 0,
+        "n_anomalous_missed": 0
+      },
+      "k3_ratio_q001_native": 6.545806204082374,
+      "k2_order_256sq": [
+        "B0",
+        "B1",
+        "B2",
+        "C2"
+      ],
+      "k2_order_native": [
+        "B0",
+        "B1",
+        "B2",
+        "C2"
+      ],
+      "k2_winner_flip": false,
+      "k5_ece_b0": 0.09776472281916915,
+      "k5_ece_b1": 0.13167356688412982
+    },
+    "visa_macaroni1": {
+      "k1": {
+        "class_f1": 0.6666666666666666,
+        "trivial": 0.6666666666666666,
+        "exact": true,
+        "n_good_accepted": 0,
+        "n_anomalous_missed": 0
+      },
+      "k3_ratio_q001_native": 1.310177658937869,
+      "k2_order_256sq": [
+        "B1",
+        "C2",
+        "B2",
+        "B0"
+      ],
+      "k2_order_native": [
+        "B2",
+        "B1",
+        "C2",
+        "B0"
+      ],
+      "k2_winner_flip": true,
+      "k5_ece_b0": 0.08644106163572098,
+      "k5_ece_b1": 0.14446551963305868
+    }
+  },
+  "summary": {
+    "n_objects": 4,
+    "k1_exact": 4,
+    "k1_rejects_all": 4,
+    "k2_winner_flips": 1,
+    "k5_b1_worse": 3,
+    "note": "K5 spread-collapse and all illumination findings untestable on VisA (single condition); absence here is study design, not evidence"
+  }
+}

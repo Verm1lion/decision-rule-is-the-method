@@ -1,0 +1,686 @@
+{
+  "n_units": 24,
+  "expected_units": 24,
+  "carriers": {
+    "padim": {
+      "K2": {
+        "per_object": {
+          "vial": {
+            "verdict": "partial (flip, margin below 10%)",
+            "flip": true,
+            "verdict_top2": "partial (flip, margin below 10%)",
+            "winner_drop_ranks": 1,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 3.3303,
+                "B1": 3.822,
+                "B2": 0.55,
+                "C2": 3.3608
+              },
+              "rank": [
+                "B2",
+                "B0",
+                "C2",
+                "B1"
+              ],
+              "winner": "B2",
+              "margin": 2.7803,
+              "margin_needed": 0.3822,
+              "margin_ok": true,
+              "top2_relative": 0.8349,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 2.66,
+              "stat": {
+                "B0": 0.3108,
+                "B1": 0.9114,
+                "B2": 0.338,
+                "C2": 1.5589
+              },
+              "rank": [
+                "B0",
+                "B2",
+                "B1",
+                "C2"
+              ],
+              "winner": "B0",
+              "margin": 0.0272,
+              "margin_needed": 0.1559,
+              "margin_ok": false,
+              "top2_relative": 0.0804,
+              "margin_ok_top2": false
+            }
+          },
+          "sheet_metal": {
+            "verdict": "refuted",
+            "flip": false,
+            "verdict_top2": "refuted",
+            "winner_drop_ranks": 0,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 1.3486,
+                "B1": 1.2487,
+                "B2": 0.058,
+                "C2": 9.4811
+              },
+              "rank": [
+                "B2",
+                "B1",
+                "B0",
+                "C2"
+              ],
+              "winner": "B2",
+              "margin": 1.1907,
+              "margin_needed": 0.9481,
+              "margin_ok": true,
+              "top2_relative": 0.9536,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 4.461,
+              "stat": {
+                "B0": 0.3887,
+                "B1": 2.4581,
+                "B2": 0.0848,
+                "C2": 0.1432
+              },
+              "rank": [
+                "B2",
+                "C2",
+                "B0",
+                "B1"
+              ],
+              "winner": "B2",
+              "margin": 0.0583,
+              "margin_needed": 0.2458,
+              "margin_ok": false,
+              "top2_relative": 0.4075,
+              "margin_ok_top2": true
+            }
+          },
+          "wallplugs": {
+            "verdict": "refuted",
+            "flip": false,
+            "verdict_top2": "refuted",
+            "winner_drop_ranks": 0,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 0.8424,
+                "B1": 0.3015,
+                "B2": 0.0095,
+                "C2": 2.0381
+              },
+              "rank": [
+                "B2",
+                "B1",
+                "B0",
+                "C2"
+              ],
+              "winner": "B2",
+              "margin": 0.292,
+              "margin_needed": 0.2038,
+              "margin_ok": true,
+              "top2_relative": 0.9685,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 5.014,
+              "stat": {
+                "B0": 0.3961,
+                "B1": 0.3748,
+                "B2": 0.0095,
+                "C2": 0.5121
+              },
+              "rank": [
+                "B2",
+                "B1",
+                "B0",
+                "C2"
+              ],
+              "winner": "B2",
+              "margin": 0.3653,
+              "margin_needed": 0.0512,
+              "margin_ok": true,
+              "top2_relative": 0.9747,
+              "margin_ok_top2": true
+            }
+          }
+        },
+        "overall": "REFUTED (0 replicated + 1 partial of 3)",
+        "sensitivity": {
+          "corrected_normaliser": "(runner_up - winner)/runner_up >= 10%",
+          "alt_overall": "REFUTED (0 replicated + 1 partial of 3)",
+          "note": "disclosed per D-055; forward-looking definition only, NOT applied here"
+        }
+      },
+      "K3": {
+        "gate": "B0 in-band fraction <= 0.1429 (1/7)",
+        "per_object": {
+          "vial": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.5714,
+                "in_band": 4,
+                "n_conditions": 7
+              },
+              "B1": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              },
+              "B2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              },
+              "C2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              }
+            },
+            "b0_fraction": 0.5714,
+            "verdict": "refuted",
+            "alt_verdict": "refuted",
+            "b0_shift_split": {
+              "shifted_in_band": 2,
+              "n_shifted": 4,
+              "unshifted_in_band": 2,
+              "n_unshifted": 3
+            }
+          },
+          "sheet_metal": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.1667,
+                "in_band": 1,
+                "n_conditions": 6
+              },
+              "B1": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 6
+              },
+              "B2": {
+                "fraction": 1.0,
+                "in_band": 6,
+                "n_conditions": 6
+              },
+              "C2": {
+                "fraction": 0.6667,
+                "in_band": 4,
+                "n_conditions": 6
+              }
+            },
+            "b0_fraction": 0.1667,
+            "verdict": "refuted",
+            "alt_verdict": "replicated",
+            "b0_shift_split": {
+              "shifted_in_band": 0,
+              "n_shifted": 3,
+              "unshifted_in_band": 1,
+              "n_unshifted": 3
+            }
+          },
+          "wallplugs": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.1667,
+                "in_band": 1,
+                "n_conditions": 6
+              },
+              "B1": {
+                "fraction": 0.1667,
+                "in_band": 1,
+                "n_conditions": 6
+              },
+              "B2": {
+                "fraction": 1.0,
+                "in_band": 6,
+                "n_conditions": 6
+              },
+              "C2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 6
+              }
+            },
+            "b0_fraction": 0.1667,
+            "verdict": "refuted",
+            "alt_verdict": "replicated",
+            "b0_shift_split": {
+              "shifted_in_band": 1,
+              "n_shifted": 3,
+              "unshifted_in_band": 0,
+              "n_unshifted": 3
+            }
+          }
+        },
+        "overall": "REFUTED (0 replicated + 0 partial of 3)",
+        "sensitivity": {
+          "alt_gate": "at most one in-band condition (1/7 read as a count, not a ratio)",
+          "alt_overall": "REPLICATED (2/3 objects)",
+          "note": "disclosed for auditor ruling; the literal gate above is the verdict"
+        },
+        "non_b0_spread": {
+          "min": 0.0,
+          "max": 1.0,
+          "n_pairs": 9,
+          "note": "reported, not a gate (D-053): object-to-object unpredictability"
+        }
+      },
+      "K4": {
+        "per_object": {
+          "vial": {
+            "drift": {
+              "B0": 0.4832,
+              "B1": 1.0385,
+              "B2": 0.0845,
+              "C2": 1.4715
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 12.294,
+            "C2_over_B2": 17.42,
+            "verdict": "replicated"
+          },
+          "sheet_metal": {
+            "drift": {
+              "B0": 0.3412,
+              "B1": 0.4689,
+              "B2": 0.009,
+              "C2": 0.1265
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 52.262,
+            "C2_over_B2": 14.096,
+            "verdict": "replicated"
+          },
+          "wallplugs": {
+            "drift": {
+              "B0": 0.6382,
+              "B1": 0.4261,
+              "B2": 0.003,
+              "C2": 0.5541
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 140.395,
+            "C2_over_B2": 182.564,
+            "verdict": "replicated"
+          }
+        },
+        "overall": "REPLICATED (3/3 objects)"
+      }
+    },
+    "patchcore_wrn50": {
+      "K2": {
+        "per_object": {
+          "vial": {
+            "verdict": "partial (flip, margin below 10%)",
+            "flip": true,
+            "verdict_top2": "replicated",
+            "winner_drop_ranks": 3,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 1.9928,
+                "B1": 3.2668,
+                "B2": 1.08,
+                "C2": 0.743
+              },
+              "rank": [
+                "C2",
+                "B2",
+                "B0",
+                "B1"
+              ],
+              "winner": "C2",
+              "margin": 0.337,
+              "margin_needed": 0.3267,
+              "margin_ok": true,
+              "top2_relative": 0.312,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 2.66,
+              "stat": {
+                "B0": 0.9322,
+                "B1": 0.7405,
+                "B2": 0.959,
+                "C2": 3.7685
+              },
+              "rank": [
+                "B1",
+                "B0",
+                "B2",
+                "C2"
+              ],
+              "winner": "B1",
+              "margin": 0.1916,
+              "margin_needed": 0.3768,
+              "margin_ok": false,
+              "top2_relative": 0.2056,
+              "margin_ok_top2": true
+            }
+          },
+          "sheet_metal": {
+            "verdict": "partial (flip, margin below 10%)",
+            "flip": true,
+            "verdict_top2": "replicated",
+            "winner_drop_ranks": 1,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 2.7401,
+                "B1": 3.5301,
+                "B2": 0.0313,
+                "C2": 1.4683
+              },
+              "rank": [
+                "B2",
+                "C2",
+                "B0",
+                "B1"
+              ],
+              "winner": "B2",
+              "margin": 1.437,
+              "margin_needed": 0.353,
+              "margin_ok": true,
+              "top2_relative": 0.9787,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 4.461,
+              "stat": {
+                "B0": 1.0233,
+                "B1": 3.6059,
+                "B2": 0.5022,
+                "C2": 0.1782
+              },
+              "rank": [
+                "C2",
+                "B2",
+                "B0",
+                "B1"
+              ],
+              "winner": "C2",
+              "margin": 0.3239,
+              "margin_needed": 0.3606,
+              "margin_ok": false,
+              "top2_relative": 0.6451,
+              "margin_ok_top2": true
+            }
+          },
+          "wallplugs": {
+            "verdict": "refuted",
+            "flip": false,
+            "verdict_top2": "refuted",
+            "winner_drop_ranks": 0,
+            "lo": {
+              "rung": "256sq",
+              "mp": 0.066,
+              "stat": {
+                "B0": 1.4459,
+                "B1": 0.7687,
+                "B2": 0.0887,
+                "C2": 2.3207
+              },
+              "rank": [
+                "B2",
+                "B1",
+                "B0",
+                "C2"
+              ],
+              "winner": "B2",
+              "margin": 0.68,
+              "margin_needed": 0.2321,
+              "margin_ok": true,
+              "top2_relative": 0.8846,
+              "margin_ok_top2": true
+            },
+            "hi": {
+              "rung": "native",
+              "mp": 5.014,
+              "stat": {
+                "B0": 1.5189,
+                "B1": 0.608,
+                "B2": 0.1911,
+                "C2": 1.0615
+              },
+              "rank": [
+                "B2",
+                "B1",
+                "C2",
+                "B0"
+              ],
+              "winner": "B2",
+              "margin": 0.4168,
+              "margin_needed": 0.1519,
+              "margin_ok": true,
+              "top2_relative": 0.6856,
+              "margin_ok_top2": true
+            }
+          }
+        },
+        "overall": "PARTIAL (0 replicated + 2 partial of 3)",
+        "sensitivity": {
+          "corrected_normaliser": "(runner_up - winner)/runner_up >= 10%",
+          "alt_overall": "REPLICATED (2/3 objects)",
+          "note": "disclosed per D-055; forward-looking definition only, NOT applied here"
+        }
+      },
+      "K3": {
+        "gate": "B0 in-band fraction <= 0.1429 (1/7)",
+        "per_object": {
+          "vial": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              },
+              "B1": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              },
+              "B2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 7
+              },
+              "C2": {
+                "fraction": 0.1429,
+                "in_band": 1,
+                "n_conditions": 7
+              }
+            },
+            "b0_fraction": 0.0,
+            "verdict": "replicated",
+            "alt_verdict": "replicated",
+            "b0_shift_split": {
+              "shifted_in_band": 0,
+              "n_shifted": 4,
+              "unshifted_in_band": 0,
+              "n_unshifted": 3
+            }
+          },
+          "sheet_metal": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.3333,
+                "in_band": 2,
+                "n_conditions": 6
+              },
+              "B1": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 6
+              },
+              "B2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 6
+              },
+              "C2": {
+                "fraction": 0.5,
+                "in_band": 3,
+                "n_conditions": 6
+              }
+            },
+            "b0_fraction": 0.3333,
+            "verdict": "refuted",
+            "alt_verdict": "refuted",
+            "b0_shift_split": {
+              "shifted_in_band": 0,
+              "n_shifted": 3,
+              "unshifted_in_band": 2,
+              "n_unshifted": 3
+            }
+          },
+          "wallplugs": {
+            "fraction": {
+              "B0": {
+                "fraction": 0.3333,
+                "in_band": 2,
+                "n_conditions": 6
+              },
+              "B1": {
+                "fraction": 0.1667,
+                "in_band": 1,
+                "n_conditions": 6
+              },
+              "B2": {
+                "fraction": 0.0,
+                "in_band": 0,
+                "n_conditions": 6
+              },
+              "C2": {
+                "fraction": 0.1667,
+                "in_band": 1,
+                "n_conditions": 6
+              }
+            },
+            "b0_fraction": 0.3333,
+            "verdict": "refuted",
+            "alt_verdict": "refuted",
+            "b0_shift_split": {
+              "shifted_in_band": 0,
+              "n_shifted": 3,
+              "unshifted_in_band": 2,
+              "n_unshifted": 3
+            }
+          }
+        },
+        "overall": "REFUTED (1 replicated + 0 partial of 3)",
+        "sensitivity": {
+          "alt_gate": "at most one in-band condition (1/7 read as a count, not a ratio)",
+          "alt_overall": "REFUTED (1 replicated + 0 partial of 3)",
+          "note": "disclosed for auditor ruling; the literal gate above is the verdict"
+        },
+        "non_b0_spread": {
+          "min": 0.0,
+          "max": 0.5,
+          "n_pairs": 9,
+          "note": "reported, not a gate (D-053): object-to-object unpredictability"
+        }
+      },
+      "K4": {
+        "per_object": {
+          "vial": {
+            "drift": {
+              "B0": 0.4399,
+              "B1": 0.9126,
+              "B2": 0.0963,
+              "C2": 1.399
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 9.473,
+            "C2_over_B2": 14.522,
+            "verdict": "replicated"
+          },
+          "sheet_metal": {
+            "drift": {
+              "B0": 1.0984,
+              "B1": 1.0135,
+              "B2": 0.0145,
+              "C2": 0.1366
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 69.894,
+            "C2_over_B2": 9.421,
+            "verdict": "replicated"
+          },
+          "wallplugs": {
+            "drift": {
+              "B0": 1.6446,
+              "B1": 0.9304,
+              "B2": 0.0164,
+              "C2": 0.8947
+            },
+            "lowest_drift_rule": "B2",
+            "B1_over_B2": 56.709,
+            "C2_over_B2": 54.534,
+            "verdict": "replicated"
+          }
+        },
+        "overall": "REPLICATED (3/3 objects)"
+      }
+    }
+  },
+  "observations": {
+    "b3_equivalence": {
+      "n_units": 24,
+      "max_disagreement": 1.6754748774509804e-07,
+      "ceiling": 0.0001,
+      "all_within_ceiling": true
+    },
+    "mixture_axis": {
+      "n_comparisons": 24,
+      "n_significant": 3,
+      "significant": [
+        {
+          "object": "vial",
+          "carrier": "padim",
+          "rule": "B1",
+          "point": 0.05028258602528121,
+          "lo": 0.003708361417060156,
+          "hi": 0.108986217899764,
+          "excludes_zero": true
+        },
+        {
+          "object": "sheet_metal",
+          "carrier": "patchcore_wrn50",
+          "rule": "B1",
+          "point": -0.08176766759864543,
+          "lo": -0.12998197769075115,
+          "hi": -0.051742699852948604,
+          "excludes_zero": true
+        },
+        {
+          "object": "sheet_metal",
+          "carrier": "patchcore_wrn50",
+          "rule": "B2",
+          "point": 0.0031883455996905745,
+          "lo": 0.00011049005939722651,
+          "hi": 0.00987996469613488,
+          "excludes_zero": true
+        }
+      ],
+      "note": "NOT pre-registered as a WS-1 criterion; reported so the set is complete"
+    }
+  }
+}

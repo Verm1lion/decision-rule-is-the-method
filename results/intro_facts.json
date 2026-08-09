@@ -1,0 +1,41 @@
+{
+  "snapshot": "leaderboard_snapshot_2026-07-25.json",
+  "snapshot_date": "2026-07-25",
+  "gap_by_pool": [
+    {
+      "pool": "all",
+      "n": 733,
+      "n_AucPro_ge_70": 103,
+      "mean_drop_AucPro_minus_SegF1": 32.544563106796126,
+      "max_drop": 81.13
+    },
+    {
+      "pool": "non-degenerate",
+      "n": 701,
+      "n_AucPro_ge_70": 102,
+      "mean_drop_AucPro_minus_SegF1": 32.068235294117656,
+      "max_drop": 58.980000000000004
+    }
+  ],
+  "best": {
+    "SegF1_avg": 65.3,
+    "AucPro_avg": 84.56
+  },
+  "top_SegF1_entry": {
+    "SegF1": 65.3,
+    "SegF1Mixed": 60.95,
+    "AucPro": 50.37,
+    "rank_on_SegF1": 1,
+    "rank_on_AucPro": 372,
+    "n_entries": 733
+  },
+  "degenerate_submissions": {
+    "n_SegF1_exactly_zero": 32,
+    "n_SegF1_and_ClassF1_zero": 32,
+    "of_those_with_nonzero_AucPro": 32
+  },
+  "illumination_cost_on_board": {
+    "mean_SegF1_minus_SegF1Mixed": 3.879586305278174,
+    "pool": "non-degenerate"
+  }
+}

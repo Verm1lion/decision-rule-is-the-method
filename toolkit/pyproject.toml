@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvtecad2-decision-eval"
+version = "0.1.0"
+description = "Decision-layer evaluation for MVTec AD 2: both SegF1 conventions, cross-validated AucPro, conditional coverage, the always-reject reference line, and the scene-paired bootstrap."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "TODO: set before release" }]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["mvtecad2_decision_eval"]

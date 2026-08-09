@@ -1,0 +1,166 @@
+{
+  "frozen_source": "experiments/EXP-03.md (2026-08-05)",
+  "n_objects": 7,
+  "training_failed_declared": [],
+  "anomalib_version": "2.6.0",
+  "K1_identity_objects": [],
+  "K3_per_object": {
+    "vial": {
+      "in_band": 3,
+      "n_conditions": 7,
+      "le_1_of_7": false
+    },
+    "fabric": {
+      "in_band": 0,
+      "n_conditions": 6,
+      "le_1_of_7": true
+    },
+    "sheet_metal": {
+      "in_band": 0,
+      "n_conditions": 6,
+      "le_1_of_7": true
+    },
+    "walnuts": {
+      "in_band": 0,
+      "n_conditions": 6,
+      "le_1_of_7": true
+    },
+    "rice": {
+      "in_band": 0,
+      "n_conditions": 6,
+      "le_1_of_7": true
+    },
+    "fruit_jelly": {
+      "in_band": 0,
+      "n_conditions": 4,
+      "le_1_of_7": true
+    },
+    "wallplugs": {
+      "in_band": 0,
+      "n_conditions": 6,
+      "le_1_of_7": true
+    }
+  },
+  "K3_never_reaches_count": 6,
+  "K4_bar": {
+    "criterion": "B1 ve C2 drifti >= 2x B2, >= 4/7 nesnede",
+    "passing_objects": 7,
+    "replicated": true,
+    "per_object": {
+      "vial": {
+        "passes_2x": true,
+        "drift_B2": 0.0898
+      },
+      "fabric": {
+        "passes_2x": true,
+        "drift_B2": 0.0
+      },
+      "sheet_metal": {
+        "passes_2x": true,
+        "drift_B2": 0.0
+      },
+      "walnuts": {
+        "passes_2x": true,
+        "drift_B2": 0.128
+      },
+      "rice": {
+        "passes_2x": true,
+        "drift_B2": 0.0077
+      },
+      "fruit_jelly": {
+        "passes_2x": true,
+        "drift_B2": 0.0139
+      },
+      "wallplugs": {
+        "passes_2x": true,
+        "drift_B2": 0.0479
+      }
+    }
+  },
+  "K0_derived": {
+    "vial": {
+      "best": "B0_raw",
+      "worst": "B2_quantile_map",
+      "spread": 3.457,
+      "worst_is_zero": false,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.181366,
+        "B1_per_image_z": 0.180949,
+        "B2_quantile_map": 0.052463,
+        "C2_robust_conformal": 0.181366
+      }
+    },
+    "fabric": {
+      "best": "B0_raw",
+      "worst": "B0_raw",
+      "spread": null,
+      "worst_is_zero": true,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.0,
+        "B1_per_image_z": 0.0,
+        "B2_quantile_map": 0.0,
+        "C2_robust_conformal": 0.0
+      }
+    },
+    "sheet_metal": {
+      "best": "B0_raw",
+      "worst": "B0_raw",
+      "spread": null,
+      "worst_is_zero": true,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.0,
+        "B1_per_image_z": 0.0,
+        "B2_quantile_map": 0.0,
+        "C2_robust_conformal": 0.0
+      }
+    },
+    "walnuts": {
+      "best": "B1_per_image_z",
+      "worst": "B2_quantile_map",
+      "spread": 1.7529,
+      "worst_is_zero": false,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.320579,
+        "B1_per_image_z": 0.343194,
+        "B2_quantile_map": 0.195791,
+        "C2_robust_conformal": 0.203321
+      }
+    },
+    "rice": {
+      "best": "B1_per_image_z",
+      "worst": "B0_raw",
+      "spread": null,
+      "worst_is_zero": true,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.0,
+        "B1_per_image_z": 0.01135,
+        "B2_quantile_map": 0.0,
+        "C2_robust_conformal": 0.011126
+      }
+    },
+    "fruit_jelly": {
+      "best": "B0_raw",
+      "worst": "B2_quantile_map",
+      "spread": 37.3565,
+      "worst_is_zero": false,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.373764,
+        "B1_per_image_z": 0.363147,
+        "B2_quantile_map": 0.010005,
+        "C2_robust_conformal": 0.373764
+      }
+    },
+    "wallplugs": {
+      "best": "B0_raw",
+      "worst": "C2_robust_conformal",
+      "spread": null,
+      "worst_is_zero": true,
+      "segf1_mixture_by_rule": {
+        "B0_raw": 0.045588,
+        "B1_per_image_z": 0.03719,
+        "B2_quantile_map": 0.033401,
+        "C2_robust_conformal": 0.0
+      }
+    }
+  }
+}

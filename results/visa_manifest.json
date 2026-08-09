@@ -1,0 +1,51 @@
+{
+  "source": "VisA_20220922.tar, official split_csv/1cls.csv",
+  "n_val_holdout": 40,
+  "seed": 42,
+  "objects": {
+    "pcb1": {
+      "n_train": 864,
+      "n_validation": 40,
+      "n_test_good": 100,
+      "n_test_bad": 100,
+      "native_wh": [
+        1404,
+        1070
+      ],
+      "train_list_sha256_16": "e2e819b6cf25fb4b"
+    },
+    "candle": {
+      "n_train": 860,
+      "n_validation": 40,
+      "n_test_good": 100,
+      "n_test_bad": 100,
+      "native_wh": [
+        1284,
+        1168
+      ],
+      "train_list_sha256_16": "bd44b5b7292bcaa3"
+    },
+    "cashew": {
+      "n_train": 410,
+      "n_validation": 40,
+      "n_test_good": 50,
+      "n_test_bad": 100,
+      "native_wh": [
+        1274,
+        1176
+      ],
+      "train_list_sha256_16": "442378362dd20e5e"
+    },
+    "macaroni1": {
+      "n_train": 860,
+      "n_validation": 40,
+      "n_test_good": 100,
+      "n_test_bad": 100,
+      "native_wh": [
+        1500,
+        1000
+      ],
+      "train_list_sha256_16": "547b81e0b31a0522"
+    }
+  }
+}

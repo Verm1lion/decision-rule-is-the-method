@@ -1,0 +1,9 @@
+{
+ "definition": "macro mean over 7 objects of the equal-weight mixture SegF1_micro; paired scene bootstrap, 10,000 replicates, seed 42, percentile interval; from results/cstats per-scene artefacts (D-071 item 3, declared sensitivity)",
+ "b0_macro_point": 0.2364,
+ "c2_macro_point": 0.266,
+ "delta_point": 0.0296,
+ "delta_lo": -0.0032,
+ "delta_hi": 0.0614,
+ "excludes_zero": false
+}

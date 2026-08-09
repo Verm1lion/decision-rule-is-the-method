@@ -1,0 +1,88 @@
+{
+  "definition": "mixture-axis SegF1 per rule = 0.5*regular + 0.5*mean(shifted), identical to the paper's K0 axis; derived from the existing WS-1 native artefacts, no new run",
+  "carriers": {
+    "padim": {
+      "vial": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.178068,
+          "B1_per_image_z": 0.127786,
+          "B2_quantile_map": 0.133107,
+          "C2_robust_conformal": 0.141366
+        },
+        "best_rule": "B0_raw",
+        "worst_rule": "B1_per_image_z",
+        "worst_is_zero": false,
+        "spread_best_over_worst": 1.3935
+      },
+      "sheet_metal": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.032672,
+          "B1_per_image_z": 0.037959,
+          "B2_quantile_map": 0.031845,
+          "C2_robust_conformal": 0.033802
+        },
+        "best_rule": "B1_per_image_z",
+        "worst_rule": "B2_quantile_map",
+        "worst_is_zero": false,
+        "spread_best_over_worst": 1.192
+      },
+      "wallplugs": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.009899,
+          "B1_per_image_z": 0.009032,
+          "B2_quantile_map": 0.009231,
+          "C2_robust_conformal": 0.008758
+        },
+        "best_rule": "B0_raw",
+        "worst_rule": "C2_robust_conformal",
+        "worst_is_zero": false,
+        "spread_best_over_worst": 1.1302
+      }
+    },
+    "patchcore_wrn50": {
+      "vial": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.307452,
+          "B1_per_image_z": 0.298431,
+          "B2_quantile_map": 0.26424,
+          "C2_robust_conformal": 0.285233
+        },
+        "best_rule": "B0_raw",
+        "worst_rule": "B2_quantile_map",
+        "worst_is_zero": false,
+        "spread_best_over_worst": 1.1635
+      },
+      "sheet_metal": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.003188,
+          "B1_per_image_z": 0.084956,
+          "B2_quantile_map": 0.0,
+          "C2_robust_conformal": 0.001092
+        },
+        "best_rule": "B1_per_image_z",
+        "worst_rule": "B2_quantile_map",
+        "worst_is_zero": true,
+        "spread_best_over_worst": null
+      },
+      "wallplugs": {
+        "segf1_mixture_by_rule": {
+          "B0_raw": 0.082346,
+          "B1_per_image_z": 0.095311,
+          "B2_quantile_map": 0.101404,
+          "C2_robust_conformal": 0.090894
+        },
+        "best_rule": "B2_quantile_map",
+        "worst_rule": "B0_raw",
+        "worst_is_zero": false,
+        "spread_best_over_worst": 1.2314
+      }
+    }
+  },
+  "spread_range_finite": [
+    1.1302,
+    1.3935
+  ],
+  "zero_worst_pairs": [
+    "patchcore_wrn50/sheet_metal"
+  ]
+}

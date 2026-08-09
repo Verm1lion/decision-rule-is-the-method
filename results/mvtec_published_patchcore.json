@@ -1,0 +1,304 @@
+{
+  "source": "refs/pdf/2503.21622.pdf, Table 7 and Table 8, p.10 [VERIFIED-PDF 2026-07-27]",
+  "note": "TEST_priv and TEST_priv,mix, input 256x256. Used for the harness anchor (ordinal only -- we cannot score the private splits offline).",
+  "aucpro_0.05": {
+    "private": {
+      "can": {
+        "PatchCore": 4.7,
+        "RD": 7.0,
+        "RD++": 7.7,
+        "EfficientAD": 9.6,
+        "MSFlow": 6.7,
+        "SimpleNet": 8.4,
+        "DSR": 13.9
+      },
+      "fabric": {
+        "PatchCore": 11.0,
+        "RD": 3.5,
+        "RD++": 4.8,
+        "EfficientAD": 22.2,
+        "MSFlow": 14.1,
+        "SimpleNet": 6.6,
+        "DSR": 6.8
+      },
+      "fruit_jelly": {
+        "PatchCore": 46.7,
+        "RD": 48.2,
+        "RD++": 54.4,
+        "EfficientAD": 50.5,
+        "MSFlow": 49.4,
+        "SimpleNet": 39.8,
+        "DSR": 36.0
+      },
+      "rice": {
+        "PatchCore": 25.6,
+        "RD": 11.2,
+        "RD++": 12.2,
+        "EfficientAD": 27.6,
+        "MSFlow": 21.5,
+        "SimpleNet": 8.7,
+        "DSR": 7.8
+      },
+      "sheet_metal": {
+        "PatchCore": 15.2,
+        "RD": 9.5,
+        "RD++": 9.3,
+        "EfficientAD": 11.8,
+        "MSFlow": 11.6,
+        "SimpleNet": 12.0,
+        "DSR": 18.0
+      },
+      "vial": {
+        "PatchCore": 62.2,
+        "RD": 62.1,
+        "RD++": 63.0,
+        "EfficientAD": 55.6,
+        "MSFlow": 38.0,
+        "SimpleNet": 47.8,
+        "DSR": 50.0
+      },
+      "wallplugs": {
+        "PatchCore": 12.8,
+        "RD": 19.7,
+        "RD++": 15.4,
+        "EfficientAD": 20.3,
+        "MSFlow": 12.6,
+        "SimpleNet": 5.7,
+        "DSR": 3.9
+      },
+      "walnuts": {
+        "PatchCore": 51.8,
+        "RD": 50.2,
+        "RD++": 49.7,
+        "EfficientAD": 48.8,
+        "MSFlow": 40.4,
+        "SimpleNet": 40.0,
+        "DSR": 25.7
+      }
+    },
+    "private_mixed": {
+      "can": {
+        "PatchCore": 4.6,
+        "RD": 7.5,
+        "RD++": 7.0,
+        "EfficientAD": 1.3,
+        "MSFlow": 0.8,
+        "SimpleNet": 1.9,
+        "DSR": 3.5
+      },
+      "fabric": {
+        "PatchCore": 12.0,
+        "RD": 3.6,
+        "RD++": 5.3,
+        "EfficientAD": 13.0,
+        "MSFlow": 14.3,
+        "SimpleNet": 7.3,
+        "DSR": 5.3
+      },
+      "fruit_jelly": {
+        "PatchCore": 46.7,
+        "RD": 48.2,
+        "RD++": 54.4,
+        "EfficientAD": 47.6,
+        "MSFlow": 38.3,
+        "SimpleNet": 38.5,
+        "DSR": 34.2
+      },
+      "rice": {
+        "PatchCore": 18.5,
+        "RD": 11.4,
+        "RD++": 10.2,
+        "EfficientAD": 4.3,
+        "MSFlow": 12.2,
+        "SimpleNet": 4.2,
+        "DSR": 8.3
+      },
+      "sheet_metal": {
+        "PatchCore": 13.0,
+        "RD": 8.8,
+        "RD++": 8.9,
+        "EfficientAD": 5.3,
+        "MSFlow": 7.7,
+        "SimpleNet": 9.1,
+        "DSR": 16.1
+      },
+      "vial": {
+        "PatchCore": 59.1,
+        "RD": 60.3,
+        "RD++": 57.0,
+        "EfficientAD": 47.7,
+        "MSFlow": 4.0,
+        "SimpleNet": 23.3,
+        "DSR": 48.1
+      },
+      "wallplugs": {
+        "PatchCore": 9.9,
+        "RD": 12.2,
+        "RD++": 10.1,
+        "EfficientAD": 1.2,
+        "MSFlow": 0.2,
+        "SimpleNet": 1.9,
+        "DSR": 6.5
+      },
+      "walnuts": {
+        "PatchCore": 44.5,
+        "RD": 48.3,
+        "RD++": 48.9,
+        "EfficientAD": 33.0,
+        "MSFlow": 18.1,
+        "SimpleNet": 23.4,
+        "DSR": 17.1
+      }
+    }
+  },
+  "segf1": {
+    "private": {
+      "can": {
+        "PatchCore": 0.3,
+        "RD": 0.1,
+        "RD++": 0.1,
+        "EfficientAD": 0.8,
+        "MSFlow": 5.0,
+        "SimpleNet": 0.6,
+        "DSR": 0.4
+      },
+      "fabric": {
+        "PatchCore": 11.5,
+        "RD": 2.6,
+        "RD++": 2.9,
+        "EfficientAD": 7.6,
+        "MSFlow": 22.0,
+        "SimpleNet": 21.6,
+        "DSR": 7.9
+      },
+      "fruit_jelly": {
+        "PatchCore": 8.7,
+        "RD": 22.5,
+        "RD++": 26.9,
+        "EfficientAD": 20.8,
+        "MSFlow": 47.6,
+        "SimpleNet": 25.1,
+        "DSR": 17.9
+      },
+      "rice": {
+        "PatchCore": 3.8,
+        "RD": 7.0,
+        "RD++": 9.5,
+        "EfficientAD": 15.0,
+        "MSFlow": 19.1,
+        "SimpleNet": 11.6,
+        "DSR": 1.5
+      },
+      "sheet_metal": {
+        "PatchCore": 1.8,
+        "RD": 41.3,
+        "RD++": 40.9,
+        "EfficientAD": 9.3,
+        "MSFlow": 13.0,
+        "SimpleNet": 14.6,
+        "DSR": 13.9
+      },
+      "vial": {
+        "PatchCore": 2.3,
+        "RD": 28.0,
+        "RD++": 28.2,
+        "EfficientAD": 30.5,
+        "MSFlow": 23.3,
+        "SimpleNet": 31.9,
+        "DSR": 28.2
+      },
+      "wallplugs": {
+        "PatchCore": 0.0,
+        "RD": 1.9,
+        "RD++": 1.3,
+        "EfficientAD": 4.4,
+        "MSFlow": 0.1,
+        "SimpleNet": 1.0,
+        "DSR": 0.4
+      },
+      "walnuts": {
+        "PatchCore": 1.2,
+        "RD": 41.2,
+        "RD++": 44.1,
+        "EfficientAD": 34.6,
+        "MSFlow": 44.5,
+        "SimpleNet": 35.2,
+        "DSR": 17.0
+      }
+    },
+    "private_mixed": {
+      "can": {
+        "PatchCore": 0.1,
+        "RD": 0.1,
+        "RD++": 0.1,
+        "EfficientAD": 0.1,
+        "MSFlow": 0.1,
+        "SimpleNet": 0.1,
+        "DSR": 0.1
+      },
+      "fabric": {
+        "PatchCore": 9.8,
+        "RD": 2.2,
+        "RD++": 2.3,
+        "EfficientAD": 1.0,
+        "MSFlow": 4.1,
+        "SimpleNet": 10.2,
+        "DSR": 5.0
+      },
+      "fruit_jelly": {
+        "PatchCore": 8.2,
+        "RD": 22.7,
+        "RD++": 26.7,
+        "EfficientAD": 18.2,
+        "MSFlow": 38.1,
+        "SimpleNet": 23.0,
+        "DSR": 17.2
+      },
+      "rice": {
+        "PatchCore": 4.2,
+        "RD": 3.9,
+        "RD++": 2.9,
+        "EfficientAD": 0.5,
+        "MSFlow": 1.8,
+        "SimpleNet": 1.0,
+        "DSR": 1.4
+      },
+      "sheet_metal": {
+        "PatchCore": 1.1,
+        "RD": 39.2,
+        "RD++": 37.7,
+        "EfficientAD": 3.8,
+        "MSFlow": 7.6,
+        "SimpleNet": 2.8,
+        "DSR": 14.4
+      },
+      "vial": {
+        "PatchCore": 2.2,
+        "RD": 28.3,
+        "RD++": 22.8,
+        "EfficientAD": 26.5,
+        "MSFlow": 6.2,
+        "SimpleNet": 17.5,
+        "DSR": 27.9
+      },
+      "wallplugs": {
+        "PatchCore": 0.0,
+        "RD": 0.8,
+        "RD++": 0.9,
+        "EfficientAD": 0.3,
+        "MSFlow": 0.2,
+        "SimpleNet": 0.3,
+        "DSR": 0.4
+      },
+      "walnuts": {
+        "PatchCore": 1.3,
+        "RD": 36.7,
+        "RD++": 40.5,
+        "EfficientAD": 13.3,
+        "MSFlow": 14.3,
+        "SimpleNet": 14.3,
+        "DSR": 9.6
+      }
+    }
+  }
+}

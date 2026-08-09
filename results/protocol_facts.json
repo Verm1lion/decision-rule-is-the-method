@@ -1,0 +1,218 @@
+{
+  "note": "Source of record for the numbers quoted in the Protocol section prose.",
+  "n_objects": 8,
+  "test_public": {
+    "n_images": 1084,
+    "n_scenes": 184,
+    "inflation_images_per_scene": 5.89,
+    "scenes_per_object_range_all": [
+      19,
+      27
+    ],
+    "scenes_per_object_range_in_scope": [
+      19,
+      26
+    ],
+    "conditions_per_object_range": [
+      4,
+      7
+    ]
+  },
+  "validation": {
+    "n_per_object_range": [
+      19,
+      48
+    ],
+    "per_object": {
+      "can": 46,
+      "fabric": 43,
+      "fruit_jelly": 37,
+      "rice": 35,
+      "sheet_metal": 19,
+      "vial": 41,
+      "wallplugs": 33,
+      "walnuts": 48
+    }
+  },
+  "resolution": {
+    "eval_mp_range": [
+      2.29,
+      5.01
+    ],
+    "vial_ladder_mp": [
+      0.166,
+      0.665,
+      2.66
+    ]
+  },
+  "compute": {
+    "peak_gpu_gb_range": [
+      0.69,
+      2.22
+    ],
+    "peak_gpu_gb_per_object": {
+      "can": 1.02,
+      "fabric": 2.0,
+      "fruit_jelly": 0.91,
+      "rice": 1.63,
+      "sheet_metal": 0.69,
+      "vial": 0.86,
+      "wallplugs": 1.53,
+      "walnuts": 2.22
+    }
+  },
+  "objects": {
+    "can": {
+      "in_scope": false,
+      "n_scenes_test_public": 27,
+      "n_conditions": 6,
+      "eval_mp": 2.285568,
+      "native_size_hw": [
+        1024,
+        2232
+      ],
+      "carrier_input_hw": [
+        1022,
+        2226
+      ],
+      "peak_gpu_gb": 1.02,
+      "bank_size": 1195521,
+      "n_train": 412,
+      "n_validation": 46,
+      "n_test_public": 162
+    },
+    "fabric": {
+      "in_scope": true,
+      "n_scenes_test_public": 26,
+      "n_conditions": 6,
+      "eval_mp": 5.013504,
+      "native_size_hw": [
+        2048,
+        2448
+      ],
+      "carrier_input_hw": [
+        2044,
+        2450
+      ],
+      "peak_gpu_gb": 2.0,
+      "bank_size": 2471962,
+      "n_train": 387,
+      "n_validation": 43,
+      "n_test_public": 156
+    },
+    "fruit_jelly": {
+      "in_scope": true,
+      "n_scenes_test_public": 20,
+      "n_conditions": 4,
+      "eval_mp": 3.192,
+      "native_size_hw": [
+        1520,
+        2100
+      ],
+      "carrier_input_hw": [
+        1512,
+        2086
+      ],
+      "peak_gpu_gb": 0.91,
+      "bank_size": 1058049,
+      "n_train": 263,
+      "n_validation": 37,
+      "n_test_public": 80
+    },
+    "rice": {
+      "in_scope": true,
+      "n_scenes_test_public": 22,
+      "n_conditions": 6,
+      "eval_mp": 5.013504,
+      "native_size_hw": [
+        2048,
+        2448
+      ],
+      "carrier_input_hw": [
+        2044,
+        2450
+      ],
+      "peak_gpu_gb": 1.63,
+      "bank_size": 1999287,
+      "n_train": 313,
+      "n_validation": 35,
+      "n_test_public": 132
+    },
+    "sheet_metal": {
+      "in_scope": true,
+      "n_scenes_test_public": 19,
+      "n_conditions": 6,
+      "eval_mp": 4.460544,
+      "native_size_hw": [
+        1056,
+        4224
+      ],
+      "carrier_input_hw": [
+        1050,
+        4200
+      ],
+      "peak_gpu_gb": 0.69,
+      "bank_size": 770625,
+      "n_train": 137,
+      "n_validation": 19,
+      "n_test_public": 114
+    },
+    "vial": {
+      "in_scope": true,
+      "n_scenes_test_public": 20,
+      "n_conditions": 7,
+      "eval_mp": 2.66,
+      "native_size_hw": [
+        1900,
+        1400
+      ],
+      "carrier_input_hw": [
+        1904,
+        1400
+      ],
+      "peak_gpu_gb": 0.86,
+      "bank_size": 989400,
+      "n_train": 291,
+      "n_validation": 41,
+      "n_test_public": 140
+    },
+    "wallplugs": {
+      "in_scope": true,
+      "n_scenes_test_public": 25,
+      "n_conditions": 6,
+      "eval_mp": 5.013504,
+      "native_size_hw": [
+        2048,
+        2448
+      ],
+      "carrier_input_hw": [
+        2044,
+        2450
+      ],
+      "peak_gpu_gb": 1.53,
+      "bank_size": 1871537,
+      "n_train": 293,
+      "n_validation": 33,
+      "n_test_public": 150
+    },
+    "walnuts": {
+      "in_scope": true,
+      "n_scenes_test_public": 25,
+      "n_conditions": 6,
+      "eval_mp": 5.013504,
+      "native_size_hw": [
+        2048,
+        2448
+      ],
+      "carrier_input_hw": [
+        2044,
+        2450
+      ],
+      "peak_gpu_gb": 2.22,
+      "bank_size": 2759400,
+      "n_train": 432,
+      "n_validation": 48,
+      "n_test_public": 150
+    }
+  }
+}

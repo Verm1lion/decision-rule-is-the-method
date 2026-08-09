@@ -1,0 +1,251 @@
+{
+  "source": "results/exp3/shootout_*_exp3_efficientad.json; frozen drift statistic of scripts/exp3_report.py (bars untouched)",
+  "k4_cells": {
+    "vial": {
+      "drift_B2": 0.089784,
+      "drift_B1": 0.904107,
+      "drift_C2": 0.729292,
+      "vacuous": false,
+      "passes_2x": true,
+      "live_pass": true,
+      "b2_never_fires": false,
+      "b0_never_fires": false
+    },
+    "fabric": {
+      "drift_B2": 0.0,
+      "drift_B1": 40.452167,
+      "drift_C2": 51.092968,
+      "vacuous": true,
+      "passes_2x": true,
+      "live_pass": false,
+      "b2_never_fires": true,
+      "b0_never_fires": true
+    },
+    "sheet_metal": {
+      "drift_B2": 0.0,
+      "drift_B1": 35.959538,
+      "drift_C2": 27.200111,
+      "vacuous": true,
+      "passes_2x": true,
+      "live_pass": false,
+      "b2_never_fires": true,
+      "b0_never_fires": true
+    },
+    "walnuts": {
+      "drift_B2": 0.127992,
+      "drift_B1": 1.530455,
+      "drift_C2": 22.528328,
+      "vacuous": false,
+      "passes_2x": true,
+      "live_pass": true,
+      "b2_never_fires": false,
+      "b0_never_fires": false
+    },
+    "rice": {
+      "drift_B2": 0.007693,
+      "drift_B1": 1.66337,
+      "drift_C2": 0.473225,
+      "vacuous": false,
+      "passes_2x": true,
+      "live_pass": true,
+      "b2_never_fires": false,
+      "b0_never_fires": false
+    },
+    "fruit_jelly": {
+      "drift_B2": 0.013901,
+      "drift_B1": 0.37112,
+      "drift_C2": 0.502753,
+      "vacuous": false,
+      "passes_2x": true,
+      "live_pass": true,
+      "b2_never_fires": false,
+      "b0_never_fires": false
+    },
+    "wallplugs": {
+      "drift_B2": 0.047906,
+      "drift_B1": 1.736919,
+      "drift_C2": 1.830958,
+      "vacuous": false,
+      "passes_2x": true,
+      "live_pass": true,
+      "b2_never_fires": false,
+      "b0_never_fires": false
+    }
+  },
+  "k4_summary": {
+    "quorum_preregistered": 4,
+    "n_objects": 7,
+    "passes_total": 7,
+    "vacuous_objects": [
+      "fabric",
+      "sheet_metal"
+    ],
+    "n_vacuous": 2,
+    "n_live": 5,
+    "live_passes": 5,
+    "replicated_on_live_cells_alone": true
+  },
+  "image_level_saturation": {
+    "vial": {
+      "B0_raw": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B1_per_image_z": {
+        "threshold": 135.15736389160156,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 1.000150203704834,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 1000205975552.0,
+        "never_rejects": true
+      },
+      "C2_robust_conformal": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      }
+    },
+    "fabric": {
+      "B0_raw": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B1_per_image_z": {
+        "threshold": 0.5971542596817017,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 0.0,
+        "never_rejects": true
+      },
+      "C2_robust_conformal": {
+        "threshold": 0.0,
+        "never_rejects": false
+      }
+    },
+    "sheet_metal": {
+      "B0_raw": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B1_per_image_z": {
+        "threshold": 1.3297382354736327,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 0.0,
+        "never_rejects": true
+      },
+      "C2_robust_conformal": {
+        "threshold": 1.0,
+        "never_rejects": false
+      }
+    },
+    "walnuts": {
+      "B0_raw": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B1_per_image_z": {
+        "threshold": 71.83931713104245,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 2.0235798358917236,
+        "never_rejects": true
+      },
+      "C2_robust_conformal": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": false
+      }
+    },
+    "rice": {
+      "B0_raw": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B1_per_image_z": {
+        "threshold": 3.950188636779785,
+        "never_rejects": true
+      },
+      "B2_quantile_map": {
+        "threshold": 1.0002059936523438,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 1.0,
+        "never_rejects": true
+      },
+      "C2_robust_conformal": {
+        "threshold": 3.0910567760467527,
+        "never_rejects": true
+      }
+    },
+    "fruit_jelly": {
+      "B0_raw": {
+        "threshold": 0.0,
+        "never_rejects": false
+      },
+      "B1_per_image_z": {
+        "threshold": 0.0,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 0.633484423160553,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 0.0,
+        "never_rejects": false
+      },
+      "C2_robust_conformal": {
+        "threshold": 0.0,
+        "never_rejects": false
+      }
+    },
+    "wallplugs": {
+      "B0_raw": {
+        "threshold": 0.5693212270736692,
+        "never_rejects": false
+      },
+      "B1_per_image_z": {
+        "threshold": 31.909845733642577,
+        "never_rejects": false
+      },
+      "B2_quantile_map": {
+        "threshold": 0.9973309636116028,
+        "never_rejects": true
+      },
+      "B3_global_affine": {
+        "threshold": 2.2692745208740224,
+        "never_rejects": false
+      },
+      "C2_robust_conformal": {
+        "threshold": 15451.446093749975,
+        "never_rejects": false
+      }
+    }
+  },
+  "never_reject_counts": {
+    "B0_raw": 5,
+    "B1_per_image_z": 1,
+    "B2_quantile_map": 7,
+    "B3_global_affine": 5,
+    "C2_robust_conformal": 2
+  }
+}

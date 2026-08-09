@@ -1,0 +1,242 @@
+{
+  "band": [
+    0.9,
+    1.1
+  ],
+  "q": "0.001",
+  "note": "Checks whether any rule attains its nominal false-positive rate. The manuscript's 'no rule attains it' phrasing is not supported; B0 -- the benchmark's own baseline -- is the claim that survives.",
+  "per_object": {
+    "vial": {
+      "B0_raw": {
+        "n_conditions": 7,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 2.613770240039714,
+        "max": 79.90161266678375
+      },
+      "B1_per_image_z": {
+        "n_conditions": 7,
+        "n_in_band": 1,
+        "frac_in_band": 0.14285714285714285,
+        "min": 0.003969394007158271,
+        "max": 3.7428339191637323
+      },
+      "B2_quantile_map": {
+        "n_conditions": 7,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.3855062728674096,
+        "max": 0.7260949608562436
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 7,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.0,
+        "max": 3.0119928287129754
+      }
+    },
+    "fabric": {
+      "B0_raw": {
+        "n_conditions": 6,
+        "n_in_band": 3,
+        "frac_in_band": 0.5,
+        "min": 0.9369947802655085,
+        "max": 15.43845548083801
+      },
+      "B1_per_image_z": {
+        "n_conditions": 6,
+        "n_in_band": 1,
+        "frac_in_band": 0.16666666666666666,
+        "min": 0.8291169414879509,
+        "max": 2.2836194623109276
+      },
+      "B2_quantile_map": {
+        "n_conditions": 6,
+        "n_in_band": 4,
+        "frac_in_band": 0.6666666666666666,
+        "min": 0.8772782741332675,
+        "max": 0.9175539173493014
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.6628774300314464,
+        "max": 1.759228160298065
+      }
+    },
+    "sheet_metal": {
+      "B0_raw": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 3.09095828697596,
+        "max": 586.1371318133353
+      },
+      "B1_per_image_z": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 1.787716373679701,
+        "max": 2.7964533859460587
+      },
+      "B2_quantile_map": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.5846661090501251,
+        "max": 0.6365252974393709
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 1.4169742387531603,
+        "max": 2.383880534975033
+      }
+    },
+    "walnuts": {
+      "B0_raw": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 2.132841688034423,
+        "max": 4.111809420539509
+      },
+      "B1_per_image_z": {
+        "n_conditions": 6,
+        "n_in_band": 1,
+        "frac_in_band": 0.16666666666666666,
+        "min": 0.9089167886315259,
+        "max": 1.5764796761338937
+      },
+      "B2_quantile_map": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.5539226014692447,
+        "max": 0.5851070853639102
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 6,
+        "n_in_band": 1,
+        "frac_in_band": 0.16666666666666666,
+        "min": 0.29917325232407865,
+        "max": 1.0165657002367863
+      }
+    },
+    "rice": {
+      "B0_raw": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 1.3318480128029169,
+        "max": 31.618625081155482
+      },
+      "B1_per_image_z": {
+        "n_conditions": 6,
+        "n_in_band": 4,
+        "frac_in_band": 0.6666666666666666,
+        "min": 0.829158740191669,
+        "max": 1.6543977471770115
+      },
+      "B2_quantile_map": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.7579638885395167,
+        "max": 0.8267002378489239
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.5982346660097182,
+        "max": 1.1929239146458865
+      }
+    },
+    "fruit_jelly": {
+      "B0_raw": {
+        "n_conditions": 4,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 2.7196339326729264,
+        "max": 2.9630803976081244
+      },
+      "B1_per_image_z": {
+        "n_conditions": 4,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 1.2691145104042727,
+        "max": 1.4241874312333016
+      },
+      "B2_quantile_map": {
+        "n_conditions": 4,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.5169700691841091,
+        "max": 0.5792393560722657
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 4,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.5994848942662165,
+        "max": 0.7760337446905109
+      }
+    },
+    "wallplugs": {
+      "B0_raw": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 5.8020159720169175,
+        "max": 36.293967563745035
+      },
+      "B1_per_image_z": {
+        "n_conditions": 6,
+        "n_in_band": 3,
+        "frac_in_band": 0.5,
+        "min": 1.062314850432549,
+        "max": 5.742998176173503
+      },
+      "B2_quantile_map": {
+        "n_conditions": 6,
+        "n_in_band": 3,
+        "frac_in_band": 0.5,
+        "min": 0.8628533598884497,
+        "max": 0.9948747322364125
+      },
+      "C2_robust_conformal": {
+        "n_conditions": 6,
+        "n_in_band": 0,
+        "frac_in_band": 0.0,
+        "min": 0.3081521001435175,
+        "max": 7.432176141630776
+      }
+    }
+  },
+  "b0_frac_in_band": {
+    "vial": 0.0,
+    "fabric": 0.5,
+    "sheet_metal": 0.0,
+    "walnuts": 0.0,
+    "rice": 0.0,
+    "fruit_jelly": 0.0,
+    "wallplugs": 0.0
+  },
+  "b0_never_reaches_nominal": [
+    "vial",
+    "sheet_metal",
+    "walnuts",
+    "rice",
+    "fruit_jelly",
+    "wallplugs"
+  ],
+  "d052_criterion_failures": [
+    "fabric",
+    "rice",
+    "wallplugs"
+  ]
+}

@@ -1,0 +1,9 @@
+# Tier A (regenerate all tables/figures from shipped artefacts) - CPU only
+numpy
+scipy
+matplotlib
+pillow
+
+# Tier B (full re-run on the datasets) - uncomment; DINOv2 arrives via torch.hub
+# torch
+# torchvision

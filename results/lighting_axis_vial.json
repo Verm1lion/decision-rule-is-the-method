@@ -1,0 +1,162 @@
+{
+  "object": "vial",
+  "config": {
+    "backbone": "dinov2_vits14",
+    "width": 448,
+    "height": 616,
+    "layer": -1,
+    "bank_fraction": 0.25,
+    "neighbours": 1,
+    "smooth_sigma": 4.0,
+    "seed": 42,
+    "device": "cuda"
+  },
+  "eval_size": [
+    475,
+    350
+  ],
+  "k": 3.0,
+  "threshold": 0.1102211180139538,
+  "validation_range": [
+    0.002971093403175473,
+    0.2735634744167328
+  ],
+  "carrier": {
+    "train_images": 291,
+    "patches_per_image": 1408,
+    "dim": 384,
+    "bank_size": 102432,
+    "bank_mb": 78.7,
+    "fit_seconds": 17.8
+  },
+  "rows": [
+    {
+      "condition": "overexposed",
+      "AucPro_0.05": 0.7149889838493676,
+      "SegF1_micro": 0.1920480323838244,
+      "SegF1_micro_lo": 0.11096894097911332,
+      "SegF1_micro_hi": 0.2734721294449817,
+      "SegF1_per_image": 0.13834496658178264,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.21635316994308643,
+      "AdaECE": 0.2163531699430864,
+      "pred_positive_rate": 0.08945774436090226,
+      "n_scenes": 20
+    },
+    {
+      "condition": "regular",
+      "AucPro_0.05": 0.7833507343551758,
+      "SegF1_micro": 0.3341282243825219,
+      "SegF1_micro_lo": 0.21400533002864416,
+      "SegF1_micro_hi": 0.435999322335348,
+      "SegF1_per_image": 0.23305497949539294,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.09458809219468593,
+      "AdaECE": 0.09458809219468592,
+      "pred_positive_rate": 0.038032481203007514,
+      "n_scenes": 20
+    },
+    {
+      "condition": "shift_1",
+      "AucPro_0.05": 0.7760583650111578,
+      "SegF1_micro": 0.33155171167493697,
+      "SegF1_micro_lo": 0.20734067679766022,
+      "SegF1_micro_hi": 0.43433800552484086,
+      "SegF1_per_image": 0.22715187932785072,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.12260971325605229,
+      "AdaECE": 0.12260971325605226,
+      "pred_positive_rate": 0.04947909774436091,
+      "n_scenes": 20
+    },
+    {
+      "condition": "shift_2",
+      "AucPro_0.05": 0.7678826006938974,
+      "SegF1_micro": 0.3307945318121081,
+      "SegF1_micro_lo": 0.20540223562100057,
+      "SegF1_micro_hi": 0.4347722440986584,
+      "SegF1_per_image": 0.23165841459809436,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.1041508381324786,
+      "AdaECE": 0.10415083813247858,
+      "pred_positive_rate": 0.037275488721804514,
+      "n_scenes": 20
+    },
+    {
+      "condition": "shift_3",
+      "AucPro_0.05": 0.7717944431449051,
+      "SegF1_micro": 0.350132651962368,
+      "SegF1_micro_lo": 0.21498875229914902,
+      "SegF1_micro_hi": 0.4640781307764011,
+      "SegF1_per_image": 0.28559079381941893,
+      "ClassF1": 0.8823529411764706,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.09705182150251405,
+      "AdaECE": 0.09705182150251405,
+      "pred_positive_rate": 0.04020631578947369,
+      "n_scenes": 20
+    },
+    {
+      "condition": "shift_4",
+      "AucPro_0.05": 0.777291328422234,
+      "SegF1_micro": 0.34202693591619937,
+      "SegF1_micro_lo": 0.22028434598358054,
+      "SegF1_micro_hi": 0.44456888318212096,
+      "SegF1_per_image": 0.2329996262470583,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.1256306532235385,
+      "AdaECE": 0.12563065322353847,
+      "pred_positive_rate": 0.05192601503759399,
+      "n_scenes": 20
+    },
+    {
+      "condition": "underexposed",
+      "AucPro_0.05": 0.7324455685949418,
+      "SegF1_micro": 0.22627141323089536,
+      "SegF1_micro_lo": 0.1267731626011466,
+      "SegF1_micro_hi": 0.32102937987018837,
+      "SegF1_per_image": 0.16453950610045992,
+      "ClassF1": 0.8571428571428571,
+      "ClassF1_always_reject": 0.8571428571428571,
+      "ECE": 0.19961108894450888,
+      "AdaECE": 0.19961108894450882,
+      "pred_positive_rate": 0.0675581954887218,
+      "n_scenes": 20
+    }
+  ],
+  "degradation": {
+    "AucPro_abs": 0.02660718606909183,
+    "AucPro_rel_pct": 3.3965865993594613,
+    "SegF1_abs": 0.038657344885799846,
+    "SegF1_rel_pct": 11.569613718577555
+  },
+  "verdict": "SUPPORTS C3: the thresholded decision degrades relatively more than the map",
+  "timing": {
+    "overexposed": {
+      "seconds": 6.3
+    },
+    "regular": {
+      "seconds": 6.0
+    },
+    "shift_1": {
+      "seconds": 5.8
+    },
+    "shift_2": {
+      "seconds": 5.6
+    },
+    "shift_3": {
+      "seconds": 6.3
+    },
+    "shift_4": {
+      "seconds": 6.3
+    },
+    "underexposed": {
+      "seconds": 6.5
+    }
+  }
+}

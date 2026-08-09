@@ -1,0 +1,100 @@
+{
+ "objects": {
+  "vial": {
+   "n_shared_scalars": 950,
+   "n_exact": 110,
+   "worst_abs": {
+    "value": 0.02904576752940713,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/underexposed/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.16593886462882093,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.005/overexposed/achieved_p90"
+   },
+   "n_abs_gt_0p01": 8
+  },
+  "fabric": {
+   "n_shared_scalars": 815,
+   "n_exact": 104,
+   "worst_abs": {
+    "value": 0.016596176768379323,
+    "leaf": "/rules/B3_global_affine/coverage/0.005/shift_2/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.02255517410873415,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.001/underexposed/achieved_median"
+   },
+   "n_abs_gt_0p01": 8
+  },
+  "sheet_metal": {
+   "n_shared_scalars": 815,
+   "n_exact": 89,
+   "worst_abs": {
+    "value": 0.41862252969389147,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/shift_1/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.008606460740391413,
+    "leaf": "/rules/B1_per_image_z/coverage/0.001/shift_2/achieved_median"
+   },
+   "n_abs_gt_0p01": 16
+  },
+  "walnuts": {
+   "n_shared_scalars": 815,
+   "n_exact": 115,
+   "worst_abs": {
+    "value": 0.001807976909190323,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/underexposed/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.19999999999999998,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.01/overexposed/achieved_median"
+   },
+   "n_abs_gt_0p01": 0
+  },
+  "rice": {
+   "n_shared_scalars": 815,
+   "n_exact": 105,
+   "worst_abs": {
+    "value": 0.04712779527632449,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/shift_2/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.014321819713563782,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.001/shift_3/achieved_median"
+   },
+   "n_abs_gt_0p01": 4
+  },
+  "fruit_jelly": {
+   "n_shared_scalars": 545,
+   "n_exact": 67,
+   "worst_abs": {
+    "value": 0.002084728196459107,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/regular/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 1.940880443423911,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.005/shift_1/achieved_median"
+   },
+   "n_abs_gt_0p01": 0
+  },
+  "wallplugs": {
+   "n_shared_scalars": 815,
+   "n_exact": 114,
+   "worst_abs": {
+    "value": 0.03133223580211819,
+    "leaf": "/rules/B3_global_affine/coverage/0.001/shift_3/ratio_to_nominal"
+   },
+   "worst_rel": {
+    "value": 0.021276595744680896,
+    "leaf": "/rules/C2_robust_conformal/coverage/0.001/overexposed/achieved_median"
+   },
+   "n_abs_gt_0p01": 11
+  }
+ },
+ "note": "abs = |new-old|; rel = abs/max(|old|,1e-12)",
+ "worst_abs_overall": {
+  "value": 0.41862252969389147,
+  "leaf": "sheet_metal:/rules/B3_global_affine/coverage/0.001/shift_1/ratio_to_nominal"
+ }
+}

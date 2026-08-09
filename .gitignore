@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+paper/tables/*.tex
+paper/figures/*.pdf
+paper/figures/*.png

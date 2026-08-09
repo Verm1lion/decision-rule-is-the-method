@@ -1,0 +1,41 @@
+{
+  "source": "leaderboard_snapshot_2026-07-25.json",
+  "trivial_line": {
+    "can": 70.82,
+    "fabric": 73.13,
+    "fruit_jelly": 83.83,
+    "rice": 79.04,
+    "sheet_metal": 85.48,
+    "vial": 83.54,
+    "wallplugs": 73.91,
+    "walnuts": 74.38
+  },
+  "tolerance": 0.005,
+  "note": "ClassF1 (TEST_priv) and ClassF1Mixed (TEST_priv,mix), 8 objects each. 'fail' = at or below the trivial line.",
+  "pools": {
+    "all": {
+      "n_entries": 733,
+      "cells": 11728,
+      "at": 1536,
+      "above": 4524,
+      "below": 5668,
+      "fail_pct": 61.4
+    },
+    "non_degenerate": {
+      "n_entries": 701,
+      "cells": 11216,
+      "at": 1536,
+      "above": 4524,
+      "below": 5156,
+      "fail_pct": 59.7
+    },
+    "top25": {
+      "n_entries": 25,
+      "cells": 400,
+      "at": 10,
+      "above": 269,
+      "below": 121,
+      "fail_pct": 32.8
+    }
+  }
+}

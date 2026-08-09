@@ -1,0 +1,110 @@
+{
+  "objects": {
+    "can": {
+      "n_anomalous": 15,
+      "n_good": 12,
+      "n_solutions": 2,
+      "nontrivial": [
+        [
+          10,
+          3,
+          5
+        ]
+      ],
+      "identifiable": false,
+      "counts_vary_by_condition": false
+    },
+    "fabric": {
+      "n_anomalous": 15,
+      "n_good": 11,
+      "n_solutions": 1,
+      "nontrivial": [],
+      "identifiable": true,
+      "counts_vary_by_condition": false
+    },
+    "fruit_jelly": {
+      "n_anomalous": 15,
+      "n_good": 5,
+      "n_solutions": 2,
+      "nontrivial": [
+        [
+          12,
+          1,
+          3
+        ]
+      ],
+      "identifiable": false,
+      "counts_vary_by_condition": false
+    },
+    "rice": {
+      "n_anomalous": 15,
+      "n_good": 7,
+      "n_solutions": 1,
+      "nontrivial": [],
+      "identifiable": true,
+      "counts_vary_by_condition": false
+    },
+    "sheet_metal": {
+      "n_anomalous": 15,
+      "n_good": 4,
+      "n_solutions": 1,
+      "nontrivial": [],
+      "identifiable": true,
+      "counts_vary_by_condition": false
+    },
+    "vial": {
+      "n_anomalous": 15,
+      "n_good": 5,
+      "n_solutions": 2,
+      "nontrivial": [
+        [
+          12,
+          1,
+          3
+        ]
+      ],
+      "identifiable": false,
+      "counts_vary_by_condition": false
+    },
+    "wallplugs": {
+      "n_anomalous": 15,
+      "n_good": 10,
+      "n_solutions": 3,
+      "nontrivial": [
+        [
+          9,
+          0,
+          6
+        ],
+        [
+          12,
+          5,
+          3
+        ]
+      ],
+      "identifiable": false,
+      "counts_vary_by_condition": false
+    },
+    "walnuts": {
+      "n_anomalous": 15,
+      "n_good": 10,
+      "n_solutions": 3,
+      "nontrivial": [
+        [
+          9,
+          0,
+          6
+        ],
+        [
+          12,
+          5,
+          3
+        ]
+      ],
+      "identifiable": false,
+      "counts_vary_by_condition": false
+    }
+  },
+  "all_identifiable": false,
+  "note": "tp*G == B*(fp+fn) is the tie condition; see A-3."
+}

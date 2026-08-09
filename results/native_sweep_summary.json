@@ -1,0 +1,146 @@
+{
+  "note": "No numeric scope gate is applied; see notes/decisions.md D-038, D-043 and D-046. Scope rests on the anomaly map being unusable on the excluded object, not on a threshold or a clustering claim. The AucPro values in this file are B0's; the scope decision itself is made on best-over-rules AucPro against the leaderboard ceiling, in results/scope_recheck.json, because B0 is one of the rules under test.",
+  "resolution": "native per object",
+  "objects": [
+    {
+      "object": "vial",
+      "eval_mp": 2.66,
+      "AucPro_0.05": 0.7938039132235234,
+      "SegF1_micro": 0.394664148536485,
+      "ClassF1": 0.8571428571428571,
+      "always_reject": 0.8571428571428571,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "fabric",
+      "eval_mp": 5.013504,
+      "AucPro_0.05": 0.6864178989391906,
+      "SegF1_micro": 0.08477903162028023,
+      "ClassF1": 0.7317073170731707,
+      "always_reject": 0.7317073170731707,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "walnuts",
+      "eval_mp": 5.013504,
+      "AucPro_0.05": 0.5592825229195598,
+      "SegF1_micro": 0.5976598694511569,
+      "ClassF1": 0.75,
+      "always_reject": 0.7499999999999999,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "sheet_metal",
+      "eval_mp": 4.460544,
+      "AucPro_0.05": 0.5385371729418442,
+      "SegF1_micro": 0.3216328910021013,
+      "ClassF1": 0.8823529411764706,
+      "always_reject": 0.8823529411764706,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "rice",
+      "eval_mp": 5.013504,
+      "AucPro_0.05": 0.5195722821891615,
+      "SegF1_micro": 0.16071972821660405,
+      "ClassF1": 0.8108108108108109,
+      "always_reject": 0.8108108108108109,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "fruit_jelly",
+      "eval_mp": 3.192,
+      "AucPro_0.05": 0.40438314479454207,
+      "SegF1_micro": 0.28729511795032336,
+      "ClassF1": 0.8571428571428571,
+      "always_reject": 0.8571428571428571,
+      "classf1_equals_always_reject": true,
+      "in_scope": true
+    },
+    {
+      "object": "wallplugs",
+      "eval_mp": 5.013504,
+      "AucPro_0.05": 0.26076407186837597,
+      "SegF1_micro": 0.03165390799751642,
+      "ClassF1": 0.717948717948718,
+      "always_reject": 0.7499999999999999,
+      "classf1_equals_always_reject": false,
+      "in_scope": true
+    },
+    {
+      "object": "can",
+      "eval_mp": 2.285568,
+      "AucPro_0.05": 0.19990042222161805,
+      "SegF1_micro": 0.0011915273710371914,
+      "ClassF1": 0.7142857142857143,
+      "always_reject": 0.7142857142857143,
+      "classf1_equals_always_reject": true,
+      "in_scope": false
+    }
+  ],
+  "consecutive_gaps_in_AucPro": [
+    {
+      "from": "vial",
+      "to": "fabric",
+      "gap": 0.10738601428433281
+    },
+    {
+      "from": "fabric",
+      "to": "walnuts",
+      "gap": 0.12713537601963076
+    },
+    {
+      "from": "walnuts",
+      "to": "sheet_metal",
+      "gap": 0.0207453499777156
+    },
+    {
+      "from": "sheet_metal",
+      "to": "rice",
+      "gap": 0.018964890752682706
+    },
+    {
+      "from": "rice",
+      "to": "fruit_jelly",
+      "gap": 0.11518913739461945
+    },
+    {
+      "from": "fruit_jelly",
+      "to": "wallplugs",
+      "gap": 0.1436190729261661
+    },
+    {
+      "from": "wallplugs",
+      "to": "can",
+      "gap": 0.06086364964675792
+    }
+  ],
+  "gap_structure": {
+    "largest": {
+      "from": "fruit_jelly",
+      "to": "wallplugs",
+      "gap": 0.1436190729261661
+    },
+    "second_largest": {
+      "from": "fabric",
+      "to": "walnuts",
+      "gap": 0.12713537601963076
+    },
+    "largest_over_second": 1.1296546832408796,
+    "largest_over_median": 1.3374094744395366,
+    "caveat": "The largest gap does separate the excluded objects, but by only 1.13x over the next-largest gap, so these eight values are NOT cleanly bimodal and no clustering argument should be made from them."
+  },
+  "always_reject_identity": {
+    "exact_matches_all_objects": "7/8",
+    "exact_matches_in_scope": "6/7",
+    "exception": [
+      "wallplugs"
+    ],
+    "note": "The single exception sits BELOW the trivial always-reject score, i.e. the decision rule fails to match even a degenerate classifier."
+  }
+}

@@ -1,0 +1,851 @@
+{
+  "objects": {
+    "can": {
+      "repro_shared": 210,
+      "repro_diff": 0,
+      "rules": {
+        "B0": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            }
+          }
+        },
+        "B1": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            }
+          }
+        },
+        "B2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            }
+          }
+        },
+        "C2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7142857142857143,
+              "trivial": 0.7142857142857143
+            }
+          }
+        }
+      }
+    },
+    "fruit_jelly": {
+      "repro_shared": 140,
+      "repro_diff": 0,
+      "rules": {
+        "B0": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "B1": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "B2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "C2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        }
+      }
+    },
+    "vial": {
+      "repro_shared": 245,
+      "repro_diff": 0,
+      "rules": {
+        "B0": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_4": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "B1": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_4": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "B2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_4": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        },
+        "C2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "shift_4": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.8571428571428571,
+              "trivial": 0.8571428571428571
+            }
+          }
+        }
+      }
+    },
+    "wallplugs": {
+      "repro_shared": 210,
+      "repro_diff": 0,
+      "rules": {
+        "B0": {
+          "always_reject_all_conditions": false,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 1,
+              "ClassF1": 0.717948717948718,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 1,
+              "n_anomalous_missed": 1,
+              "ClassF1": 0.7368421052631579,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "B1": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "B2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "C2": {
+          "always_reject_all_conditions": false,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 1,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7692307692307693,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 1,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7692307692307693,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 1,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.7692307692307693,
+              "trivial": 0.7499999999999999
+            }
+          }
+        }
+      }
+    },
+    "walnuts": {
+      "repro_shared": 210,
+      "repro_diff": 0,
+      "rules": {
+        "B0": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "B1": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "B2": {
+          "always_reject_all_conditions": true,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            }
+          }
+        },
+        "C2": {
+          "always_reject_all_conditions": false,
+          "at_line_but_accepting": [],
+          "per_condition": {
+            "overexposed": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "regular": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_1": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "shift_2": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 1,
+              "ClassF1": 0.717948717948718,
+              "trivial": 0.7499999999999999
+            },
+            "shift_3": {
+              "n_good_accepted": 0,
+              "n_anomalous_missed": 0,
+              "ClassF1": 0.75,
+              "trivial": 0.7499999999999999
+            },
+            "underexposed": {
+              "n_good_accepted": 1,
+              "n_anomalous_missed": 1,
+              "ClassF1": 0.7368421052631579,
+              "trivial": 0.7499999999999999
+            }
+          }
+        }
+      }
+    }
+  },
+  "repro_differences": []
+}

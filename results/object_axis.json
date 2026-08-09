@@ -1,0 +1,1199 @@
+{
+  "scope": [
+    "vial",
+    "fabric",
+    "sheet_metal",
+    "walnuts",
+    "rice",
+    "fruit_jelly",
+    "wallplugs"
+  ],
+  "scope_decision": "D-046, 7/8; `can` excluded",
+  "resolution": "native per object",
+  "K1_always_reject": [
+    {
+      "object": "vial",
+      "ClassF1": 0.8571428571428571,
+      "always_reject": 0.8571428571428571,
+      "exact": true,
+      "above_trivial": false
+    },
+    {
+      "object": "fabric",
+      "ClassF1": 0.7317073170731707,
+      "always_reject": 0.7317073170731707,
+      "exact": true,
+      "above_trivial": false
+    },
+    {
+      "object": "sheet_metal",
+      "ClassF1": 0.8823529411764706,
+      "always_reject": 0.8823529411764706,
+      "exact": true,
+      "above_trivial": false
+    },
+    {
+      "object": "walnuts",
+      "ClassF1": 0.75,
+      "always_reject": 0.7499999999999999,
+      "exact": true,
+      "above_trivial": true
+    },
+    {
+      "object": "rice",
+      "ClassF1": 0.8108108108108109,
+      "always_reject": 0.8108108108108109,
+      "exact": true,
+      "above_trivial": false
+    },
+    {
+      "object": "fruit_jelly",
+      "ClassF1": 0.8571428571428571,
+      "always_reject": 0.8571428571428571,
+      "exact": true,
+      "above_trivial": false
+    },
+    {
+      "object": "wallplugs",
+      "ClassF1": 0.717948717948718,
+      "always_reject": 0.7499999999999999,
+      "exact": false,
+      "above_trivial": false
+    }
+  ],
+  "K3_coverage": {
+    "B0_raw": {
+      "0.001": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.9369947802655085,
+          586.1371318133353
+        ],
+        "span_regular_only": [
+          0.9418171936323807,
+          5.875232772130945
+        ],
+        "n_objects_reaching_nominal_in_regular": 6,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 2.613770240039714,
+            "max": 79.90161266678375,
+            "regular": 2.613770240039714
+          },
+          {
+            "object": "fabric",
+            "min": 0.9369947802655085,
+            "max": 15.43845548083801,
+            "regular": 0.9418171936323807
+          },
+          {
+            "object": "sheet_metal",
+            "min": 3.09095828697596,
+            "max": 586.1371318133353,
+            "regular": 3.09095828697596
+          },
+          {
+            "object": "walnuts",
+            "min": 2.132841688034423,
+            "max": 4.111809420539509,
+            "regular": 2.132841688034423
+          },
+          {
+            "object": "rice",
+            "min": 1.3318480128029169,
+            "max": 31.618625081155482,
+            "regular": 1.4617872501982996
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 2.7196339326729264,
+            "max": 2.9630803976081244,
+            "regular": 2.8466832174418966
+          },
+          {
+            "object": "wallplugs",
+            "min": 5.8020159720169175,
+            "max": 36.293967563745035,
+            "regular": 5.875232772130945
+          }
+        ]
+      },
+      "0.005": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.5020855632126019,
+          156.1650577263714
+        ],
+        "span_regular_only": [
+          0.5292403556670788,
+          2.8236285196192354
+        ],
+        "n_objects_reaching_nominal_in_regular": 6,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 2.2804421379175426,
+            "max": 32.58083922134695,
+            "regular": 2.2804421379175426
+          },
+          {
+            "object": "fabric",
+            "min": 0.5020855632126019,
+            "max": 8.919682569331695,
+            "regular": 0.5292403556670788
+          },
+          {
+            "object": "sheet_metal",
+            "min": 1.5193724441167267,
+            "max": 156.1650577263714,
+            "regular": 1.5193724441167267
+          },
+          {
+            "object": "walnuts",
+            "min": 1.5848473297699295,
+            "max": 3.407867615312785,
+            "regular": 1.5966787566903995
+          },
+          {
+            "object": "rice",
+            "min": 1.1993414595443384,
+            "max": 20.12461895408265,
+            "regular": 1.2963869730972306
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 1.589861742333481,
+            "max": 1.8601618172487226,
+            "regular": 1.8601618172487226
+          },
+          {
+            "object": "wallplugs",
+            "min": 2.8125593776761653,
+            "max": 24.474849816672197,
+            "regular": 2.8236285196192354
+          }
+        ]
+      },
+      "0.01": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.5708020337252466,
+          84.86523712319995
+        ],
+        "span_regular_only": [
+          0.6076262631234418,
+          2.2929143947707837
+        ],
+        "n_objects_reaching_nominal_in_regular": 6,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 1.9204895270338098,
+            "max": 20.687084712021765,
+            "regular": 1.9204895270338098
+          },
+          {
+            "object": "fabric",
+            "min": 0.5708020337252466,
+            "max": 7.971699709424927,
+            "regular": 0.6076262631234418
+          },
+          {
+            "object": "sheet_metal",
+            "min": 1.2275183756022507,
+            "max": 84.86523712319995,
+            "regular": 1.2275183756022507
+          },
+          {
+            "object": "walnuts",
+            "min": 1.4838915859005901,
+            "max": 3.3795704948444616,
+            "regular": 1.5005797361526259
+          },
+          {
+            "object": "rice",
+            "min": 1.1865568255316763,
+            "max": 15.67488829414627,
+            "regular": 1.2602449529455981
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 1.3579128907475004,
+            "max": 1.57063005538789,
+            "regular": 1.5526707458874713
+          },
+          {
+            "object": "wallplugs",
+            "min": 2.274907099783598,
+            "max": 21.766393268837003,
+            "regular": 2.2929143947707837
+          }
+        ]
+      },
+      "0.05": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.9384294753903188,
+          19.1546792079449
+        ],
+        "span_regular_only": [
+          0.9594920107841257,
+          1.4668698632683363
+        ],
+        "n_objects_reaching_nominal_in_regular": 5,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 1.3043255509474454,
+            "max": 7.249528268777219,
+            "regular": 1.3043255509474454
+          },
+          {
+            "object": "fabric",
+            "min": 0.9384294753903188,
+            "max": 5.955323694066259,
+            "regular": 0.9677256267166484
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.9594920107841257,
+            "max": 19.1546792079449,
+            "regular": 0.9594920107841257
+          },
+          {
+            "object": "walnuts",
+            "min": 1.3723639736828603,
+            "max": 2.4709996451953486,
+            "regular": 1.3723639736828603
+          },
+          {
+            "object": "rice",
+            "min": 1.1738122041326253,
+            "max": 7.701965466942796,
+            "regular": 1.2074443549425764
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 1.217404770682195,
+            "max": 1.3164157796078084,
+            "regular": 1.2861881464998197
+          },
+          {
+            "object": "wallplugs",
+            "min": 1.4559604940334236,
+            "max": 10.489920201678121,
+            "regular": 1.4668698632683363
+          }
+        ]
+      }
+    },
+    "B1_per_image_z": {
+      "0.001": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.003969394007158271,
+          5.742998176173503
+        ],
+        "span_regular_only": [
+          0.894762462206163,
+          2.678034139688779
+        ],
+        "n_objects_reaching_nominal_in_regular": 6,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.003969394007158271,
+            "max": 3.7428339191637323,
+            "regular": 1.0007837976799487
+          },
+          {
+            "object": "fabric",
+            "min": 0.8291169414879509,
+            "max": 2.2836194623109276,
+            "regular": 0.894762462206163
+          },
+          {
+            "object": "sheet_metal",
+            "min": 1.787716373679701,
+            "max": 2.7964533859460587,
+            "regular": 2.678034139688779
+          },
+          {
+            "object": "walnuts",
+            "min": 0.9089167886315259,
+            "max": 1.5764796761338937,
+            "regular": 1.102448478302997
+          },
+          {
+            "object": "rice",
+            "min": 0.829158740191669,
+            "max": 1.6543977471770115,
+            "regular": 1.0314957997843386
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 1.2691145104042727,
+            "max": 1.4241874312333016,
+            "regular": 1.2691145104042727
+          },
+          {
+            "object": "wallplugs",
+            "min": 1.062314850432549,
+            "max": 5.742998176173503,
+            "regular": 1.062314850432549
+          }
+        ]
+      },
+      "0.005": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.44143022386403247,
+          2.3546239578183314
+        ],
+        "span_regular_only": [
+          0.7197090255949145,
+          1.3732146960661398
+        ],
+        "n_objects_reaching_nominal_in_regular": 2,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.44143022386403247,
+            "max": 1.4300721963538463,
+            "regular": 0.766202065587563
+          },
+          {
+            "object": "fabric",
+            "min": 0.8199469846433695,
+            "max": 1.276176675166459,
+            "regular": 0.8199469846433695
+          },
+          {
+            "object": "sheet_metal",
+            "min": 1.1272948108949152,
+            "max": 1.5149453244687716,
+            "regular": 1.3732146960661398
+          },
+          {
+            "object": "walnuts",
+            "min": 0.8052849850985653,
+            "max": 0.8902057448582786,
+            "regular": 0.8538666448085409
+          },
+          {
+            "object": "rice",
+            "min": 0.8785081703140103,
+            "max": 1.3176632758513813,
+            "regular": 0.8967842333732531
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.7197090255949145,
+            "max": 0.765348703296319,
+            "regular": 0.7197090255949145
+          },
+          {
+            "object": "wallplugs",
+            "min": 1.032708084393994,
+            "max": 2.3546239578183314,
+            "regular": 1.041603106263906
+          }
+        ]
+      },
+      "0.01": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.50436779945258,
+          1.676308117689204
+        ],
+        "span_regular_only": [
+          0.6856454557689529,
+          1.1502322145454382
+        ],
+        "n_objects_reaching_nominal_in_regular": 2,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.50436779945258,
+            "max": 0.920592897486903,
+            "regular": 0.6856454557689529
+          },
+          {
+            "object": "fabric",
+            "min": 0.8348864410106421,
+            "max": 1.024206763030594,
+            "regular": 0.8360471906950493
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.9970252312593655,
+            "max": 1.2736921020790821,
+            "regular": 1.1502322145454382
+          },
+          {
+            "object": "walnuts",
+            "min": 0.7638083107710116,
+            "max": 0.8688276273378855,
+            "regular": 0.8260216612939033
+          },
+          {
+            "object": "rice",
+            "min": 0.8673965924621817,
+            "max": 1.169282701047027,
+            "regular": 0.8821651218882192
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.7418804770976195,
+            "max": 0.7756808927728223,
+            "regular": 0.7418804770976195
+          },
+          {
+            "object": "wallplugs",
+            "min": 1.0475538921289906,
+            "max": 1.676308117689204,
+            "regular": 1.0522262874142634
+          }
+        ]
+      },
+      "0.05": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.4786704210739183,
+          1.1076547087817112
+        ],
+        "span_regular_only": [
+          0.684401128619705,
+          1.0590276803335297
+        ],
+        "n_objects_reaching_nominal_in_regular": 1,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.4786704210739183,
+            "max": 0.7633587419553842,
+            "regular": 0.684401128619705
+          },
+          {
+            "object": "fabric",
+            "min": 0.7906921385057853,
+            "max": 0.9343962386785513,
+            "regular": 0.9157262187323173
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.8973821960227638,
+            "max": 0.9580091372536254,
+            "regular": 0.9105403965218994
+          },
+          {
+            "object": "walnuts",
+            "min": 0.7309916218955947,
+            "max": 0.8285947334441043,
+            "regular": 0.8146690139270418
+          },
+          {
+            "object": "rice",
+            "min": 0.910825217512142,
+            "max": 0.9411340255324577,
+            "regular": 0.9134211365736761
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.893980988495271,
+            "max": 0.919905468844874,
+            "regular": 0.9109595103778573
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.9171423516559163,
+            "max": 1.1076547087817112,
+            "regular": 1.0590276803335297
+          }
+        ]
+      }
+    },
+    "B2_quantile_map": {
+      "0.001": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.3855062728674096,
+          0.9948747322364125
+        ],
+        "span_regular_only": [
+          0.3855062728674096,
+          0.915636261779759
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.3855062728674096,
+            "max": 0.7260949608562436,
+            "regular": 0.3855062728674096
+          },
+          {
+            "object": "fabric",
+            "min": 0.8772782741332675,
+            "max": 0.9175539173493014,
+            "regular": 0.915636261779759
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.5846661090501251,
+            "max": 0.6365252974393709,
+            "regular": 0.6251894027734738
+          },
+          {
+            "object": "walnuts",
+            "min": 0.5539226014692447,
+            "max": 0.5851070853639102,
+            "regular": 0.5539226014692447
+          },
+          {
+            "object": "rice",
+            "min": 0.7579638885395167,
+            "max": 0.8267002378489239,
+            "regular": 0.7952421925662961
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.5169700691841091,
+            "max": 0.5792393560722657,
+            "regular": 0.5274444666774857
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.8628533598884497,
+            "max": 0.9948747322364125,
+            "regular": 0.8628533598884497
+          }
+        ]
+      },
+      "0.005": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.4865046640546404,
+          0.9915329299606137
+        ],
+        "span_regular_only": [
+          0.4865046640546404,
+          0.9791769725235301
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.4865046640546404,
+            "max": 0.7534422940463685,
+            "regular": 0.4865046640546404
+          },
+          {
+            "object": "fabric",
+            "min": 0.9667181819084639,
+            "max": 0.9799014099799809,
+            "regular": 0.9791769725235301
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.7853680352973997,
+            "max": 0.8095934689876622,
+            "regular": 0.7884765120152841
+          },
+          {
+            "object": "walnuts",
+            "min": 0.6180816944810812,
+            "max": 0.6375860053806283,
+            "regular": 0.6195717748003334
+          },
+          {
+            "object": "rice",
+            "min": 0.8831239384096002,
+            "max": 0.9020905923311543,
+            "regular": 0.8831239384096002
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.6501695518490112,
+            "max": 0.6669691284397645,
+            "regular": 0.6501695518490112
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.922855345517497,
+            "max": 0.9915329299606137,
+            "regular": 0.9237223875991479
+          }
+        ]
+      },
+      "0.01": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.5713915317797059,
+          0.9908388370955933
+        ],
+        "span_regular_only": [
+          0.5713915317797059,
+          0.9855802142442674
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.5713915317797059,
+            "max": 0.8181149689361551,
+            "regular": 0.5713915317797059
+          },
+          {
+            "object": "fabric",
+            "min": 0.9797763883866072,
+            "max": 0.9870622677033926,
+            "regular": 0.9855802142442674
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.8350568291188006,
+            "max": 0.8690826583977972,
+            "regular": 0.8382057367039382
+          },
+          {
+            "object": "walnuts",
+            "min": 0.6666576408317809,
+            "max": 0.6791412845382833,
+            "regular": 0.6679206292346268
+          },
+          {
+            "object": "rice",
+            "min": 0.9178452906719163,
+            "max": 0.9348030125149414,
+            "regular": 0.9178452906719163
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.7267679394010836,
+            "max": 0.7356292552408757,
+            "regular": 0.7292034059750774
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.949272057248333,
+            "max": 0.9908388370955933,
+            "regular": 0.94974137027231
+          }
+        ]
+      },
+      "0.05": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.8007084438718106,
+          0.993976094675981
+        ],
+        "span_regular_only": [
+          0.8045512087955117,
+          0.9932931637707948
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.8007084438718106,
+            "max": 0.940200790196914,
+            "regular": 0.8045512087955117
+          },
+          {
+            "object": "fabric",
+            "min": 0.9912667894063628,
+            "max": 0.993976094675981,
+            "regular": 0.9932931637707948
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.9398586869262723,
+            "max": 0.9540994095486373,
+            "regular": 0.9404449460849947
+          },
+          {
+            "object": "walnuts",
+            "min": 0.8349748676660526,
+            "max": 0.8427717732758347,
+            "regular": 0.8353160505086189
+          },
+          {
+            "object": "rice",
+            "min": 0.9763792517384368,
+            "max": 0.9800569096888351,
+            "regular": 0.9766953239133837
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.8916145153239704,
+            "max": 0.8949138936423368,
+            "regular": 0.8930292110246885
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.9831283943751058,
+            "max": 0.9933663497363082,
+            "regular": 0.9831283943751058
+          }
+        ]
+      }
+    },
+    "C2_robust_conformal": {
+      "0.001": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.0,
+          7.432176141630776
+        ],
+        "span_regular_only": [
+          0.3081521001435175,
+          2.383880534975033
+        ],
+        "n_objects_reaching_nominal_in_regular": 1,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.0,
+            "max": 3.0119928287129754,
+            "regular": 0.3922707783739033
+          },
+          {
+            "object": "fabric",
+            "min": 0.6628774300314464,
+            "max": 1.759228160298065,
+            "regular": 0.7059721827804948
+          },
+          {
+            "object": "sheet_metal",
+            "min": 1.4169742387531603,
+            "max": 2.383880534975033,
+            "regular": 2.383880534975033
+          },
+          {
+            "object": "walnuts",
+            "min": 0.29917325232407865,
+            "max": 1.0165657002367863,
+            "regular": 0.8069447511033314
+          },
+          {
+            "object": "rice",
+            "min": 0.5982346660097182,
+            "max": 1.1929239146458865,
+            "regular": 0.792696077652989
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.5994848942662165,
+            "max": 0.7760337446905109,
+            "regular": 0.5994848942662165
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.3081521001435175,
+            "max": 7.432176141630776,
+            "regular": 0.3081521001435175
+          }
+        ]
+      },
+      "0.005": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.0032857696837743982,
+          2.672848261019762
+        ],
+        "span_regular_only": [
+          0.25839771841606873,
+          1.095254206398254
+        ],
+        "n_objects_reaching_nominal_in_regular": 1,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.0032857696837743982,
+            "max": 1.1261248447110035,
+            "regular": 0.25839771841606873
+          },
+          {
+            "object": "fabric",
+            "min": 0.48747222471072943,
+            "max": 1.228152812258932,
+            "regular": 0.5041039235421914
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.8006314482630178,
+            "max": 1.1116325186417042,
+            "regular": 1.095254206398254
+          },
+          {
+            "object": "walnuts",
+            "min": 0.12393655926540928,
+            "max": 0.3369196675067254,
+            "regular": 0.2869126172724904
+          },
+          {
+            "object": "rice",
+            "min": 0.7524805684357222,
+            "max": 1.158929354529242,
+            "regular": 0.8141692249561667
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.27241989029432334,
+            "max": 0.3141488463286356,
+            "regular": 0.27651934059734795
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.4114743474045962,
+            "max": 2.672848261019762,
+            "regular": 0.4259938972480758
+          }
+        ]
+      },
+      "0.01": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.09991165637274778,
+          1.8065977872113055
+        ],
+        "span_regular_only": [
+          0.20568622005128334,
+          0.9232972352854409
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.1233276725008389,
+            "max": 0.9632560201143159,
+            "regular": 0.3603136646996348
+          },
+          {
+            "object": "fabric",
+            "min": 0.5138035700858439,
+            "max": 0.9851433311827624,
+            "regular": 0.5138035700858439
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.7324313901300954,
+            "max": 0.954236329107962,
+            "regular": 0.9232972352854409
+          },
+          {
+            "object": "walnuts",
+            "min": 0.09991165637274778,
+            "max": 0.23614678971578423,
+            "regular": 0.20568622005128334
+          },
+          {
+            "object": "rice",
+            "min": 0.82087513825383,
+            "max": 1.0984938058931386,
+            "regular": 0.8493103396618342
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.20667108224584382,
+            "max": 0.23607258865443623,
+            "regular": 0.20667108224584382
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.4643792223097188,
+            "max": 1.8065977872113055,
+            "regular": 0.4713383894753234
+          }
+        ]
+      },
+      "0.05": {
+        "n_objects": 7,
+        "span_all_conditions": [
+          0.4692281925680407,
+          1.0645866770189023
+        ],
+        "span_regular_only": [
+          0.4786150917548446,
+          0.9583591202531068
+        ],
+        "n_objects_reaching_nominal_in_regular": 0,
+        "per_object": [
+          {
+            "object": "vial",
+            "min": 0.5817593236197711,
+            "max": 0.6912162850028986,
+            "regular": 0.5817593236197711
+          },
+          {
+            "object": "fabric",
+            "min": 0.8426798046187703,
+            "max": 0.898159050371588,
+            "regular": 0.8492422404351438
+          },
+          {
+            "object": "sheet_metal",
+            "min": 0.8527229787671168,
+            "max": 0.9288790746977869,
+            "regular": 0.9138171293127169
+          },
+          {
+            "object": "walnuts",
+            "min": 0.4692281925680407,
+            "max": 0.5248250229478766,
+            "regular": 0.4786150917548446
+          },
+          {
+            "object": "rice",
+            "min": 0.9496352234764188,
+            "max": 1.0017669524963568,
+            "regular": 0.9583591202531068
+          },
+          {
+            "object": "fruit_jelly",
+            "min": 0.5490852811281419,
+            "max": 0.5795359839139271,
+            "regular": 0.5568633656192463
+          },
+          {
+            "object": "wallplugs",
+            "min": 0.8164641510553357,
+            "max": 1.0645866770189023,
+            "regular": 0.8164641510553357
+          }
+        ]
+      }
+    }
+  },
+  "K5_ece": {
+    "B0_raw": {
+      "per_object": [
+        {
+          "object": "vial",
+          "ECE_regular": 0.04764208828537719,
+          "ECE_spread": 0.1286124710713373
+        },
+        {
+          "object": "fabric",
+          "ECE_regular": 0.16190104705787686,
+          "ECE_spread": 0.08300199005191347
+        },
+        {
+          "object": "sheet_metal",
+          "ECE_regular": 0.1898924681445162,
+          "ECE_spread": 0.38650206006552945
+        },
+        {
+          "object": "walnuts",
+          "ECE_regular": 0.16975335821721604,
+          "ECE_spread": 0.0392621326116091
+        },
+        {
+          "object": "rice",
+          "ECE_regular": 0.12710600403441752,
+          "ECE_spread": 0.05124651515847167
+        },
+        {
+          "object": "fruit_jelly",
+          "ECE_regular": 0.09819572893920504,
+          "ECE_spread": 0.005187094032894551
+        },
+        {
+          "object": "wallplugs",
+          "ECE_regular": 0.2374827082516891,
+          "ECE_spread": 0.1826932495781361
+        }
+      ],
+      "spread_span": [
+        0.005187094032894551,
+        0.38650206006552945
+      ],
+      "absolute_ECE_span": [
+        0.04764208828537719,
+        0.2374827082516891
+      ]
+    },
+    "B1_per_image_z": {
+      "per_object": [
+        {
+          "object": "vial",
+          "ECE_regular": 0.06187642341868208,
+          "ECE_spread": 0.0016917196692986802
+        },
+        {
+          "object": "fabric",
+          "ECE_regular": 0.13596674771144326,
+          "ECE_spread": 4.0341421187195525e-06
+        },
+        {
+          "object": "sheet_metal",
+          "ECE_regular": 0.22082700342842132,
+          "ECE_spread": 6.0691859285449956e-05
+        },
+        {
+          "object": "walnuts",
+          "ECE_regular": 0.26558593809899744,
+          "ECE_spread": 0.0006194044838866986
+        },
+        {
+          "object": "rice",
+          "ECE_regular": 0.13752563540008328,
+          "ECE_spread": 4.823374162754579e-05
+        },
+        {
+          "object": "fruit_jelly",
+          "ECE_regular": 0.07737963516025029,
+          "ECE_spread": 0.00029915112738322647
+        },
+        {
+          "object": "wallplugs",
+          "ECE_regular": 0.3222109950399359,
+          "ECE_spread": 3.882908237007321e-05
+        }
+      ],
+      "spread_span": [
+        4.0341421187195525e-06,
+        0.0016917196692986802
+      ],
+      "absolute_ECE_span": [
+        0.06187642341868208,
+        0.3222109950399359
+      ]
+    },
+    "B2_quantile_map": {
+      "per_object": [
+        {
+          "object": "vial",
+          "ECE_regular": 0.03809685308724286,
+          "ECE_spread": 0.0018779057527215717
+        },
+        {
+          "object": "fabric",
+          "ECE_regular": 0.1534121637499232,
+          "ECE_spread": 8.326672684688674e-17
+        },
+        {
+          "object": "sheet_metal",
+          "ECE_regular": 0.1832494848614983,
+          "ECE_spread": 4.0353822314542764e-06
+        },
+        {
+          "object": "walnuts",
+          "ECE_regular": 0.15108536149747254,
+          "ECE_spread": 5.551115123125783e-17
+        },
+        {
+          "object": "rice",
+          "ECE_regular": 0.1237386763795308,
+          "ECE_spread": 3.5359047742544725e-07
+        },
+        {
+          "object": "fruit_jelly",
+          "ECE_regular": 0.08694767941715224,
+          "ECE_spread": 4.2293233080969994e-07
+        },
+        {
+          "object": "wallplugs",
+          "ECE_regular": 0.22817789782321043,
+          "ECE_spread": 1.6595179738732035e-06
+        }
+      ],
+      "spread_span": [
+        5.551115123125783e-17,
+        0.0018779057527215717
+      ],
+      "absolute_ECE_span": [
+        0.03809685308724286,
+        0.22817789782321043
+      ]
+    },
+    "C2_robust_conformal": {
+      "per_object": [
+        {
+          "object": "vial",
+          "ECE_regular": 0.06835585726835558,
+          "ECE_spread": 0.0073994997369444745
+        },
+        {
+          "object": "fabric",
+          "ECE_regular": 0.14674471999532157,
+          "ECE_spread": 0.0002755336415370957
+        },
+        {
+          "object": "sheet_metal",
+          "ECE_regular": 0.2260177012103044,
+          "ECE_spread": 0.004297965459539865
+        },
+        {
+          "object": "walnuts",
+          "ECE_regular": 0.2414669154080288,
+          "ECE_spread": 0.001973333894072865
+        },
+        {
+          "object": "rice",
+          "ECE_regular": 0.135363951205218,
+          "ECE_spread": 0.0016307446566121986
+        },
+        {
+          "object": "fruit_jelly",
+          "ECE_regular": 0.07909835413500821,
+          "ECE_spread": 0.0006398877411901843
+        },
+        {
+          "object": "wallplugs",
+          "ECE_regular": 0.3521512410853759,
+          "ECE_spread": 0.008207075881918935
+        }
+      ],
+      "spread_span": [
+        0.0002755336415370957,
+        0.008207075881918935
+      ],
+      "absolute_ECE_span": [
+        0.06835585726835558,
+        0.3521512410853759
+      ]
+    },
+    "B1_worse_than_B0_on": [
+      "vial",
+      "sheet_metal",
+      "walnuts",
+      "rice",
+      "wallplugs"
+    ]
+  },
+  "decoupling": {
+    "our_objects": {
+      "n": 7,
+      "spearman_AucPro_SegF1": 0.5357142857142857
+    },
+    "leaderboard_submissions": {
+      "n_all": 733,
+      "spearman_AucPro_SegF1_all": 0.6985828781771166,
+      "n_nondegenerate": 701,
+      "spearman_AucPro_SegF1_nondegenerate": 0.7160112298484071
+    },
+    "largest_conversion_loss": [
+      {
+        "object": "fabric",
+        "AucPro": 0.6864178989391906,
+        "SegF1": 0.08477903162028023,
+        "loss": 0.6016388673189104
+      },
+      {
+        "object": "vial",
+        "AucPro": 0.7938039132235234,
+        "SegF1": 0.394664148536485,
+        "loss": 0.3991397646870384
+      },
+      {
+        "object": "rice",
+        "AucPro": 0.5195722821891615,
+        "SegF1": 0.16071972821660405,
+        "loss": 0.35885255397255744
+      }
+    ]
+  }
+}
