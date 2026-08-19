@@ -1,8 +1,8 @@
 # mvtecad2-decision-eval
 
 Evaluation code for the *decision layer* of MVTec AD 2 — the code behind every number in
-*"The Decision Rule Is the Method: A Measurement Study of Anomaly-Score Thresholding on
-MVTec AD 2"*.
+*"The Decision Rule Is the Method: A Measurement Study of Anomaly-Score Thresholding for
+Unsupervised Industrial Visual Inspection on MVTec AD 2"*.
 
 The field reports threshold-free score quality; deployments ship binary decisions. This
 package measures the step in between, and it exists because that step is where tens of F1

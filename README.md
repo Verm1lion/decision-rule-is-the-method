@@ -2,7 +2,8 @@
 
 Code, result artefacts and the evaluation toolkit accompanying the manuscript
 *"The Decision Rule Is the Method: A Measurement Study of Anomaly-Score Thresholding
-on MVTec AD 2"* (under review). Every number and table in the paper derives from the
+for Unsupervised Industrial Visual Inspection on MVTec AD 2"* (under review). Every
+number and table in the paper derives from the
 JSON artefacts shipped here; the scripts that produced them are included unchanged.
 
 ## Layout

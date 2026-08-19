@@ -110,7 +110,7 @@ def fig_seed_band():
         bot.set_xticks(x)
         bot.set_xticklabels([("\\textbf{42}" if plt.rcParams["text.usetex"] else "42")
                              if s == 42 else str(s) for s in x])
-        bot.set_xlabel("seed (42 = published artefact)", fontsize=7.5)
+        bot.set_xlabel("seed (42 = used throughout the paper)", fontsize=7.5)
         if j == 0:
             bot.set_ylabel("coverage drift", fontsize=7.5)
 
@@ -316,9 +316,109 @@ def fig_k6_plateau():
     save(fig, "fig_k6_plateau")
 
 
+def fig_dataset():
+    """Benchmark overview (D-080; asked for by Kaya Kuru, 2026-08): the eight objects,
+    one defect-free and one defective image each (mask overlaid), and one vial scene
+    under four illumination conditions. Unlike every other figure here, the inputs are
+    dataset images, not result artefacts: nothing is measured, so D-021 is not in play.
+    Selection is deterministic: the first sorted scene whose regular-condition mask is
+    non-empty. Thumbnails are downscaled to 256 px so the shipped PDF stays small."""
+    import numpy as np
+    from PIL import Image
+
+    DATA = ROOT / "data"
+    OBJECTS = ["vial", "fabric", "sheet_metal", "walnuts", "rice", "fruit_jelly",
+               "wallplugs", "can"]  # in-scope order, then the out-of-scope eighth
+    THUMB = 256
+    VERMILION = "#D55E00"  # Okabe-Ito, same as B0 elsewhere (D-072 palette)
+
+    def pad_square(im, resample, fill="white"):
+        """Thumbnail, then centre on a square canvas so every tile shares one
+        aspect: mixed portrait/landscape/strip objects would otherwise stagger the
+        grid. Images pad with white; masks MUST pad with black, or the padding
+        itself reads as defect when thresholded."""
+        im.thumbnail((THUMB, THUMB), resample)
+        canvas = Image.new("RGB", (THUMB, THUMB), fill)
+        ox, oy = (THUMB - im.width) // 2, (THUMB - im.height) // 2
+        canvas.paste(im.convert("RGB"), (ox, oy))
+        return np.asarray(canvas), (ox, oy)
+
+    def load(path):
+        return pad_square(Image.open(path), Image.LANCZOS)[0]
+
+    def first_defect(obj):
+        bad = DATA / obj / "test_public" / "bad"
+        gts = DATA / obj / "test_public" / "ground_truth" / "bad"
+        for img in sorted(bad.glob("*_regular.png")):
+            mask = gts / f"{img.stem}_mask.png"
+            if mask.exists():
+                arr = np.asarray(Image.open(mask).convert("L"))
+                if arr.max() > 0:
+                    return img, mask
+        raise FileNotFoundError(f"no defective regular scene with a mask for {obj}")
+
+    fig = plt.figure(figsize=(6.5, 3.9), dpi=200)
+    gs = fig.add_gridspec(3, 8, height_ratios=[1.0, 1.0, 1.15],
+                          hspace=0.16, wspace=0.06)
+
+    for j, obj in enumerate(OBJECTS):
+        ax = fig.add_subplot(gs[0, j])
+        good = sorted((DATA / obj / "train" / "good").glob("*_regular.png"))[0]
+        ax.imshow(load(good))
+        ax.set_title(obj.replace("_", " "), fontsize=7.5, pad=2)
+        ax.set_axis_off()
+        if j == 0:
+            ax.text(-0.18, 0.5, "defect-free", transform=ax.transAxes, fontsize=7.5,
+                    rotation=90, va="center", ha="center")
+
+        ax = fig.add_subplot(gs[1, j])
+        img, mask_path = first_defect(obj)
+        arr = load(img)
+        ax.imshow(arr)
+        # pad the mask exactly as the image so the overlay lands on the defect
+        mask, _ = pad_square(Image.open(mask_path).convert("L"), Image.NEAREST,
+                             fill="black")
+        hit = mask[..., 0] > 0
+        overlay = np.zeros((*hit.shape, 4))
+        overlay[hit] = matplotlib.colors.to_rgba(VERMILION, alpha=0.45)
+        ax.imshow(overlay)
+        # the median defect covers 0.14% of its image, so at tile scale the fill can
+        # vanish: box the mask's extent, with a minimum box side so that even a
+        # 16x6-pixel defect (can's smallest) stays locatable in print.
+        ys, xs = np.nonzero(hit)
+        cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
+        w = max(xs.max() - xs.min() + 8, 18)
+        h = max(ys.max() - ys.min() + 8, 18)
+        ax.add_patch(plt.Rectangle((cx - w / 2, cy - h / 2), w, h,
+                                   fill=False, edgecolor=VERMILION, linewidth=0.9))
+        ax.set_axis_off()
+        if j == 0:
+            ax.text(-0.18, 0.5, "defective", transform=ax.transAxes, fontsize=7.5,
+                    rotation=90, va="center", ha="center")
+
+    # bottom: one vial scene under the training illumination and three of the
+    # conditions test_public adds -- the axis the C3/K5 measurements walk.
+    conds = ["regular", "shift_2", "underexposed", "overexposed"]
+    scene = "000"
+    for k, cond in enumerate(conds):
+        ax = fig.add_subplot(gs[2, 2 * k:2 * k + 2])
+        p = DATA / "vial" / "test_public" / "bad" / f"{scene}_{cond}.png"
+        ax.imshow(load(p))
+        ax.set_xlabel(cond.replace("_", " "), fontsize=7.5, labelpad=2)
+        ax.set_xticks([]), ax.set_yticks([])
+        for s in ax.spines.values():
+            s.set_visible(False)
+        if k == 0:
+            ax.text(-0.10, 0.5, "one scene,\nfour conditions", transform=ax.transAxes,
+                    fontsize=7.5, rotation=90, va="center", ha="center")
+
+    save(fig, "fig_dataset")
+
+
 ALL = {"seed_band": fig_seed_band, "coverage_nominal": fig_coverage_nominal,
        "drift_illumination": fig_drift_illumination,
-       "pairwise_forest": fig_pairwise_forest, "k6_plateau": fig_k6_plateau}
+       "pairwise_forest": fig_pairwise_forest, "k6_plateau": fig_k6_plateau,
+       "dataset": fig_dataset}
 
 if __name__ == "__main__":
     wanted = sys.argv[1:] or list(ALL)

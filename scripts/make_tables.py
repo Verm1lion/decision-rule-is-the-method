@@ -136,8 +136,9 @@ def table_rules():
                 "identical throughout; only the map from anomaly score to binary decision "
                 "changes, so every difference in this table is attributable to the decision "
                 "rule alone. B3 is a positive affine rescaling of B0 and therefore produces "
-                "the same decisions by construction, which the pipeline asserts as a "
-                "self-check. The last row is the ratio of the best rule to the baseline.}\n")
+                "the same decisions by construction, which we verify as an internal "
+                "consistency check. The last row is the ratio of the best rule to the "
+                "baseline.}\n")
         f.write("\\label{tab:rules}\n")
         f.write("\\begin{tabular}{l" + "r" * len(objs) + "r}\n\\toprule\n")
         f.write("rule & " + " & ".join(name(o) for o in objs) + " & mean \\\\\n\\midrule\n")
@@ -493,7 +494,7 @@ def table_published():
         # rather than being left for a reviewer to compute and contradict us with.
         lb = json.loads((RES / "leaderboard_always_reject.json").read_text())
         f.write("\\midrule\n\\multicolumn{4}{l}{\\emph{the same test over the public "
-                "leaderboard snapshot}} \\\\\n")
+                "leaderboard, 2026-07-25}} \\\\\n")
         for key, label in (("all", "all entries"),
                            ("non_degenerate", "\\quad SegF1 $>0$"),
                            ("top25", "\\quad top 25 by OverallRank")):
@@ -527,7 +528,7 @@ def table_ws1():
         "K3": ("$\\mu+3\\sigma$ misses its nominal rate",
                "B0 in-band fraction $\\le 1/7$"),
         "K2": ("rule ordering reverses with resolution",
-               "\\texttt{argmin} flip, both ends decisive"),
+               "best-rule flip, both ends decisive"),
     }
     WORD = {"REPLICATED": "\\textbf{replicated}", "PARTIAL": "partial",
             "REFUTED": "refuted"}
@@ -566,8 +567,8 @@ def table_ws1():
                 "objects where B2 fires at all; on the two where it never does, the "
                 "$2\\times$ criterion is met vacuously and those cells are listed "
                 "under \\emph{sensitivity} instead. One object (\\texttt{sheet\\_metal}) "
-                "resumed from a mid-training checkpoint after a dropped session; its "
-                "artefact records this.}\n")
+                "was resumed from a mid-training checkpoint after an interrupted "
+                "training session.}\n")
         f.write("\\label{tab:ws1}\n")
         f.write("\\begin{tabular}{llll}\n\\toprule\n")
         f.write("& carrier & verdict & sensitivity \\\\\n")
@@ -713,8 +714,8 @@ def table_regimes():
         f.write("\\begin{table*}[!t]\n\\centering\\small\n")
         f.write("\\caption{Change in B0 SegF1 relative to the \\texttt{regular} condition, "
                 "at native resolution, averaged within each regime. \\emph{by label} splits "
-                "the conditions by their names, as the benchmark supplies them and as our "
-                f"earlier draft assumed; \\emph{{by measurement}} assigns each condition to a "
+                "the conditions by their names, as the benchmark supplies them and as the "
+                f"finding was originally stated; \\emph{{by measurement}} assigns each condition to a "
                 f"regime from its own measured mean-intensity shift against that object's "
                 f"training images, with the boundary at "
                 f"{r['threshold_grey_levels']:g} grey levels. Negative is worse. The regime "
@@ -810,9 +811,10 @@ def table_ws4():
         f.write("\\begin{table*}[!t]\n\\centering\\small\n")
         f.write("\\caption{Seed dependence of the headline directions on two of the three "
                 "replication objects: seeds $42$--$46$, native resolution, all rules, "
-                "with seed $42$ being the published artefact. One rule was fixed before "
+                "with seed $42$ the seed used for every other result in this paper. "
+                "One rule was fixed before "
                 "the runs, namely that a claim whose sign flips across seeds is flagged and "
-                "softened, and it fired on nothing. \\emph{K3 in band} counts the "
+                "softened, and it fired on nothing. \\emph{K3 in-band} counts the "
                 "conditions where B0 reaches its nominal $\\pm10\\%$ band at "
                 "$q=0.1\\%$; the drift-ratio columns give the min--max across seeds of "
                 "the K4 margins, whose pre-registered bar is $2\\times$; \\emph{lowest "
@@ -820,7 +822,7 @@ def table_ws4():
                 "lowest-drift rule.}\n")
         f.write("\\label{tab:ws4}\n")
         f.write("\\begin{tabular}{lccccc}\n\\toprule\n")
-        f.write("object & K3 in band & B1/B2 drift & C2/B2 drift & lowest drift & "
+        f.write("object & K3 in-band & B1/B2 drift & C2/B2 drift & lowest drift & "
                 "sign flips \\\\\n\\midrule\n")
         for obj, e in v["per_object"].items():
             seeds = sorted(int(s) for s in e["per_seed"])
@@ -854,8 +856,9 @@ def table_k0ext():
     with p.open("w", encoding="utf-8") as f:
         header(f, "K0 derived on the external carriers from the replication artefacts")
         f.write("\\begin{table*}[!t]\n\\centering\\small\n")
-        f.write("\\caption{K0 on the external carriers, derived from the existing "
-                "external-carrier replication artefacts with no new run: "
+        f.write("\\caption{K0 on the external carriers, recomputed from the same "
+                "external-carrier runs reported in Table~\\ref{tab:ws1}, with no "
+                "additional training or inference: "
                 "mixture-axis SegF1 per decision rule "
                 "($0.5\\times$\\texttt{regular} $+\\,0.5\\times$ mean over shifted "
                 "conditions, the axis of Section~\\ref{sec:results:k0}), and the "
@@ -865,8 +868,8 @@ def table_k0ext():
                 "PatchCore's \\texttt{sheet\\_metal} quantile mapping drives SegF1 to "
                 "zero outright. Magnitudes remain carrier-specific, exactly as "
                 "Section~\\ref{sec:discussion} scopes them. The EfficientAD-S rows "
-                "come from the third carrier's own seven-object artefacts on the same "
-                "axis: at native evaluation size its 256-pixel recipe leaves some rules "
+                "come from that carrier's own seven-object runs on the same "
+                "axis: at native evaluation size, its 256-pixel recipe leaves some rules "
                 "flagging nothing at all, so the zeros, and the undefined spreads "
                 "they induce, are themselves the measured outcome.}\n")
         f.write("\\label{tab:k0ext}\n")
@@ -1011,7 +1014,7 @@ def table_findings():
         header(f, "findings at a glance (audit D1)")
         f.write("\\begin{table*}[!t]\n\\centering\\small\n")
         f.write("\\caption{The findings at a glance: what each one says, its "
-                "replication status (derived from the verdict artefacts), and where "
+                "replication status on the external carriers, and where "
                 "it is established. K6 appears before K5 because it emerged from "
                 "K4's replication and is read with it.}\n")
         f.write("\\label{tab:findings}\n")

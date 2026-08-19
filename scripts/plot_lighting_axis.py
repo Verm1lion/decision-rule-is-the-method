@@ -49,7 +49,10 @@ def main(path):
     ax.plot(x, auc, "o-", color="#4C6EF5", lw=1.6, ms=5, label="AucPro$_{0.05}$ (map)")
     ax.plot(x, seg, "s-", color="#D55E00", lw=1.6, ms=5, label="SegF1 (decision)")
     ax.set_ylabel("change vs regular (%)", fontsize=9)
-    ax.set_title("SegF1 $-$43%, AucPro $-$9%", fontsize=8)
+    # D-021: no hand-typed scalar, in the figure either. Panel titles are derived from the
+    # same rows the panels plot, so a changed measurement changes the title with it.
+    ax.set_title(f"worst: SegF1 $-${abs(min(seg)):.1f}%, "
+                 f"AucPro $-${abs(min(auc)):.1f}%", fontsize=8)
     ax.legend(fontsize=7, loc="lower left")
     ax.text(geo_end / 2 - 0.5, ax.get_ylim()[1] * 0.86, "geometric", fontsize=7,
             ha="center", color="#5C940D")
@@ -64,7 +67,8 @@ def main(path):
     ax.bar(x, ece, color=colors, width=0.66)
     ax.axhline(base["ECE"], color="#4C6EF5", ls="--", lw=0.9)
     ax.set_ylabel("ECE (15 equal-width bins)", fontsize=9)
-    ax.set_title("ECE roughly doubles", fontsize=8)
+    ax.set_title(f"ECE up to ${max(ece) / base['ECE']:.1f}\\times$ the "
+                 "training value", fontsize=8)
 
     # ---- panel 3: predicted-positive rate at the FIXED threshold
     ax = axes[2]
@@ -72,7 +76,9 @@ def main(path):
     ax.bar(x, pos, color=colors, width=0.66)
     ax.axhline(base["pred_positive_rate"] * 100, color="#4C6EF5", ls="--", lw=0.9)
     ax.set_ylabel("pixels flagged anomalous (%)", fontsize=9)
-    ax.set_title("$\\mu+3\\sigma$ fires 2.4× as often", fontsize=8)
+    ax.set_title(f"$\\mu+3\\sigma$ fires up to "
+                 f"${max(pos) / (base['pred_positive_rate'] * 100):.1f}\\times$ "
+                 "as often", fontsize=8)
 
     for ax in axes:
         ax.set_xticks(list(x))
