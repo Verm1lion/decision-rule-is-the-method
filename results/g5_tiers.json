@@ -1,0 +1,53 @@
+{
+ "sign_note": "deltas stored as C2 minus B0 (positive = C2 better); source field is B0 minus rule",
+ "tier1_holm": [
+  "rice/C2_robust_conformal"
+ ],
+ "tier2_bh_extra": [
+  "sheet_metal/C2_robust_conformal"
+ ],
+ "tier3_mixture": [
+  {
+   "object": "sheet_metal",
+   "delta_c2_minus_b0": 0.0935,
+   "ci_c2_minus_b0": [
+    0.0321,
+    0.171
+   ]
+  },
+  {
+   "object": "rice",
+   "delta_c2_minus_b0": 0.0581,
+   "ci_c2_minus_b0": [
+    0.0202,
+    0.0932
+   ]
+  },
+  {
+   "object": "wallplugs",
+   "delta_c2_minus_b0": 0.1019,
+   "ci_c2_minus_b0": [
+    0.0048,
+    0.1417
+   ]
+  }
+ ],
+ "tier3_regular": [
+  {
+   "object": "rice",
+   "delta_c2_minus_b0": 0.0296,
+   "ci_c2_minus_b0": [
+    0.0021,
+    0.0615
+   ]
+  },
+  {
+   "object": "wallplugs",
+   "delta_c2_minus_b0": 0.1411,
+   "ci_c2_minus_b0": [
+    0.005,
+    0.1992
+   ]
+  }
+ ]
+}

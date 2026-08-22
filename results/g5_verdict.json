@@ -1,0 +1,62 @@
+{
+ "declared_in": "notes/decisions.md D-081 (frozen before upload)",
+ "snapshot": "results/leaderboard_snapshot_2026-08-22.json",
+ "entries_found": [
+  "PatchMem-DINOv2 + mu+3sigma",
+  "PatchMem-DINOv2 + robust conformal"
+ ],
+ "E1": {
+  "cell": [
+   "SegF1Mixed",
+   "rice"
+  ],
+  "delta_c2_minus_b0": 14.34,
+  "transferred": true
+ },
+ "E2": [
+  {
+   "metric": "SegF1Mixed",
+   "object": "sheet_metal",
+   "delta_c2_minus_b0": 23.96,
+   "transferred": true
+  },
+  {
+   "metric": "SegF1Mixed",
+   "object": "wallplugs",
+   "delta_c2_minus_b0": 1.84,
+   "transferred": true
+  },
+  {
+   "metric": "SegF1",
+   "object": "rice",
+   "delta_c2_minus_b0": 2.68,
+   "transferred": true
+  },
+  {
+   "metric": "SegF1",
+   "object": "wallplugs",
+   "delta_c2_minus_b0": 5.97,
+   "transferred": true
+  }
+ ],
+ "E2_count": "4/4",
+ "E3_macro_deltas": {
+  "SegF1": 2.34,
+  "SegF1Mixed": 8.65
+ },
+ "E3_published_interval": [
+  -0.003,
+  0.061
+ ],
+ "E4_ranks_context_only": {
+  "C2": {
+   "SegF1": 542,
+   "SegF1Mixed": 500
+  },
+  "B0": {
+   "SegF1": 585,
+   "SegF1Mixed": 646
+  }
+ },
+ "branch": "A"
+}
